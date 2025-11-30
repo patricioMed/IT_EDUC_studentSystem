@@ -1,0 +1,472 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+  }
+  * body {
+    font-family: sans-serif;
+    font-size: 35px;
+  }
+  
+  #size {
+    color: white;
+    position: absolute;
+    top: 10%;
+    left: 10%;
+    transform: translateX(-10%);
+    font-size: 35px;
+  }
+
+  #sizee {
+    color: white;
+    position: absolute;
+    top: 20%;
+    left: 17%;
+    transform: translateX(-50%);
+    font-size: 35px;
+  }
+  
+  .container {
+    height: 100vh;
+    width: 100vw;
+    
+  }
+  
+  .header {
+    height: 10%;
+    /* border: 4px solid red; */
+    background-color: orangered;
+    border-top: 6px solid black;
+    border-bottom: 6px solid black;
+    border-right: 6px solid black;
+    border-left: 6px solid black;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    /* background-color: aqua; */
+  }
+  .headerLogo {
+    font-size: 4vw;
+  }
+  .headerMenu {
+    display: flex;
+    flex-direction: row;
+    font-size: 2.5vw;
+    gap: 15px;
+  }
+  .exit{
+    margin-right: 1190px;
+    height: 40px;
+    width: 150px;
+    background-color:white;
+  color: black;
+    font-size: 30px;
+    border: none;
+    border-radius: 10px;
+    font-weight: bolder;
+    font-family: cursive;
+}
+.exit:hover{
+  background-color: red;
+  color: white;
+}
+  .main {
+    height: 68%;
+    /* width: 100%; */
+    /* border: 5px solid green; */
+background-color: blueviolet;
+border-right: 6px solid black;
+border-left: 6px solid black;
+    display: flex;
+    flex-direction: row;
+    /* background-image: url("dog.png"); */
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    object-fit: cover;
+  }
+  .mainImage_con{
+    /* background-image: url("itachi.jpg"); */
+    width: 100%;
+    height: 45%;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: left center;
+    /* border: 6px solid black; */
+    /* border-top: 6px solid black ; */
+    border-left: 6px solid black;
+    border-right: 6px solid black;
+    /* background-color: blueviolet; */
+    /* background-size: cover; */
+    position: absolute;
+    top: 10%;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 35px;
+  }
+  .box1{
+    /* background-image: url("doggo.png"); */
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    object-fit: cover;
+    /* height:36.88%;
+    width: 41.67% ; */
+    height:400px;
+    width: 800px;
+   
+    /* background-color: red; */
+    position: absolute;
+    top: 0.1%;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 25px;
+     text-align: center ;
+
+  }
+  
+  /* .btns{
+   
+    display: inline-block;
+ 
+   
+  } */
+  /* /////////////////////////////////////////////////////// */
+  #btn_Con01{
+    margin-top: 8px;
+    padding-top: 20px;
+    background-color: blue;
+    padding-right: 20px ;
+    /* align-items: center; */
+    padding-bottom: 20px;
+    border-radius: 10px;
+  }
+  #con1B1,#con1B2,#con1B3,#con1B4,#con1B5{
+  background-color: white;
+  display: inline-block;
+  height: 60px;
+  width: 120px;
+  margin-left: 20px;
+  border: none;
+
+  color: black;
+  font-size: 25px;
+  font-weight: bolder;
+  border-radius: 5px;
+ 
+  }
+  #hcon1B1,#hcon1B2, #hcon1B3{
+    border-radius: 5px;
+    color: black;
+    background-color: white;
+  }
+  #h_Con01a{
+    background-color: black;
+  }
+
+/* /////////////////////////////////////////////////////// */
+#btn_Con02{
+  margin-top: 8px;
+  padding-top: 20px;
+  background-color: green;
+  padding-right: 20px ;
+  /* align-items: center; */
+  padding-bottom: 20px;
+  border-radius: 10px;
+}
+  #con2B1,#con2B2,#con2B3,#con2B4,#con2B5{
+  background-color: yellow;
+  display: inline-block;
+  height: 60px;
+  width: 120px;
+  margin-left: 20px;
+  border: none;
+  color: white;
+  }
+  
+  #h_Con01e{
+    background-color: green;
+  }
+
+
+  /* /////////////////////////////////////////////////////// */
+  /* #btn_Con03{
+    background-color:black;
+    align-items: center;
+    padding-bottom: 20px;
+    padding-right: 20px ;
+  } */
+  #btn_Con03{
+    margin-top: 8px;
+    padding-top: 20px;
+    background-color: blue;
+    padding-right: 20px ;
+    /* align-items: center; */
+    padding-bottom: 20px;
+    border-radius: 10px;
+  }
+  #con3B1,#con3B2,#con3B3,#con3B4,#con3B5{
+  background-color:blue;
+  display: inline-block;
+  height: 60px;
+  width: 120px;
+  margin-left: 20px;
+  border: none;
+  color: white;
+  }
+  #h_Con01i{
+    background-color: blue;
+  }
+
+   /* /////////////////////////////////////////////////////// */
+   #btn_Con04{
+    margin-top: 8px;
+    padding-top: 20px;
+    background-color: purple;
+    padding-right: 20px ;
+    /* align-items: center; */
+    padding-bottom: 20px;
+    border-radius: 10px;
+  }
+  #con4B1,#con4B2,#con4B3,#con4B4,#con4B5{
+  background-color:green;
+  display: inline-block;
+  height: 60px;
+  width: 120px;
+  margin-left: 20px;
+  border: none;
+  color: white;
+  }
+  #h_Con01o{
+    background-color: purple;
+  }
+     /* /////////////////////////////////////////////////////// */
+     #btn_Con05{
+      margin-top: 8px;
+      padding-top: 20px;
+      background-color: brown;
+      padding-right: 20px ;
+      /* align-items: center; */
+      padding-bottom: 20px;
+      border-radius: 10px;
+    }
+  #con5B1,#con5B2,#con5B3,#con5B4,#con5B5{
+  background-color:gray;
+  display: inline-block;
+  height: 60px;
+  width: 120px;
+  margin-left: 20px;
+  border: none;
+  color: white;
+  }
+  #h_Con01u{
+    background-color:brown ;
+  }
+
+
+
+  #backBtn{
+    font-size: 45px;
+    height: 65px;
+    font-family: cursive;
+    width: 300px;
+    border-radius: 10px;
+    border: none;
+    background-color:white;
+    color: black;
+    margin-top: 30px;
+    font-weight: bolder;
+    margin-left: 45px;
+    margin-bottom: 30px;
+  }/*# sourceMappingURL=index.css.map */
+  #backBtn:hover{
+    background-color: red;
+    color: white;
+  }
+  #nextBtn{
+    font-size: 45px;
+    height: 65px;
+    font-family: cursive;
+    width: 300px;
+    border-radius: 10px;
+    border: none;
+    background-color:white;
+    color: black;
+    margin-top: 30px;
+    font-weight: bolder;
+    margin-bottom: 30px;
+  }/*# sourceMappingURL=index.css.map */
+  #nextBtn:hover{
+    background-color: green;
+    color: white;
+  }
+  .footerBtn3{
+    font-size: 45px;
+    height: 65px;
+    font-family: cursive;
+    width: 300px;
+    border-radius: 10px;
+    border: none;
+    background-color:white;
+    color: black;
+    margin-top: 30px;
+    font-weight: bolder;
+    margin-bottom: 30px;
+  }/*# sourceMappingURL=index.css.map */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  /* }
+  #b2{
+  background-color: yellow;
+  display: inline-block;
+  height: 80px;
+  width: 80px;
+  border: none;
+  }
+  #b3{
+  background-color: orangered;
+  display: inline-block;
+  height: 80px;
+  width: 80px;
+  border: none;
+  }
+  #b4{
+    background-color: blueviolet;
+    display: inline-block;
+    height: 80px;
+    width: 80px;
+    border: none;
+  }
+  #b5{
+  background-color: lawngreen;
+  display: inline-block;
+  height: 80px;
+  width: 80px;
+  border: none;
+  }
+   */
+
+
+
+  .mainLine_con{
+    /* background-image: url("itachi.jpg"); */
+    width: 100%;
+    height: 4%;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: left center;
+    background-color: blueviolet;
+    /* border: 6px solid red; */
+
+    border-left: 6px solid black;
+    border-right: 6px solid black;
+
+    /* background-size: cover; */
+    position: absolute;
+    top: 55%;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 35px;
+  }
+  .box2{
+    width: 900px;
+    height: 22px;
+    background-color: black;
+    position: absolute;
+    top: 0.1%;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 35px;
+  }
+  .mainText_con{
+    height: 20%;
+    width: 100%;
+    /* border: 6px solid red; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: blueviolet;
+    position: absolute;
+    top: 58%;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 35px;
+    border-bottom: 6px solid black;
+    border-left: 6px solid black;
+    border-right: 6px solid black;
+    /* background-color: blue; */
+  }
+  .box3{
+    width: 600px;
+    height: 200px;
+    /* background-color: gray; */
+    position: absolute;
+    top: 0.1%;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 35px;
+    justify-content: center;
+    text-align: center;
+    padding-top: 5px;
+    font-size: 100px;
+  }
+  
+  .footer{
+    height: 22%;
+    width: 100%;
+    /* border: 2px solid yellow; */
+    background-color: orangered;
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 6px solid black;
+    border-right: 6px solid black;
+    border-left: 6px solid black;
+    border-top: 6px solid black;
+  }
+  
+  .footerBtn {
+    font-size: 50px;
+    height: 60px;
+    width: 300px;
+    border-radius: 10px;
+    border: none;
+    background-color: gray;
+  }/*# sourceMappingURL=index.css.map */
+  
+  @media screen and (max-width: 500px) {
+    .container {
+      height: 100vh;
+      background-color: aquamarine;
+  }
+  .header {
+    height: 10%;
+    border: 4px solid red;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    background-color: aqua;
+  }
+  }

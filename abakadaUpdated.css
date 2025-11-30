@@ -1,0 +1,1387 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+  }
+  * body {
+    font-family: sans-serif;
+    font-size: 35px;
+    overflow: hidden;
+  }
+  
+  #size {
+    color: white;
+    position: absolute;
+    top: 10%;
+    left: 10%;
+    transform: translateX(-10%);
+    font-size: 35px;
+  }
+
+  #sizee {
+    color: white;
+    position: absolute;
+    top: 20%;
+    left: 17%;
+    transform: translateX(-50%);
+    font-size: 35px;
+  }
+  
+  .container {
+    height: 100vh;
+    width: 100vw;
+    
+  }
+  
+  .header {
+    height: 10%;
+    /* border: 4px solid red; */
+    background-color: orangered;
+    border-top: 6px solid black;
+    border-bottom: 6px solid black;
+    border-right: 6px solid black;
+    border-left: 6px solid black;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    /* background-color: aqua; */
+  }
+  .headerLogo {
+    font-size: 4vw;
+  }
+  .headerMenu {
+    display: flex;
+    flex-direction: row;
+    font-size: 2.5vw;
+    gap: 15px;
+  }
+  #exitBtn{
+    margin-right: 20px;
+    height: 40px;
+    width: 150px;
+    background-color:blue;
+    color: white;
+    font-size: 30px;
+    border: none;
+    border-radius: 10px;
+    font-weight: bolder;
+    font-family: cursive;
+}
+  .main {
+    height: 68%;
+    /* width: 100%; */
+    /* border: 5px solid green; */
+background-color: blueviolet;
+border-right: 6px solid black;
+border-left: 6px solid black;
+    display: flex;
+    flex-direction: row;
+    /* background-image: url("dog.png"); */
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    object-fit: cover;
+  }
+  .mainImage_con{
+    /* background-image: url("itachi.jpg"); */
+    width: 100%;
+    height: 45%;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: left center;
+    /* border: 6px solid black; */
+    /* border-top: 6px solid black ; */
+    /* border-left: 6px solid black;
+    border-right: 6px solid black; */
+    /* background-color: blueviolet; */
+    /* background-size: cover; */
+    position: absolute;
+    top: 10%;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 35px;
+  }
+  .box1{
+    /* background-image: url("doggo.png"); */
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    object-fit: cover;
+    /* height:36.88%;
+    width: 41.67% ; */
+    height:400px;
+    width: 800px;
+   
+    /* background-color: red; */
+    position: absolute;
+    top: 0.1%;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 25px;
+     text-align: center ;
+
+  }
+  /* .btns{
+   
+    display: inline-block;
+ 
+   
+  } */
+  /* /////////////////////////////////////////////////////// */
+  .box1{
+    margin-left: 150px;
+  }
+  .leftArrow{
+    margin-top: 10px;
+    margin-right: 200px;
+    width: 220px;
+    height: 110px;
+    border-radius: 30px;
+    background-color: red;
+  
+  }
+  .rightArrow{
+    margin-top: 10px;
+    width: 220px;
+    height: 110px;
+    background-color: red;
+    border-radius: 30px;
+  }
+  .left-arrow-square{
+   color: blue;
+  }
+  #btn_Con01{
+    margin-top: 8px;
+    padding-top: 20px;
+    background-color: red;
+    padding-right: 20px ;
+    /* align-items: center; */
+    padding-bottom: 20px;
+    border-top-right-radius: 10px ;
+    border-top-left-radius: 10px ;
+    
+  }
+  #con1B1,#con1B2,#con1B3,#con1B4,#con1B5{
+  background-color: white;
+  display: inline-block;
+  height: 60px;
+  width: 120px;
+  margin-left: 20px;
+  border: none;
+  color: black;
+  font-size: 25px;
+  font-weight: bolder;
+  border-radius: 5px;
+ 
+  }
+/* /////////////////////////////////////////////////////// */
+  #btn_Con02{
+    background-color: red;
+    align-items: center;
+    padding-bottom: 20px;
+    padding-right: 20px ;
+  }
+  #con2B1,#con2B2,#con2B3,#con2B4,#con2B5{
+  background-color: white;
+  display: inline-block;
+  height: 60px;
+  width: 120px;
+  margin-left: 20px;
+  border: none;
+  color: black;
+  font-size: 25px;
+  font-weight: bolder;
+  border-radius: 5px;
+  }
+  /* /////////////////////////////////////////////////////// */
+  #btn_Con03{
+    background-color:red;
+    align-items: center;
+    padding-bottom: 20px;
+    padding-right: 20px ;
+  }
+  #con3B1,#con3B2,#con3B3,#con3B4,#con3B5{
+  background-color:white;
+  display: inline-block;
+  height: 60px;
+  width: 120px;
+  margin-left: 20px;
+  border: none;
+  color: black;
+  font-size: 25px;
+  font-weight: bolder;
+  border-radius: 5px;
+  }
+   /* /////////////////////////////////////////////////////// */
+   #btn_Con04{
+    background-color:red;
+    align-items: center;
+    padding-bottom: 20px;
+    padding-right: 20px ;
+    
+    
+
+  }
+  #con4B1,#con4B2,#con4B3,#con4B4,#con4B5{
+  background-color:white;
+  display: inline-block;
+  height: 60px;
+  width: 120px;
+  margin-left: 20px;
+  border: none;
+  color: black;
+  font-size: 25px;
+  font-weight: bolder;
+  border-radius: 5px;
+  }
+     /* /////////////////////////////////////////////////////// */
+  #btn_Con05{
+    background-color:red;
+    align-items: center;
+    padding-bottom: 20px;
+    padding-right: 20px ;
+    border-bottom-right-radius: 10px ;
+    border-bottom-left-radius: 10px ;
+  }
+  #con5B1,#con5B2,#con5B3,#con5B4,#con5B5{
+  background-color:white;
+  display: inline-block;
+  height: 60px;
+  width: 120px;
+  margin-left: 20px;
+  border: none;
+  color: black;
+  font-size: 25px;
+  font-weight: bolder;
+  border-radius: 5px;
+  }
+  #btn_Con06{
+    margin-top: 8px;
+    padding-top: 20px;
+    background-color: red;
+    padding-right: 20px ;
+    /* align-items: center; */
+    padding-bottom: 20px;
+    border-top-right-radius: 10px ;
+    border-top-left-radius: 10px ;
+  }
+  #con1B1,#con1B2,#con1B3,#con1B4,#con1B5{
+  background-color: white;
+  display: inline-block;
+  height: 60px;
+  width: 120px;
+  margin-left: 20px;
+  border: none;
+  color: black;
+  font-size: 25px;
+  font-weight: bolder;
+  border-radius: 5px;
+ 
+  }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  /* }
+  #b2{
+  background-color: yellow;
+  display: inline-block;
+  height: 80px;
+  width: 80px;
+  border: none;
+  }
+  #b3{
+  background-color: orangered;
+  display: inline-block;
+  height: 80px;
+  width: 80px;
+  border: none;
+  }
+  #b4{
+    background-color: blueviolet;
+    display: inline-block;
+    height: 80px;
+    width: 80px;
+    border: none;
+  }
+  #b5{
+  background-color: lawngreen;
+  display: inline-block;
+  height: 80px;
+  width: 80px;
+  border: none;
+  }
+   */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  .mainLine_con{
+    /* background-image: url("itachi.jpg"); */
+    width: 100%;
+    height: 4%;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: left center;
+    /* background-color: blueviolet; */
+    /* border: 6px solid red; */
+
+    /* border-left: 6px solid black;
+    border-right: 6px solid black; */
+
+    /* background-size: cover; */
+    position: absolute;
+    top: 55%;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 35px;
+  }
+  .box2{
+    width: 900px;
+    height: 22px;
+    /* background-color: black; */
+    position: absolute;
+    top: 0.1%;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 35px;
+  }
+  .mainText_con{
+    height: 20%;
+    width: 100%;
+    /* border: 6px solid red; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    /* background-color: blueviolet; */
+    position: absolute;
+    top: 58%;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 35px;
+    /* border-bottom: 6px solid black;
+    border-left: 6px solid black;
+    border-right: 6px solid black; */
+    /* background-color: blue; */
+  }
+  .box3{
+    width: 600px;
+    height: 200px;
+    /* background-color: gray; */
+    position: absolute;
+    top: 0.1%;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 35px;
+    justify-content: center;
+    text-align: center;
+    padding-top: 5px;
+    font-size: 100px;
+  }
+  
+  .footer{
+    height: 22%;
+    width: 100%;
+    /* border: 2px solid yellow; */
+    background-color: orangered;
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+    justify-content: center;
+    align-items: center;
+    border-top: 6px solid black;
+    border-bottom: 6px solid black;
+    border-right: 6px solid black;
+    border-left: 6px solid black;
+  }
+  .footerBtn{
+    font-size: 50px;
+    height: 60px;
+    width: 300px;
+    border-radius: 10px;
+    border: none;
+    background-color: gray;
+  }/*# sourceMappingURL=index.css.map */
+
+  .footerBtn1{
+    font-size: 45px;
+    height: 65px;
+    font-family: cursive;
+    width: 300px;
+    border-radius: 10px;
+    border: none;
+    background-color: red;
+    color: white;
+    margin-top: 30px;
+    font-weight: bolder;
+    margin-left: 45px;
+    margin-bottom: 30px;
+  }/*# sourceMappingURL=index.css.map */
+  .footerBtn2 {
+    font-size: 45px;
+    height: 65px;
+    font-family: cursive;
+    width: 300px;
+    border-radius: 10px;
+    border: none;
+    background-color: green;
+    color: white;
+    margin-top: 30px;
+    font-weight: bolder;
+    margin-bottom: 30px;
+  }/*# sourceMappingURL=index.css.map */
+  .footerBtn3{
+    font-size: 45px;
+    height: 65px;
+    font-family: cursive;
+    width: 300px;
+    border-radius: 10px;
+    border: none;
+    background-color: blue;
+    color: white;
+    margin-top: 30px;
+    font-weight: bolder;
+    margin-bottom: 30px;
+  }/*# sourceMappingURL=index.css.map */
+  #endbackBtn{
+  margin-bottom: 30px;
+  }
+  
+  @media screen and (max-width: 500px) {
+    .container {
+      height: 100vh;
+      background-color: aquamarine;
+  }
+  .header {
+    height: 10%;
+    border: 4px solid red;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    background-color: aqua;
+  }
+  }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* optionButtonsCSS  /////////////////////////////////////////////// //////////////////////*/
+/* body{
+    background-image: url('backimageOptions.png');
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+} */
+
+/* .container{
+
+    /* position: fixed; 
+    /* background-color:rgb(87, 86, 86); 
+    background-color: transparent;
+    box-shadow: 5px 5px 50px rgba(0, 0, 0, 0.5);
+    padding-left: 10px;
+    padding-right: 10px;
+    border-radius: 10px;
+    margin-left: 300px;
+    margin-top: 5px;
+  } */
+  /* .submitButton{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+    height: 80px;
+    width: 200px;
+    border-radius: 5px;
+    position: relative; 
+    display: flex;
+    flex:6;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    border-radius: 5px;
+    border: none;
+    padding-left: 70px;
+    color: white;
+  } */
+  .submitButton01{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+    height: 50px;
+    width: 220px;
+    border-radius: 5px;
+    /* position: relative;  */
+    /* display: flex; */
+    /* flex:6; */
+    margin-bottom: 20px;
+    margin-top: 220px;
+    border-radius: 5px;
+    border: none;
+    /* padding-left: 20px; */
+    color: white;
+    background-color:blueviolet;
+  }
+  .submitButton01::before {
+    content: "Parts of the body"; 
+    padding-top: 10px;
+    font-size: 20px;
+    
+  } 
+  .submitButton02{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+    height: 50px;
+    width: 220px;
+    border-radius: 5px;
+    /* position: relative;  */
+    /* display: flex; */
+    /* flex:6; */
+    margin-bottom: 20px;
+    margin-top: 220px;
+    border-radius: 5px;
+    border: none;
+    padding-left: 10px;
+    color: white;
+    background-color:blueviolet;
+  }
+  .submitButton02::before {
+    content: "Animals"; 
+    padding-top: 10px;
+    font-size:20px;
+  } 
+  .submitButton03{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+    height: 50px;
+    width: 220px;
+    border-radius: 5px;
+    /* position: s;  */
+    /* display: flex; */
+    /* flex:6; */
+    margin-bottom: 20px;
+    margin-top: 220px;
+    border-radius: 5px;
+    border: none;
+    padding-left: 9px;
+    color: white;
+    background-color: blueviolet;
+  }
+  .submitButton03::before {
+    content: "Food"; /* Add the text you want before the button text */
+    padding-top: 20px;
+    font-size:20px;
+  } 
+  .leftCon{
+    position: absolute;
+    background-color: yellow;
+    
+  }
+
+  .submitButton04{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+    height: 50px;
+    width: 220px;
+    border-radius: 5px;
+    /* position: relative;  */
+    /* display: flex; */
+    /* flex:6; */
+    margin-bottom: 20px;
+    margin-top: 220px;
+    border-radius: 5px;
+    border: none;
+    padding-left: 15px;
+    color: white;
+    background-color:blueviolet;
+  }
+  .submitButton04::before {
+    content: "Thing"; /* Add the text you want before the button text */
+    padding-top: 20px;
+    font-size: 20px;
+  } 
+  .submitButton05{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+    height: 50px;
+    width: 220px;
+    border-radius: 5px;
+    /* position: relative;  */
+    /* display: flex; */
+    /* flex:6; */
+    margin-bottom: 20px;
+    margin-top: 220px;
+    border-radius: 5px;
+    border: none;
+    padding-left: 15px;
+    color: white;
+    background-color:blueviolet;
+  }
+  .submitButton05::before {
+    content: "Shape"; /* Add the text you want before the button text */
+    padding-top: 20px;
+    font-size: 20px;
+  } 
+  .submitButton06 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+    height: 50px;
+    width: 220px;
+    border-radius: 5px;
+    /* position: relative;  */
+    /* display: flex; */
+    /* flex:6; */
+    margin-bottom: 15px;
+    margin-top: 220px;
+    border-radius: 5px;
+    border: none;
+    padding-left: 10px;
+    color: white;
+    background-color:blueviolet;
+  }
+  .submitButton06::before {
+    content: "Roles"; /* Add the text you want before the button text */
+    padding-top: 20px;
+    font-size: 20px;
+  } 
+  .rightCon{
+    margin-left: 500px;
+    position: absolute;
+    background-color: yellow;
+  }
+
+  .boxBtn{
+    /* background-color: red; */
+    width: 100%;
+    /* height: 100vh; */
+  
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-radius: 20px;
+    /* background-image:url(kids.png); */
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+  }
+
+ .container1{
+    position: fixed;
+    /* background-color:rgb(87, 86, 86); */
+    /* background-color: aqua; */
+    box-shadow: 5px 5px 50px rgba(0, 0, 0, 0.5);
+    padding-left: 5px;
+    padding-right: 5px;
+    border-radius: 10px;
+    margin-left: 30px;
+    background-color: transparent;
+    /* margin-top: 12px; */
+  }
+  /* .submitButton{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+    height: 80px;
+    width: 200px;
+    border-radius: 5px;
+    position: relative; 
+    display: flex;
+    flex:6;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    border-radius: 5px;
+    border: none;
+    padding-left: 70px;
+    color: white;
+  } */
+  .submitButton1{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+    height: 100px;
+    width: 250px;
+   border-top-right-radius: 5px;
+   border-top-left-radius: 5px;
+    position: relative; 
+    display: flex;
+    flex:6;
+    border-color: 2px solid black;
+    /* margin-bottom: 20px;
+    margin-top: 15px; */
+    border-color: black;
+    padding-left: 65px;
+    color: white;
+    background-color: #12086F;
+    /* background-color: red; */
+  }
+  .submitButton1::before {
+    content: "ABCD"; 
+    padding-top: 20px;
+    font-size: 40px;
+  } 
+  .submitButton2{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+    height: 100px;
+    width: 250px;
+    position: relative; 
+    display: flex;
+    flex:6;
+    /* margin-bottom: 20px;
+    margin-top: 20px; */
+    border-color: black;
+    padding-left: 15px;
+    color: white;
+    background-color: #2B35AF;
+    /* background-color: green; */
+  }
+  .submitButton2::before {
+    content: "FLASHCARDS"; 
+    padding-top: 25px;
+    font-size: 30px;
+  } 
+  .submitButton3{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+    height: 100px;
+    width: 250px;
+    position: relative; 
+    display: flex;
+    flex:6;
+    /* margin-bottom: 20px;
+    margin-top: 20px; */
+    border-color: black;
+    padding-left: 35px;
+    color: white;
+    background-color: #4361EE;
+    /* background-color: blue; */
+  }
+  .submitButton3::before {
+    content: "TRACING"; /* Add the text you want before the button text */
+    padding-top: 25px;
+    font-size: 35px;
+  } 
+  .submitButton4{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+    height: 100px;
+    width: 250px;
+    position: relative; 
+    display: flex;
+    flex:6;
+    /* margin-bottom: 20px;
+    margin-top: 20px; */
+    border-color: black;
+    padding-left: 30px;
+    color: white;
+    background-color:#6D84ED;
+    /* background-color: blueviolet; */
+  }
+  .submitButton4::before {
+    content: "ABAKADA"; /* Add the text you want before the button text */
+    padding-top: 25px;
+    font-size: 35px;
+  } 
+  .submitButton5{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+    height: 100px;
+    width: 250px;
+    position: relative; 
+    display: flex;
+    flex:6;
+    /* margin-bottom: 20px;
+    margin-top: 20px; */
+    border-color: black;
+    padding-left: 25px;
+    color: white;
+    background-color:#4895EF;
+    /* background-color: orangered; */
+  }
+  .submitButton5::before {
+    content: "NUMBERS"; /* Add the text you want before the button text */
+    padding-top: 25px;
+    font-size: 35px;
+  } 
+  .submitButton6 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+    height: 100px;
+    width: 250px;
+    position: relative; 
+    display: flex;
+    flex:6;
+    border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 5px;
+    /* margin-bottom: 15px;
+    margin-top: 20px; */
+    /* border: none; */
+    border-color: black;
+    padding-left: 40px;
+    color: white;
+    background-color:#4CC9F0;
+    /* background-color: gray; */
+  }
+  .submitButton6::before {
+    content: "GAMES"; /* Add the text you want before the button text */
+    padding-top: 20px;
+    font-size: 40px;
+  } 
+
+  .boxBtn{
+    /* background-color: red; */
+    width: 100%;
+    /* height: 100vh; */
+  
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-radius: 20px;
+    /* background-image:url(kids.png); */
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+  }
+
+
+
+
+/* 
+  .outer{
+    background-color:green;
+    width: 800px;
+    height: 580px;
+    padding-left:50px;
+    padding-top: 30px;
+    margin-left: 370px;
+    border-radius: 30px;
+  }
+  #content{
+  background-color: blueviolet;
+  width: 750px;
+  height: 520px;
+  border-radius: 10px;
+  }
+  .topBox{
+    position: relative; 
+    display: flex;
+    flex:3; 
+    display:block;
+    margin-left:15px;
+    margin-top: 25px;
+    padding-top: 20px;
+  }
+  .bottomBox{
+    position: relative; 
+    display: inline-block;
+    flex:3; 
+    display: block;
+    margin-left:15px;
+    margin-top: 15px;
+    margin-bottom: 20px;
+  }
+      .conOne{
+        background-color: red;
+        width: 230px;
+        height: 230px;
+        position: relative; 
+        display: inline-block;
+      }
+      
+      .conTwo{
+        background-color: black;
+        width: 230px;
+        height: 230px;
+        margin-left: 10px;
+        display: inline-block;
+      }
+      
+      .conThree{
+        background-color: yellow;
+        width: 230px;
+        height: 230px;
+        margin-left: 10px;
+      
+        display: inline-block;
+      }
+      
+      .conFour{
+        background-color: red;
+        width: 230px;
+        height: 230px;
+        display: inline-block;
+      }
+      
+      .conFive{
+        background-color: black;
+        width: 230px;
+        height: 230px;
+        margin-left: 10px;
+        display: inline-block;
+      }
+      
+      .conSix{
+        background-color: yellow;
+        width: 230px;
+        height: 230px;
+        margin-left: 10px;
+        display: inline-block;
+      } */
+
+
+      /* new css */
+      * {
+        margin: 0px;
+        padding: 0px;
+        box-sizing: border-box;
+      }
+      * body {
+        font-family: sans-serif;
+        font-size: 35px;
+    
+      }
+      /* .container{
+      } */
+        /* position: fixed; */
+        /* background-color:rgb(87, 86, 86); */
+        /* background-color: aqua; */
+        /* box-shadow: 5px 5px 50px rgba(0, 0, 0, 0.5);
+        padding-left: 5px;
+        padding-right: 5px;
+        border-radius: 10px;
+        margin-left: 30px;
+        background-color: transparent; */
+        /* margin-top: 12px; */
+      
+      /* .submitButton{
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        font-weight: bold;
+        height: 80px;
+        width: 200px;
+        border-radius: 5px;
+        position: relative; 
+        display: flex;
+        flex:6;
+        margin-bottom: 20px;
+        margin-top: 20px;
+        border-radius: 5px;
+        border: none;
+        padding-left: 70px;
+        color: white;
+      } */
+      .submitButton1{
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        font-weight: bold;
+        height: 100px;
+        width: 250px;
+       /* border-top-right-radius: 10px;
+       border-top-left-radius: 10px; */
+        position: relative; 
+        display: flex;
+        flex:6;
+        border-color: 2px solid black;
+        /* margin-bottom: 20px;
+        margin-top: 15px; */
+        border-color: black;
+        padding-left: 65px;
+        color: white;
+        /* background-color: #12086F; */
+
+        background-color: #2B35AF;
+        /* background-color: red; */
+      }
+      .submitButton1::before {
+        content: "ABCD"; 
+        padding-top: 20px;
+        font-size: 40px;
+      } 
+      .submitButton2{
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        font-weight: bold;
+        height: 100px;
+        width: 250px;
+        position: relative; 
+        display: flex;
+        flex:6;
+        /* margin-bottom: 20px;
+        margin-top: 20px; */
+        border-color: black;
+        padding-left: 15px;
+        color: white;
+        /* background-color: #2B35AF; */
+
+        background-color: #4895EF;
+        /* background-color: green; */
+      }
+      .submitButton2::before {
+        content: "FLASHCARDS"; 
+        padding-top: 25px;
+        font-size: 30px;
+      } 
+      .submitButton3{
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        font-weight: bold;
+        height: 100px;
+        width: 250px;
+        position: relative; 
+        display: flex;
+        flex:6;
+        /* margin-bottom: 20px;
+        margin-top: 20px; */
+        border-color: black;
+        padding-left:35px;
+        color: white;
+        background-color: #4361EE;
+        /* background-color: blue; */
+      }
+      .submitButton3::before {
+        content: "TRACING"; /* Add the text you want before the button text */
+        padding-top: 25px;
+        font-size: 35px;
+      } 
+      .submitButton4{
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        font-weight: bold;
+        height: 100px;
+        width: 250px;
+        position: relative; 
+        display: flex;
+        flex:6;
+        border-top-right-radius: 10px;
+       border-top-left-radius: 10px;
+        /* margin-bottom: 20px;
+        margin-top: 20px; */
+        border-color: black;
+        padding-left: 30px;
+        color: white;
+        /* background-color:#6D84ED; */
+
+        background-color:#12086F;
+        /* background-color: blueviolet; */
+      }
+      .submitButton4::before {
+        content: "ABAKADA"; /* Add the text you want before the button text */
+        padding-top: 25px;
+        font-size: 35px;
+      } 
+      .submitButton5{
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        font-weight: bold;
+        height: 100px;
+        width: 250px;
+        position: relative; 
+        display: flex;
+        flex:6;
+        /* margin-bottom: 20px;
+        margin-top: 20px; */
+        border-color: black;
+        padding-left: 25px;
+        color: white;
+        /* background-color:#4895EF; */
+
+        background-color:#4CC9F0;
+        border-bottom-right-radius: 10px;
+        border-bottom-left-radius: 10px;
+        /* background-color: orangered; */
+      }
+      .submitButton5::before {
+        content: "NUMBERS"; /* Add the text you want before the button text */
+        padding-top: 25px;
+        font-size: 35px;
+      } 
+      .submitButton6 {
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        font-weight: bold;
+        height: 100px;
+        width: 250px;
+        position: relative; 
+        display: flex;
+        flex:6;
+        border-bottom-left-radius: 10px;
+        border-bottom-right-radius: 10px;
+        /* margin-bottom: 15px;
+        margin-top: 20px; */
+        /* border: none; */
+        border-color: black;
+        padding-left: 40px;
+        color: white;
+        background-color:#4CC9F0;
+        /* background-color: gray; */
+      }
+      .submitButton6::before {
+        content: "GAMES"; /* Add the text you want before the button text */
+        padding-top: 20px;
+        font-size: 40px;
+      } 
+      .boxBtn{
+        /* background-color: red; */
+        /* width: 100%; */
+        /* height: 100vh; */
+      
+        padding-top: 20px;
+        padding-left: 10px;
+        padding-bottom: 10px;
+        border-radius: 20px;
+        /* background-image:url(kids.png); */
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+      }
+    
+      
+    
+    .main {
+        height: 100%;
+        /* width: 100vw; */
+        /* width: 100%; */
+        /* border: 2px solid blue; */
+        /* background-color: yellow; */
+        display: flex;
+        flex-direction: row;
+        /* background-image: url("dog.png");
+        background-size: contain;
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+        object-fit: cover; */
+      }
+      .mainText1 {
+        /* background-image: url("itachi.jpg"); */
+        width: 20%;
+        /* border: 2px solid blueviolet; */
+        
+        /* background-size: cover; */
+      }
+      .mainText2 {
+        width: 80%;
+        /* border: 2px solid red; */
+        display: flex;
+        justify-content: center;
+        align-items: left center;
+        flex-direction: column;
+      
+      }
+      body{
+        background-image: url("./pictures/myButtonsdes.png");
+        background-size: contain;
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center; 
+        object-fit: cover;
+      }
+    
+  .outer{
+    /* background-color:green; */
+    background-color: transparent;
+    width: 950px;
+    height: 580px;
+    margin-left: 30px;
+    /* padding-left:35px;
+    padding-top: 30px;
+    margin-left: 370px; 
+    border-radius: 30px; */
+  }
+  /* #content{
+  background-color: blueviolet;
+  width: 750px;
+  height: 520px;
+  border-radius: 10px;
+  } */
+  .topBox{
+    position: relative; 
+    display: flex;
+    flex:3; 
+    display:block;
+    
+    
+    /* margin-left:15px; */
+    /* margin-top: 25px; */
+    /* padding-top: 20px; */
+  }
+  .bottomBox{
+    position: relative; 
+    display: inline-block;
+    flex:3; 
+    display: block;
+    /* margin-left:15px; */
+    margin-top: 15px;
+   
+    /* margin-bottom: 20px; */
+  }
+      #conOne{
+        /* background-color: red; */
+        background-image: url("./pictures/flashcard_btn/bodyParts.png");
+        width: 280px;
+        height: 280px;
+        position: relative; 
+        display: inline-block;
+        margin-left: 25px;
+        text-align: center;
+        border-radius: 10px;
+      }
+      
+      #conTwo{
+        /* background-color: black; */
+        background-image: url("./pictures/flashcard_btn/aniMals.png");
+        width: 280px;
+        height: 280px;
+        margin-left: 20px;
+        display: inline-block;
+        text-align: center;
+        border-radius: 10px;
+      }
+      
+      #conThree{
+        /* background-color: yellow; */
+        background-image: url("./pictures/flashcard_btn/foOds.png");
+        width: 280px;
+        height: 280px;
+        margin-left: 20px;
+        display: inline-block;
+        text-align: center;
+        border-radius: 10px;
+      }
+      
+      #conFour{
+        /* background-color: red; */
+        background-image: url("./pictures/flashcard_btn/thiNgs.png");
+        width: 280px;
+        height: 280px;
+        margin-left: 25px;
+        display: inline-block;
+        text-align: center;
+        border-radius: 10px;
+      }
+      
+      #conFive{
+        /* background-color: black; */
+        background-image: url("./pictures/flashcard_btn/shaPes.png");
+        width: 280px;
+        height: 280px;
+        margin-left: 20px;
+        display: inline-block;
+        text-align: center;
+        border-radius: 10px;
+      }
+      
+      #conSix{
+        background-color: yellow;
+        width: 280px;
+        height: 280px;
+        margin-left: 20px;
+        display: inline-block;
+        text-align: center;
+        border-radius: 10px;
+      } 
+
+      .boxBtnUp{
+        height: 180px;
+        width: 300px;
+        /* background-color: red; */
+        background-image: url("./pictures/webLogo/mmmLogo2.png");          
+        background-size: contain;
+        background-repeat: no-repeat;
+        background-position:  center;
+        border-radius: 80px;
+        position: relative;
+        margin-top: 20px;
+        right: 10px;
+        
+      }
+
+
+     
+
+      #patinig{
+        position: relative;
+        left: 50px;
+        top: 155px;
+        display: inline-block;
+        height: 100px;
+        width: 250px;
+        background-color: red;
+        font-size: 50px;
+        color: white;
+        border-radius: 20px;
+        border-radius: 20px;
+        font-family: cursive;
+        font-weight: bold;
+      }
+      #katinig{
+        position: relative;
+        left: 350px;
+        top: 55px;
+        display: inline-block;
+        height: 100px;
+        width: 250px;
+        background-color:blue;
+        font-size: 50px;
+        color: white;
+        border-radius: 20px;
+        font-family: cursive;
+        font-weight: bold;
+      }
+      .mainImage_con{
+        margin-left: 85px;
+        height: 450px;
+        width: 650px;
+        background-color: blueviolet;
+        border-radius: 30px ;       
+      }

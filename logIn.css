@@ -1,0 +1,194 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+  }
+  * body {
+    font-family: sans-serif;
+    font-size: 35px;
+  }
+  body{
+    background-image: url("./pictures/logIn-Design.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center; 
+    object-fit: cover;
+  }
+
+  
+  #size {
+    color: gray;
+    position: absolute;
+    top: 45%;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 35px;
+  }
+  
+  #sizee {
+    color: red;
+    position: absolute;
+    top: 80%;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 35px;
+  }
+  
+  .container {
+    height: 100vh;
+  }
+  
+  .header {
+    height: 10%;
+    /* border: 4px solid red; */
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    /* background-color: red; */
+  }
+  .headerLogo {
+    font-size: 4vw;
+    margin-left: 20px;
+    background-color: red;
+    color: white;
+    position: absolute;
+    border-radius: 10px;
+  }
+  .headerMenu {
+    display: flex;
+    flex-direction: row;
+    font-size: 2.5vw;
+    gap: 15px;
+  }
+  
+  .main {
+    height: 80%;
+    /* width: 100%; */
+    /* border: 2px solid blue; */
+    display: flex;
+    flex-direction: row;
+    background-image: url("dog.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center; 
+
+    object-fit: cover;
+  }
+  .text {
+    /* border: 4px solid red; */
+    width: 45%;
+    display: flex;
+    justify-content: center;
+    text-align: right;
+    gap: 5px;
+    flex-direction: column;
+    padding-bottom: 45px;
+    padding-right: 25px;
+  }
+  .allText{
+    font-size: 50px;
+    color: white;
+    font-family: 'Patrick Hand SC',Arial, Helvetica, sans-serif ;
+  }
+  .textField {
+    width:255px;
+    /* border: 2px solid red; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 45px ;
+    background-color:#D9D9D9;
+    border: none;
+    padding-left: 10px;
+    padding-right: 10px;
+  
+  }
+  .textF{
+    /* border: 4px solid blue; */
+    width: 55%;
+    /* border: 2px solid red; */
+    display: flex;
+    justify-content: center;
+    align-items:left center;
+    gap: 30px;
+    flex-direction: column;
+    padding-left:  10px;
+    padding-bottom: 40px;
+    color: black;
+
+  }
+  .signIn-Button{
+    position: absolute;
+    margin-top: 270px; 
+    width: 190px;
+    height: 45px;
+    font-family:  Arial, sans-serif;
+    border-radius: 10px;
+    border: none;
+    background-color: white;
+}
+
+.signIn-Button::before {
+    content: "Mag sign-in"; 
+    font-size: 35px;
+    font-weight: bold;
+    font-family: 'Patrick Hand SC',Arial, Helvetica, sans-serif ;
+
+  }
+  .signIn-Button:hover{
+    background-color: black;
+    color: white;
+    /* background-color: green; */
+  }
+  
+  .footer {
+    height: 10%;
+    border: 2px solid orangered;
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+    justify-content: center;
+    align-items: center;
+  }
+  .boxBtnUp{
+    height: 170px;
+    width: 170px;
+    /* background-color: red; */
+    background-image: url("./pictures/webLogo/test7.png");          
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position:  center;
+    border-radius: 80px;
+    position: relative;
+    top:70px;
+    left: 30px;
+    border-radius: 200px; 
+  }
+  .footerBtn {
+    font-size: 50px;
+    height: 60px;
+    width: 300px;
+    border-radius: 10px;
+    border: none;
+    background-color: gray;
+  }/*# sourceMappingURL=index.css.map */
+  
+  @media screen and (max-width: 500px) {
+    .container {
+      height: 100vh;
+      background-color: aquamarine;
+  }
+  .header {
+    height: 10%;
+    border: 4px solid red;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    background-color: aqua;
+  }
+  }

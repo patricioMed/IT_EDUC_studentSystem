@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="abcd.css">
+    <title>MMM</title>
+</head>
+<body>
+    <div id="content">
+<div class="container">
+
+<div class="header">
+<div class="headerLogo"></div>
+<div class="headerMenu">
+    <button class="exit" id="exitBtn">UMALIS</button>
+    <!-- <div class="headerMenu-1">Home</div>
+    <div class="headerMenu-2">Portfolio</div>
+    <div class="headerMenu-3">Contacts</div> -->
+</div>
+</div> <!-- endHeader -->
+
+<div class="main">
+<div class="mainImage">
+
+    
+</div>
+<div class="mainText">
+    <!-- <div class="mainText-1">Hello</div>
+    <div class="mainText-2">Im Patrick</div>
+    <div class="mainText-3">A WebDev From</div>
+    <div class="mainText-4">Mnl,Phl</div> -->
+</div>
+</div>
+<!-- endMain -->
+
+
+<div class="footer">
+         <button class="footerBtn1"  id="backBtn">BUMALIK</button>
+         <button class="footerBtn2"  id="nextBtn">TUMULOY</button>
+         <!-- <audio id="sound" src="./Audio/monsterKill.mp3"></audio> -->
+         <button class="footerBtn3"  id="sound" >TUNOG</button>
+         <!-- <button class="footerBtn3"  id="sound" >TUNOG</button> -->
+         <!-- <button onclick="playAudio()" class="footerBtn3"  id="sound" >TUNOG</button> -->
+     </div>
+
+</div>
+<script>
+    var audio = document.getElementById('sound');
+  
+    function playAudio() {
+      audio.play();
+    }
+  
+    function pauseAudio() {
+      audio.pause();
+    }
+  
+    function stopAudio() {
+      audio.pause();
+      audio.currentTime = 0;
+    }
+</script>
+</div>
+<!--     
+<div class="container">
+    <div class="text">Hello Screen!</div>
+</div> -->
+
+<!-- <div id="size"></div>
+<div id="sizee"></div> -->
+
+</body>
+<script src="abcd.js" ></script>
+<!-- <script src="abcdSound.js"></script> -->
+</html>

@@ -1,0 +1,6097 @@
+window.onresize = screen;
+window.onload = screen;
+
+function screen(){
+    myWidth = window.innerWidth;
+    
+    document.getElementById('size').innerHTML
+    = "Width : " + myWidth + "px";
+
+    myHeight = window.innerHeight;
+    document.getElementById('sizee').innerHTML
+    = "Height : " + myHeight + "px";
+}
+
+function changeContent(pageId) {
+    const content = document.getElementById('content');
+   content.innerHTML = '';
+   // Define the content for different "pages" within the container
+   if (pageId === 'pageOne') { //pageOne,con1B1
+       content.innerHTML = ` 
+      
+       <style>
+       #btn_Con01{
+        background-color: black;
+      }
+       #h_Con01a{
+           background-color: black;
+        height: 300px;
+        width: 1000px;
+        margin-top: 10px;
+        margin-left:25px;
+        border-radius: 20px;
+        position: relative;
+        right: 120px;
+       }
+  
+       #hcon1B1{
+        display: inline-block;
+        height: 80px;
+        width: 400px;
+        padding-top:10px;
+        margin-top: 15px;
+       }
+              
+       #hcon1B2{
+        
+        display: inline-block;
+        height: 80px;
+        width: 120px;
+        padding-top:10px;
+        margin-left:10px;
+       }
+       
+       #hcon1B3{
+        
+        display: inline-block;
+        height: 80px;
+        width: 400px;
+        padding-top:10px;
+        margin-left:10px;
+       }
+
+     </style>
+    <div id="content">
+
+    <div class="container">
+    
+    <div class="header">
+    <div class="headerLogo"></div>
+    <div class="headerMenu">
+    <button class="exit" id="exitBtn">UMALIS</button>
+        <!-- <div class="headerMenu-1">Home</div>
+        <div class="headerMenu-2">Portfolio</div>
+        <div class="headerMenu-3">Contacts</div> -->
+    </div>
+    </div> <!-- endHeader -->
+    <!-- con1 -->
+    <div class="main">
+    <div class="mainImage_con">
+    <div class="box1">
+        <div id="btn_Con01">
+        <button  id="con1B1">ya</button> 
+        <button  id="con1B2">ye</button>
+        <button  id="con1B3">yi</button>
+        <button  id="con1B4">yo</button>
+        <button  id="con1B5">yu</button>
+    </div><!-- endbtn_Con05 -->
+
+    <div id="h_Con01a">
+        <h1  id="hcon1B1">ya + pak</h1>
+        <h1  id="hcon1B2">=</h1>
+        <h1  id="hcon1B3">yapak</h1>
+
+        <h1  id="hcon1B1">ye + lo</h1>
+        <h1  id="hcon1B2">=</h1>
+        <h1  id="hcon1B3">yelo</h1>
+
+        <h1  id="hcon1B1">ye + ro</h1>
+        <h1  id="hcon1B2">=</h1>
+        <h1  id="hcon1B3">yero</h1>
+    </div><!-- endbtn_Con05 -->
+    </div><!-- endbox1 -->
+    </div><!-- endmainImage_con -->
+    </div><!-- endMain -->
+    <div class="footer">
+
+    <button id="backBtn" >BUMALIK</button>
+    <button id="nextBtn" >TUMULOY</button>
+    </div> <!-- endFooter -->
+    
+    </div>
+    <!--     
+    <div class="container">
+        <div class="text">Hello Screen!</div>
+    </div> -->
+    <!-- 
+    <div id="size"></div>
+    <div id="sizee"></div> -->
+    </div><!-- endContent -->
+       `;
+       document.getElementById('nextBtn').addEventListener('click', () => {
+           changeContent('nextBtnpage_A2');
+       });
+       document.getElementById('backBtn').addEventListener('click', () => {
+           window.location.href = "abakada.html";
+           // changeContent('cat');
+       });
+       document.getElementById('exitBtn').addEventListener('click', () => {
+           window.location.href = "abakada.html";
+           // changeContent('cat');
+       });
+
+      //  document.getElementById('con1B1').addEventListener('click', () => {
+      //   changeContent('pageOne');//btnTop_Be
+      //  });
+      //  document.getElementById('con1B2').addEventListener('click', () => {
+      //   changeContent('pageTwo');//btnTop_Be
+      //  });
+      //  document.getElementById('con1B3').addEventListener('click', () => {
+      //   changeContent('pageThree');//btnTop_Be
+      //  });
+      //  document.getElementById('con1B4').addEventListener('click', () => {
+      //   changeContent('pageFour');//btnTop_Be
+      //  });
+      //  document.getElementById('con1B5').addEventListener('click', () => {
+      //   changeContent('pageFive');//btnTop_Be
+      //  });
+       
+
+
+
+
+
+
+   }
+   else if (pageId === 'nextBtnpage_A2') { //nextBtnpage_A2
+    content.innerHTML = ` 
+    <style>
+    #btn_Con01{
+      background-color: black;
+    }
+    #h_Con01a{
+         background-color: black;
+      height: 300px;
+      width: 1000px;
+      margin-top: 10px;
+      margin-left:25px;
+      border-radius: 20px;
+      position: relative;
+      right: 120px;
+    }
+    
+    #hcon1B1{
+     
+      display: inline-block;
+      height: 80px;
+      width: 400px;
+      padding-top:10px;
+      margin-top: 15px;
+  
+    }
+
+    #hcon1B2{
+     
+     display: inline-block;
+     height: 80px;
+     width: 120px;
+     padding-top:10px;
+     margin-left:10px;
+  
+    }
+
+    #hcon1B3{
+     
+      display: inline-block;
+      height: 80px;
+      width: 400px;
+      padding-top:10px;
+      margin-left:10px;
+  
+    }
+
+  </style>
+ <div id="content">
+
+ <div class="container">
+ 
+ <div class="header">
+ <div class="headerLogo"></div>
+ <div class="headerMenu">
+ <button class="exit" id="exitBtn">UMALIS</button>
+     <!-- <div class="headerMenu-1">Home</div>
+     <div class="headerMenu-2">Portfolio</div>
+     <div class="headerMenu-3">Contacts</div> -->
+ </div>
+ </div> <!-- endHeader -->
+ <!-- con1 -->
+ <div class="main">
+ <div class="mainImage_con">
+ <div class="box1">
+     <div id="btn_Con01">
+     <button  id="con1B1">ya</button> 
+        <button  id="con1B2">ye</button>
+        <button  id="con1B3">yi</button>
+        <button  id="con1B4">yo</button>
+        <button  id="con1B5">yu</button>
+ </div><!-- endbtn_Con05 -->
+
+ <div id="h_Con01a">
+     <h1  id="hcon1B1">ya + man</h1>
+     <h1  id="hcon1B2">=</h1>
+     <h1  id="hcon1B3">yaman</h1>
+
+     <h1  id="hcon1B1">yu + ngib</h1>
+     <h1  id="hcon1B2">=</h1>
+     <h1  id="hcon1B3">yungib</h1>
+
+     <h1  id="hcon1B1">ya + kap</h1>
+     <h1  id="hcon1B2">=</h1>
+     <h1  id="hcon1B3">yakap</h1>
+ </div><!-- endbtn_Con05 -->
+ </div><!-- endbox1 -->
+ </div><!-- endmainImage_con -->
+ </div><!-- endMain -->
+ <div class="footer">
+
+ <button id="backBtn" >BUMALIK</button>
+
+ </div> <!-- endFooter -->
+ 
+ </div>
+ <!--     
+ <div class="container">
+     <div class="text">Hello Screen!</div>
+ </div> -->
+ 
+ <div id="size"></div>
+ <div id="sizee"></div>
+ </div><!-- endContent -->
+    `;
+    // document.getElementById('nextBtn').addEventListener('click', () => {
+    //     changeContent('nextBtnpage_A3');
+    // });
+    document.getElementById('backBtn').addEventListener('click', () => {
+        changeContent('pageOne');
+        // changeContent('cat');
+    });
+    document.getElementById('exitBtn').addEventListener('click', () => {
+        window.location.href = "abakada.html";
+        // changeContent('cat');
+    });
+      //  document.getElementById('con1B1').addEventListener('click', () => {
+      //   changeContent('pageOne');//btnTop_Be
+      //  });
+      //  document.getElementById('con1B2').addEventListener('click', () => {
+      //   changeContent('pageTwo');//btnTop_Be
+      //  });
+      //  document.getElementById('con1B3').addEventListener('click', () => {
+      //   changeContent('pageThree');//btnTop_Be
+      //  });
+      //  document.getElementById('con1B4').addEventListener('click', () => {
+      //   changeContent('pageFour');//btnTop_Be
+      //  });
+      //  document.getElementById('con1B5').addEventListener('click', () => {
+      //   changeContent('pageFive');//btnTop_Be
+      //  });
+}
+else if (pageId === 'nextBtnpage_A3') { //nextBtnpage_A3
+    content.innerHTML = ` 
+    <style>
+    #h_Con01a{
+     height: 300px;
+     width: 750px;
+     margin-top: 10px;
+     margin-left:25px;
+     border-radius: 20px;
+    }
+    
+    #hcon1B1{
+     
+     display: inline-block;
+     height: 80px;
+     width: 220px;
+     padding-top:10px;
+     margin-top: 15px;
+    }
+
+    #hcon1B2{
+     
+     display: inline-block;
+     height: 80px;
+     width: 120px;
+     padding-top:10px;
+     margin-left:10px;
+    }
+
+    #hcon1B3{
+     
+     display: inline-block;
+     height: 80px;
+     width: 220px;
+     padding-top:10px;
+     margin-left:10px;
+    }
+
+  </style>
+ <div id="content">
+
+ <div class="container">
+ 
+ <div class="header">
+ <div class="headerLogo"></div>
+ <div class="headerMenu">
+ <button class="exit" id="exitBtn">UMALIS</button>
+     <!-- <div class="headerMenu-1">Home</div>
+     <div class="headerMenu-2">Portfolio</div>
+     <div class="headerMenu-3">Contacts</div> -->
+ </div>
+ </div> <!-- endHeader -->
+ <!-- con1 -->
+ <div class="main">
+ <div class="mainImage_con">
+ <div class="box1">
+     <div id="btn_Con01">
+        <button  id="con1B1">a</button>
+        <button  id="con1B2">e</button>
+        <button  id="con1B3">i</button>
+        <button  id="con1B4">o</button>
+        <button  id="con1B5">u</button>
+ </div><!-- endbtn_Con05 -->
+
+ <div id="h_Con01a">
+     <h1  id="hcon1B1">A + #</h1>
+     <h1  id="hcon1B2">=</h1>
+     <h1  id="hcon1B3">#</h1>
+
+     <h1  id="hcon1B1"># + #</h1>
+     <h1  id="hcon1B2">=</h1>
+     <h1  id="hcon1B3">#</h1>
+
+     <h1  id="hcon1B1"># + #</h1>
+     <h1  id="hcon1B2">=</h1>
+     <h1  id="hcon1B3">#</h1>
+ </div><!-- endbtn_Con05 -->
+ </div><!-- endbox1 -->
+ </div><!-- endmainImage_con -->
+ </div><!-- endMain -->
+ <div class="footer">
+ <button id="backBtn" >BUMALIK</button>
+ <button id="nextBtn" >TUMULOY</button>
+
+ </div> <!-- endFooter -->
+ 
+ </div>
+ <!--     
+ <div class="container">
+     <div class="text">Hello Screen!</div>
+ </div> -->
+ 
+ <div id="size"></div>
+ <div id="sizee"></div>
+ </div><!-- endContent -->
+    `;
+    document.getElementById('nextBtn').addEventListener('click', () => {
+        changeContent('nextBtnpage_A4');
+    });
+    document.getElementById('backBtn').addEventListener('click', () => {
+        changeContent('nextBtnpage_A2');
+        // changeContent('cat');
+    });
+    document.getElementById('exitBtn').addEventListener('click', () => {
+        window.location.href = "flashcardChoices.html";
+        // changeContent('cat');
+    });
+       document.getElementById('con1B1').addEventListener('click', () => {
+        changeContent('pageOne');//btnTop_Be
+       });
+       document.getElementById('con1B2').addEventListener('click', () => {
+        changeContent('pageTwo');//btnTop_Be
+       });
+       document.getElementById('con1B3').addEventListener('click', () => {
+        changeContent('pageThree');//btnTop_Be
+       });
+       document.getElementById('con1B4').addEventListener('click', () => {
+        changeContent('pageFour');//btnTop_Be
+       });
+       document.getElementById('con1B5').addEventListener('click', () => {
+        changeContent('pageFive');//btnTop_Be
+       });
+}
+else if (pageId === 'nextBtnpage_A4') { //nextBtnpage_A4
+    content.innerHTML = ` 
+    <style>
+    #h_Con01a{
+     height: 300px;
+     width: 750px;
+     margin-top: 10px;
+     margin-left:25px;
+     border-radius: 20px;
+    }
+    #hcon1B1{
+     
+     display: inline-block;
+     height: 80px;
+     width: 220px;
+     padding-top:10px;
+     margin-top: 15px;
+    }
+
+    #hcon1B2{
+     
+     display: inline-block;
+     height: 80px;
+     width: 120px;
+     padding-top:10px;
+     margin-left:10px;
+    }
+
+    #hcon1B3{
+     
+     display: inline-block;
+     height: 80px;
+     width: 220px;
+     padding-top:10px;
+     margin-left:10px;
+    }
+
+  </style>
+ <div id="content">
+
+ <div class="container">
+ 
+ <div class="header">
+ <div class="headerLogo"></div>
+ <div class="headerMenu">
+ <button class="exit" id="exitBtn">UMALIS</button>
+     <!-- <div class="headerMenu-1">Home</div>
+     <div class="headerMenu-2">Portfolio</div>
+     <div class="headerMenu-3">Contacts</div> -->
+ </div>
+ </div> <!-- endHeader -->
+ <!-- con1 -->
+ <div class="main">
+ <div class="mainImage_con">
+ <div class="box1">
+ <div id="btn_Con01">
+ <button  id="con1B1">a</button>
+ <button  id="con1B2">e</button>
+ <button  id="con1B3">i</button>
+ <button  id="con1B4">o</button>
+ <button  id="con1B5">u</button>
+</div><!-- endbtn_Con05 -->
+
+ <div id="h_Con01a">
+ <h1  id="hcon1B1">A + #</h1>
+     <h1  id="hcon1B2">=</h1>
+     <h1  id="hcon1B3">#</h1>
+
+     <h1  id="hcon1B1"># + #</h1>
+     <h1  id="hcon1B2">=</h1>
+     <h1  id="hcon1B3">#</h1>
+
+     <h1  id="hcon1B1"># + #</h1>
+     <h1  id="hcon1B2">=</h1>
+     <h1  id="hcon1B3">#</h1>
+ </div><!-- endbtn_Con05 -->
+ </div><!-- endbox1 -->
+ </div><!-- endmainImage_con -->
+ </div><!-- endMain -->
+ <div class="footer">
+ <button id="backBtn" >BUMALIK</button>
+ <button id="nextBtn" >TUMULOY</button>
+
+ </div> <!-- endFooter -->
+ </div>
+ <!--     
+ <div class="container">
+     <div class="text">Hello Screen!</div>
+ </div> -->
+ 
+ <div id="size"></div>
+ <div id="sizee"></div>
+ </div><!-- endContent -->
+    `;
+    document.getElementById('nextBtn').addEventListener('click', () => {
+        changeContent('nextBtnpage_A5');
+    });
+    document.getElementById('backBtn').addEventListener('click', () => {
+        changeContent('nextBtnpage_A3');
+        // changeContent('cat');
+    });
+    document.getElementById('exitBtn').addEventListener('click', () => {
+        window.location.href = "flashcardChoices.html";
+        // changeContent('cat');
+    });
+       document.getElementById('con1B1').addEventListener('click', () => {
+        changeContent('pageOne');//btnTop_Be
+       });
+       document.getElementById('con1B2').addEventListener('click', () => {
+        changeContent('pageTwo');//btnTop_Be
+       });
+       document.getElementById('con1B3').addEventListener('click', () => {
+        changeContent('pageThree');//btnTop_Be
+       });
+       document.getElementById('con1B4').addEventListener('click', () => {
+        changeContent('pageFour');//btnTop_Be
+       });
+       document.getElementById('con1B5').addEventListener('click', () => {
+        changeContent('pageFive');//btnTop_Be
+       });
+}
+else if (pageId === 'nextBtnpage_A5') { //nextBtnpage_A5
+    content.innerHTML = ` 
+    <style>
+    #h_Con01a{
+     height: 300px;
+     width: 750px;
+     margin-top: 10px;
+     margin-left:25px;
+     border-radius: 20px;
+    }
+    #hcon1B1{
+     
+     display: inline-block;
+     height: 80px;
+     width: 220px;
+     padding-top:10px;
+     margin-top: 15px;
+    }
+
+    #hcon1B2{
+     
+     display: inline-block;
+     height: 80px;
+     width: 120px;
+     padding-top:10px;
+     margin-left:10px;
+    }
+
+    #hcon1B3{
+     
+     display: inline-block;
+     height: 80px;
+     width: 220px;
+     padding-top:10px;
+     margin-left:10px;
+    }
+
+  </style>
+ <div id="content">
+
+ <div class="container">
+ 
+ <div class="header">
+ <div class="headerLogo"></div>
+ <div class="headerMenu">
+ <button class="exit" id="exitBtn">UMALIS</button>
+     <!-- <div class="headerMenu-1">Home</div>
+     <div class="headerMenu-2">Portfolio</div>
+     <div class="headerMenu-3">Contacts</div> -->
+ </div>
+ </div> <!-- endHeader -->
+ <!-- con1 -->
+ <div class="main">
+ <div class="mainImage_con">
+ <div class="box1">
+ <div id="btn_Con01">
+ <button  id="con1B1">a</button>
+ <button  id="con1B2">e</button>
+ <button  id="con1B3">i</button>
+ <button  id="con1B4">o</button>
+ <button  id="con1B5">u</button>
+</div><!-- endbtn_Con05 -->
+
+ <div id="h_Con01a">
+ <h1  id="hcon1B1">A + #</h1>
+     <h1  id="hcon1B2">=</h1>
+     <h1  id="hcon1B3">#</h1>
+
+     <h1  id="hcon1B1"># + #</h1>
+     <h1  id="hcon1B2">=</h1>
+     <h1  id="hcon1B3">#</h1>
+
+     <h1  id="hcon1B1"># + #</h1>
+     <h1  id="hcon1B2">=</h1>
+     <h1  id="hcon1B3">#</h1>
+ </div><!-- endbtn_Con05 -->
+ </div><!-- endbox1 -->
+ </div><!-- endmainImage_con -->
+ </div><!-- endMain -->
+ <div class="footer">
+ <button id="backBtn" >BUMALIK</button>
+ <button id="nextBtn" >TUMULOY</button>
+
+ </div> <!-- endFooter -->
+ </div>
+ <!--     
+ <div class="container">
+     <div class="text">Hello Screen!</div>
+ </div> -->
+ 
+ <div id="size"></div>
+ <div id="sizee"></div>
+ </div><!-- endContent -->
+    `;
+    document.getElementById('nextBtn').addEventListener('click', () => {
+        changeContent('nextBtnpage_A6');
+    });
+    document.getElementById('backBtn').addEventListener('click', () => {
+        changeContent('nextBtnpage_A4');
+        // changeContent('cat');
+    });
+    document.getElementById('exitBtn').addEventListener('click', () => {
+        window.location.href = "flashcardChoices.html";
+        // changeContent('cat');
+    });
+       document.getElementById('con1B1').addEventListener('click', () => {
+        changeContent('pageOne');//btnTop_Be
+       });
+       document.getElementById('con1B2').addEventListener('click', () => {
+        changeContent('pageTwo');//btnTop_Be
+       });
+       document.getElementById('con1B3').addEventListener('click', () => {
+        changeContent('pageThree');//btnTop_Be
+       });
+       document.getElementById('con1B4').addEventListener('click', () => {
+        changeContent('pageFour');//btnTop_Be
+       });
+       document.getElementById('con1B5').addEventListener('click', () => {
+        changeContent('pageFive');//btnTop_Be
+       });
+}
+else if (pageId === 'nextBtnpage_A6') { //nextBtnpage_A6
+    content.innerHTML = ` 
+    <style>
+    #h_Con01a{
+     height: 300px;
+     width: 750px;
+     margin-top: 10px;
+     margin-left:25px;
+     border-radius: 20px;
+    }
+    #hcon1B1{
+     
+     display: inline-block;
+     height: 80px;
+     width: 220px;
+     padding-top:10px;
+     margin-top: 15px;
+    }
+
+    #hcon1B2{
+     
+     display: inline-block;
+     height: 80px;
+     width: 120px;
+     padding-top:10px;
+     margin-left:10px;
+    }
+
+    #hcon1B3{
+     
+     display: inline-block;
+     height: 80px;
+     width: 220px;
+     padding-top:10px;
+     margin-left:10px;
+    }
+
+  </style>
+ <div id="content">
+
+ <div class="container">
+ 
+ <div class="header">
+ <div class="headerLogo"></div>
+ <div class="headerMenu">
+ <button class="exit" id="exitBtn">UMALIS</button>
+     <!-- <div class="headerMenu-1">Home</div>
+     <div class="headerMenu-2">Portfolio</div>
+     <div class="headerMenu-3">Contacts</div> -->
+ </div>
+ </div> <!-- endHeader -->
+ <!-- con1 -->
+ <div class="main">
+ <div class="mainImage_con">
+ <div class="box1">
+ <div id="btn_Con01">
+ <button  id="con1B1">a</button>
+ <button  id="con1B2">e</button>
+ <button  id="con1B3">i</button>
+ <button  id="con1B4">o</button>
+ <button  id="con1B5">u</button>
+</div><!-- endbtn_Con05 -->
+
+ <div id="h_Con01a">
+ <h1  id="hcon1B1">A + #</h1>
+     <h1  id="hcon1B2">=</h1>
+     <h1  id="hcon1B3">#</h1>
+
+     <h1  id="hcon1B1"># + #</h1>
+     <h1  id="hcon1B2">=</h1>
+     <h1  id="hcon1B3">#</h1>
+
+     <h1  id="hcon1B1"># + #</h1>
+     <h1  id="hcon1B2">=</h1>
+     <h1  id="hcon1B3">#</h1>
+ </div><!-- endbtn_Con05 -->
+ </div><!-- endbox1 -->
+ </div><!-- endmainImage_con -->
+ </div><!-- endMain -->
+ <div class="footer">
+ <button id="backBtn" >BUMALIK</button>
+ <button id="nextBtn" >TUMULOY</button>
+
+ </div> <!-- endFooter -->
+ </div>
+ <!--     
+ <div class="container">
+     <div class="text">Hello Screen!</div>
+ </div> -->
+ 
+ <div id="size"></div>
+ <div id="sizee"></div>
+ </div><!-- endContent -->
+    `;
+    document.getElementById('nextBtn').addEventListener('click', () => {
+        changeContent('nextBtnpage_A7');
+    });
+    document.getElementById('backBtn').addEventListener('click', () => {
+        changeContent('nextBtnpage_A5');
+        // changeContent('cat');
+    });
+    document.getElementById('exitBtn').addEventListener('click', () => {
+        window.location.href = "flashcardChoices.html";
+        // changeContent('cat');
+    });
+       document.getElementById('con1B1').addEventListener('click', () => {
+        changeContent('pageOne');//btnTop_Be
+       });
+       document.getElementById('con1B2').addEventListener('click', () => {
+        changeContent('pageTwo');//btnTop_Be
+       });
+       document.getElementById('con1B3').addEventListener('click', () => {
+        changeContent('pageThree');//btnTop_Be
+       });
+       document.getElementById('con1B4').addEventListener('click', () => {
+        changeContent('pageFour');//btnTop_Be
+       });
+       document.getElementById('con1B5').addEventListener('click', () => {
+        changeContent('pageFive');//btnTop_Be
+       });
+}
+else if (pageId === 'nextBtnpage_A7') { //nextBtnpage_A7
+    content.innerHTML = ` 
+    <style>
+    #h_Con01a{
+     height: 300px;
+     width: 750px;
+     margin-top: 10px;
+     margin-left:25px;
+     border-radius: 20px;
+    }
+    #hcon1B1{
+     
+     display: inline-block;
+     height: 80px;
+     width: 220px;
+     padding-top:10px;
+     margin-top: 15px;
+    }
+
+    #hcon1B2{
+     
+     display: inline-block;
+     height: 80px;
+     width: 120px;
+     padding-top:10px;
+     margin-left:10px;
+    }
+
+    #hcon1B3{
+     
+     display: inline-block;
+     height: 80px;
+     width: 220px;
+     padding-top:10px;
+     margin-left:10px;
+    }
+
+  </style>
+ <div id="content">
+
+ <div class="container">
+ 
+ <div class="header">
+ <div class="headerLogo"></div>
+ <div class="headerMenu">
+ <button class="exit" id="exitBtn">UMALIS</button>
+     <!-- <div class="headerMenu-1">Home</div>
+     <div class="headerMenu-2">Portfolio</div>
+     <div class="headerMenu-3">Contacts</div> -->
+ </div>
+ </div> <!-- endHeader -->
+ <!-- con1 -->
+ <div class="main">
+ <div class="mainImage_con">
+ <div class="box1">
+ <div id="btn_Con01">
+ <button  id="con1B1">a</button>
+ <button  id="con1B2">e</button>
+ <button  id="con1B3">i</button>
+ <button  id="con1B4">o</button>
+ <button  id="con1B5">u</button>
+</div><!-- endbtn_Con05 -->
+
+ <div id="h_Con01a">
+ <h1  id="hcon1B1">A + #</h1>
+     <h1  id="hcon1B2">=</h1>
+     <h1  id="hcon1B3">#</h1>
+
+     <h1  id="hcon1B1"># + #</h1>
+     <h1  id="hcon1B2">=</h1>
+     <h1  id="hcon1B3">#</h1>
+
+     <h1  id="hcon1B1"># + #</h1>
+     <h1  id="hcon1B2">=</h1>
+     <h1  id="hcon1B3">#</h1>
+ </div><!-- endbtn_Con05 -->
+ </div><!-- endbox1 -->
+ </div><!-- endmainImage_con -->
+ </div><!-- endMain -->
+ <div class="footer">
+ <button id="backBtn" >BUMALIK</button>
+ <button id="nextBtn" >TUMULOY</button>
+
+ </div> <!-- endFooter -->
+ </div>
+ <!--     
+ <div class="container">
+     <div class="text">Hello Screen!</div>
+ </div> -->
+ 
+ <div id="size"></div>
+ <div id="sizee"></div>
+ </div><!-- endContent -->
+    `;
+    document.getElementById('nextBtn').addEventListener('click', () => {
+        changeContent('nextBtnpage_A8');
+    });
+    document.getElementById('backBtn').addEventListener('click', () => {
+        changeContent('nextBtnpage_A6');
+        // changeContent('cat');
+    });
+    document.getElementById('exitBtn').addEventListener('click', () => {
+        window.location.href = "flashcardChoices.html";
+        // changeContent('cat');
+    });
+       document.getElementById('con1B1').addEventListener('click', () => {
+        changeContent('pageOne');//btnTop_Be
+       });
+       document.getElementById('con1B2').addEventListener('click', () => {
+        changeContent('pageTwo');//btnTop_Be
+       });
+       document.getElementById('con1B3').addEventListener('click', () => {
+        changeContent('pageThree');//btnTop_Be
+       });
+       document.getElementById('con1B4').addEventListener('click', () => {
+        changeContent('pageFour');//btnTop_Be
+       });
+       document.getElementById('con1B5').addEventListener('click', () => {
+        changeContent('pageFive');//btnTop_Be
+       });
+}
+else if (pageId === 'nextBtnpage_A8') { //nextBtnpage_A8
+    content.innerHTML = ` 
+    <style>
+    #h_Con01a{
+     height: 300px;
+     width: 750px;
+     margin-top: 10px;
+     margin-left:25px;
+     border-radius: 20px;
+    }
+    #hcon1B1{
+     
+     display: inline-block;
+     height: 80px;
+     width: 220px;
+     padding-top:10px;
+     margin-top: 15px;
+    }
+
+    #hcon1B2{
+     
+     display: inline-block;
+     height: 80px;
+     width: 120px;
+     padding-top:10px;
+     margin-left:10px;
+    }
+
+    #hcon1B3{
+     
+     display: inline-block;
+     height: 80px;
+     width: 220px;
+     padding-top:10px;
+     margin-left:10px;
+    }
+
+  </style>
+ <div id="content">
+
+ <div class="container">
+ 
+ <div class="header">
+ <div class="headerLogo"></div>
+ <div class="headerMenu">
+ <button class="exit" id="exitBtn">UMALIS</button>
+     <!-- <div class="headerMenu-1">Home</div>
+     <div class="headerMenu-2">Portfolio</div>
+     <div class="headerMenu-3">Contacts</div> -->
+ </div>
+ </div> <!-- endHeader -->
+ <!-- con1 -->
+ <div class="main">
+ <div class="mainImage_con">
+ <div class="box1">
+ <div id="btn_Con01">
+ <button  id="con1B1">a</button>
+ <button  id="con1B2">e</button>
+ <button  id="con1B3">i</button>
+ <button  id="con1B4">o</button>
+ <button  id="con1B5">u</button>
+</div><!-- endbtn_Con05 -->
+
+ <div id="h_Con01a">
+ <h1  id="hcon1B1">A + #</h1>
+     <h1  id="hcon1B2">=</h1>
+     <h1  id="hcon1B3">#</h1>
+
+     <h1  id="hcon1B1"># + #</h1>
+     <h1  id="hcon1B2">=</h1>
+     <h1  id="hcon1B3">#</h1>
+
+     <h1  id="hcon1B1"># + #</h1>
+     <h1  id="hcon1B2">=</h1>
+     <h1  id="hcon1B3">#</h1>
+ </div><!-- endbtn_Con05 -->
+ </div><!-- endbox1 -->
+ </div><!-- endmainImage_con -->
+ </div><!-- endMain -->
+ <div class="footer">
+ <button id="backBtn" >BUMALIK</button>
+ <button id="nextBtn" >TUMULOY</button>
+
+ </div> <!-- endFooter -->
+ </div>
+ <!--     
+ <div class="container">
+     <div class="text">Hello Screen!</div>
+ </div> -->
+ 
+ <div id="size"></div>
+ <div id="sizee"></div>
+ </div><!-- endContent -->
+    `;
+    document.getElementById('nextBtn').addEventListener('click', () => {
+        changeContent('nextBtnpage_A9');
+    });
+    document.getElementById('backBtn').addEventListener('click', () => {
+        changeContent('nextBtnpage_A7');
+        // changeContent('cat');
+    });
+    document.getElementById('exitBtn').addEventListener('click', () => {
+        window.location.href = "flashcardChoices.html";
+        // changeContent('cat');
+    });
+       document.getElementById('con1B1').addEventListener('click', () => {
+        changeContent('pageOne');//btnTop_Be
+       });
+       document.getElementById('con1B2').addEventListener('click', () => {
+        changeContent('pageTwo');//btnTop_Be
+       });
+       document.getElementById('con1B3').addEventListener('click', () => {
+        changeContent('pageThree');//btnTop_Be
+       });
+       document.getElementById('con1B4').addEventListener('click', () => {
+        changeContent('pageFour');//btnTop_Be
+       });
+       document.getElementById('con1B5').addEventListener('click', () => {
+        changeContent('pageFive');//btnTop_Be
+       });
+}
+else if (pageId === 'nextBtnpage_A9') { //nextBtnpage_A9
+    content.innerHTML = ` 
+    <style>
+    #h_Con01a{
+     height: 300px;
+     width: 750px;
+     margin-top: 10px;
+     margin-left:25px;
+     border-radius: 20px;
+    }
+    #hcon1B1{
+     
+     display: inline-block;
+     height: 80px;
+     width: 220px;
+     padding-top:10px;
+     margin-top: 15px;
+    }
+
+    #hcon1B2{
+     
+     display: inline-block;
+     height: 80px;
+     width: 120px;
+     padding-top:10px;
+     margin-left:10px;
+    }
+
+    #hcon1B3{
+     
+     display: inline-block;
+     height: 80px;
+     width: 220px;
+     padding-top:10px;
+     margin-left:10px;
+    }
+
+  </style>
+ <div id="content">
+
+ <div class="container">
+ 
+ <div class="header">
+ <div class="headerLogo"></div>
+ <div class="headerMenu">
+ <button class="exit" id="exitBtn">UMALIS</button>
+     <!-- <div class="headerMenu-1">Home</div>
+     <div class="headerMenu-2">Portfolio</div>
+     <div class="headerMenu-3">Contacts</div> -->
+ </div>
+ </div> <!-- endHeader -->
+ <!-- con1 -->
+ <div class="main">
+ <div class="mainImage_con">
+ <div class="box1">
+ <div id="btn_Con01">
+ <button  id="con1B1">a</button>
+ <button  id="con1B2">e</button>
+ <button  id="con1B3">i</button>
+ <button  id="con1B4">o</button>
+ <button  id="con1B5">u</button>
+</div><!-- endbtn_Con05 -->
+
+ <div id="h_Con01a">
+ <h1  id="hcon1B1">A + #</h1>
+     <h1  id="hcon1B2">=</h1>
+     <h1  id="hcon1B3">#</h1>
+
+     <h1  id="hcon1B1"># + #</h1>
+     <h1  id="hcon1B2">=</h1>
+     <h1  id="hcon1B3">#</h1>
+
+     <h1  id="hcon1B1"># + #</h1>
+     <h1  id="hcon1B2">=</h1>
+     <h1  id="hcon1B3">#</h1>
+ </div><!-- endbtn_Con05 -->
+ </div><!-- endbox1 -->
+ </div><!-- endmainImage_con -->
+ </div><!-- endMain -->
+ <div class="footer">
+ <button id="backBtn" >BUMALIK</button>
+ <button id="nextBtn" >TUMULOY</button>
+
+ </div> <!-- endFooter -->
+ </div>
+ <!--     
+ <div class="container">
+     <div class="text">Hello Screen!</div>
+ </div> -->
+ 
+ <div id="size"></div>
+ <div id="sizee"></div>
+ </div><!-- endContent -->
+    `;
+    document.getElementById('nextBtn').addEventListener('click', () => {
+        changeContent('nextBtnpage_A10');
+    });
+    document.getElementById('backBtn').addEventListener('click', () => {
+        changeContent('nextBtnpage_A8');
+        // changeContent('cat');
+    });
+    document.getElementById('exitBtn').addEventListener('click', () => {
+        window.location.href = "flashcardChoices.html";
+        // changeContent('cat');
+    });
+       document.getElementById('con1B1').addEventListener('click', () => {
+        changeContent('pageOne');//btnTop_Be
+       });
+       document.getElementById('con1B2').addEventListener('click', () => {
+        changeContent('pageTwo');//btnTop_Be
+       });
+       document.getElementById('con1B3').addEventListener('click', () => {
+        changeContent('pageThree');//btnTop_Be
+       });
+       document.getElementById('con1B4').addEventListener('click', () => {
+        changeContent('pageFour');//btnTop_Be
+       });
+       document.getElementById('con1B5').addEventListener('click', () => {
+        changeContent('pageFive');//btnTop_Be
+       });
+}
+else if (pageId === 'nextBtnpage_A10') { //nextBtnpage_A10
+    content.innerHTML = ` 
+    <style>
+    #h_Con01a{
+     height: 300px;
+     width: 750px;
+     margin-top: 10px;
+     margin-left:25px;
+     border-radius: 20px;
+    }
+    #hcon1B1{
+     
+     display: inline-block;
+     height: 80px;
+     width: 220px;
+     padding-top:10px;
+     margin-top: 15px;
+    }
+
+    #hcon1B2{
+     
+     display: inline-block;
+     height: 80px;
+     width: 120px;
+     padding-top:10px;
+     margin-left:10px;
+    }
+
+    #hcon1B3{
+     
+     display: inline-block;
+     height: 80px;
+     width: 220px;
+     padding-top:10px;
+     margin-left:10px;
+    }
+
+  </style>
+ <div id="content">
+
+ <div class="container">
+ 
+ <div class="header">
+ <div class="headerLogo"></div>
+ <div class="headerMenu">
+ <button class="exit" id="exitBtn">UMALIS</button>
+     <!-- <div class="headerMenu-1">Home</div>
+     <div class="headerMenu-2">Portfolio</div>
+     <div class="headerMenu-3">Contacts</div> -->
+ </div>
+ </div> <!-- endHeader -->
+ <!-- con1 -->
+ <div class="main">
+ <div class="mainImage_con">
+ <div class="box1">
+ <div id="btn_Con01">
+ <button  id="con1B1">a</button>
+ <button  id="con1B2">e</button>
+ <button  id="con1B3">i</button>
+ <button  id="con1B4">o</button>
+ <button  id="con1B5">u</button>
+</div><!-- endbtn_Con05 -->
+
+ <div id="h_Con01a">
+ <h1  id="hcon1B1">A + #</h1>
+     <h1  id="hcon1B2">=</h1>
+     <h1  id="hcon1B3">#</h1>
+
+     <h1  id="hcon1B1"># + #</h1>
+     <h1  id="hcon1B2">=</h1>
+     <h1  id="hcon1B3">#</h1>
+
+     <h1  id="hcon1B1"># + #</h1>
+     <h1  id="hcon1B2">=</h1>
+     <h1  id="hcon1B3">#</h1>
+ </div><!-- endbtn_Con05 -->
+ </div><!-- endbox1 -->
+ </div><!-- endmainImage_con -->
+ </div><!-- endMain -->
+ <div class="footer">
+ <button id="backBtn" >BUMALIK</button>
+ <button id="nextBtn" >TUMULOY</button>
+
+ </div> <!-- endFooter -->
+ </div>
+ <!--     
+ <div class="container">
+     <div class="text">Hello Screen!</div>
+ </div> -->
+ 
+ <div id="size"></div>
+ <div id="sizee"></div>
+ </div><!-- endContent -->
+    `;
+    document.getElementById('nextBtn').addEventListener('click', () => {
+        changeContent('nextBtnpage_A11');
+    });
+    document.getElementById('backBtn').addEventListener('click', () => {
+        changeContent('nextBtnpage_A9');
+        // changeContent('cat');
+    });
+    document.getElementById('exitBtn').addEventListener('click', () => {
+        window.location.href = "flashcardChoices.html";
+        // changeContent('cat');
+    });
+       document.getElementById('con1B1').addEventListener('click', () => {
+        changeContent('pageOne');//btnTop_Be
+       });
+       document.getElementById('con1B2').addEventListener('click', () => {
+        changeContent('pageTwo');//btnTop_Be
+       });
+       document.getElementById('con1B3').addEventListener('click', () => {
+        changeContent('pageThree');//btnTop_Be
+       });
+       document.getElementById('con1B4').addEventListener('click', () => {
+        changeContent('pageFour');//btnTop_Be
+       });
+       document.getElementById('con1B5').addEventListener('click', () => {
+        changeContent('pageFive');//btnTop_Be
+       });
+}
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+if (pageId === 'pageTwo') { //pageTwo,con1B2 /////////////////////////////////////////////////////////////////////////////////////////////////////
+    content.innerHTML = ` 
+    <style>
+    #h_Con01e{
+     height: 300px;
+     width: 750px;
+     margin-top: 10px;
+     margin-left:25px;
+     border-radius: 20px;
+    }
+    
+    #hcon1B1{
+     display: inline-block;
+     height: 80px;
+     width: 220px;
+     padding-top:10px;
+     margin-top: 15px;
+    }
+
+    #hcon1B2{
+     
+     display: inline-block;
+     height: 80px;
+     width: 120px;
+     padding-top:10px;
+     margin-left:10px;
+    }
+
+    #hcon1B3{
+     
+     display: inline-block;
+     height: 80px;
+     width: 220px;
+     padding-top:10px;
+     margin-left:10px;
+    }
+
+  </style>
+ <div id="content">
+
+ <div class="container">
+ 
+ <div class="header">
+ <div class="headerLogo"></div>
+ <div class="headerMenu">
+ <button class="exit" id="exitBtn">UMALIS</button>
+     <!-- <div class="headerMenu-1">Home</div>
+     <div class="headerMenu-2">Portfolio</div>
+     <div class="headerMenu-3">Contacts</div> -->
+ </div>
+ </div> <!-- endHeader -->
+ <!-- con1 -->
+ <div class="main">
+ <div class="mainImage_con">
+ <div class="box1">
+ <div id="btn_Con02">
+ <button  id="con1B1">nga</button>
+  <button  id="con1B2">nge</button>
+ <button  id="con1B3">ngi</button>
+ <button  id="con1B4">ngo</button>
+ <button  id="con1B5">ngu</button>
+</div><!-- endbtn_Con05 -->
+
+ <div id="h_Con01e">
+ <h1  id="hcon1B1">he + he</h1>
+     <h1  id="hcon1B2">=</h1>
+     <h1  id="hcon1B3">hehe</h1>
+
+     <h1  id="hcon1B1"># + #</h1>
+     <h1  id="hcon1B2">=</h1>
+     <h1  id="hcon1B3">#</h1>
+
+     <h1  id="hcon1B1"># + #</h1>
+     <h1  id="hcon1B2">=</h1>
+     <h1  id="hcon1B3">#</h1>
+ </div><!-- endbtn_Con05 -->
+ </div><!-- endbox1 -->
+ </div><!-- endmainImage_con -->
+ </div><!-- endMain -->
+ <div class="footer">
+ <button id="backBtn" >BUMALIK</button>
+ <button id="nextBtn" >TUMULOY</button>
+
+ </div> <!-- endFooter -->
+ 
+ </div>
+ <!--     
+ <div class="container">
+     <div class="text">Hello Screen!</div>
+ </div> -->
+ 
+ <div id="size"></div>
+ <div id="sizee"></div>
+ </div><!-- endContent -->
+    `;
+    document.getElementById('nextBtn').addEventListener('click', () => {
+        changeContent('nextBtnpage_E2');
+    });
+    document.getElementById('backBtn').addEventListener('click', () => {
+        window.location.href = "abakada.html";
+        // changeContent('cat');
+    });
+    document.getElementById('exitBtn').addEventListener('click', () => {
+        window.location.href = "flashcardChoices.html";
+        // changeContent('cat');
+    });
+       document.getElementById('con1B1').addEventListener('click', () => {
+        changeContent('pageOne');//btnTop_Be
+       });
+       document.getElementById('con1B2').addEventListener('click', () => {
+        changeContent('pageTwo');//btnTop_Be
+       });
+       document.getElementById('con1B3').addEventListener('click', () => {
+        changeContent('pageThree');//btnTop_Be
+       });
+       document.getElementById('con1B4').addEventListener('click', () => {
+        changeContent('pageFour');//btnTop_Be
+       });
+       document.getElementById('con1B5').addEventListener('click', () => {
+        changeContent('pageFive');//btnTop_Be
+       });
+  
+}
+else if (pageId === 'nextBtnpage_E2') { //nextBtnpage_A2
+ content.innerHTML = ` 
+ <style>
+ #h_Con01e{
+  height: 300px;
+  width: 750px;
+  margin-top: 10px;
+  margin-left:25px;
+  border-radius: 20px;
+ }
+ 
+ #hcon1B1{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-top: 15px;
+ }
+
+ #hcon1B2{
+  
+  display: inline-block;
+  height: 80px;
+  width: 120px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+ #hcon1B3{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+</style>
+<div id="content">
+
+<div class="container">
+
+<div class="header">
+<div class="headerLogo"></div>
+<div class="headerMenu">
+<button class="exit" id="exitBtn">UMALIS</button>
+  <!-- <div class="headerMenu-1">Home</div>
+  <div class="headerMenu-2">Portfolio</div>
+  <div class="headerMenu-3">Contacts</div> -->
+</div>
+</div> <!-- endHeader -->
+<!-- con1 -->
+<div class="main">
+<div class="mainImage_con">
+<div class="box1">
+<div id="btn_Con02">
+<button  id="con1B1">a</button>
+<button  id="con1B2">e</button>
+<button  id="con1B3">i</button>
+<button  id="con1B4">o</button>
+<button  id="con1B5">u</button>
+</div><!-- endbtn_Con05 -->
+
+<div id="h_Con01e">
+<h1  id="hcon1B1">E + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+</div><!-- endbtn_Con05 -->
+</div><!-- endbox1 -->
+</div><!-- endmainImage_con -->
+</div><!-- endMain -->
+<div class="footer">
+ <button id="backBtn" >BUMALIK</button>
+<button id="nextBtn" >TUMULOY</button>
+</div> <!-- endFooter -->
+
+</div>
+<!--     
+<div class="container">
+  <div class="text">Hello Screen!</div>
+</div> -->
+
+<div id="size"></div>
+<div id="sizee"></div>
+</div><!-- endContent -->
+ `;
+ document.getElementById('nextBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_E3');
+ });
+ document.getElementById('backBtn').addEventListener('click', () => {
+     changeContent('pageTwo');
+     // changeContent('cat');
+ });
+ document.getElementById('exitBtn').addEventListener('click', () => {
+     window.location.href = "flashcardChoices.html";
+     // changeContent('cat');
+ });
+ document.getElementById('con1B1').addEventListener('click', () => {
+    changeContent('pageOne');//btnTop_Be
+   });
+   document.getElementById('con1B2').addEventListener('click', () => {
+    changeContent('pageTwo');//btnTop_Be
+   });
+   document.getElementById('con1B3').addEventListener('click', () => {
+    changeContent('pageThree');//btnTop_Be
+   });
+   document.getElementById('con1B4').addEventListener('click', () => {
+    changeContent('pageFour');//btnTop_Be
+   });
+   document.getElementById('con1B5').addEventListener('click', () => {
+    changeContent('pageFive');//btnTop_Be
+   });
+}
+else if (pageId === 'nextBtnpage_E3') { //nextBtnpage_E3
+ content.innerHTML = ` 
+ <style>
+ #h_Con01e{
+  height: 300px;
+  width: 750px;
+  margin-top: 10px;
+  margin-left:25px;
+  border-radius: 20px;
+ }
+ 
+ #hcon1B1{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-top: 15px;
+ }
+
+ #hcon1B2{
+  
+  display: inline-block;
+  height: 80px;
+  width: 120px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+ #hcon1B3{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+</style>
+<div id="content">
+
+<div class="container">
+
+<div class="header">
+<div class="headerLogo"></div>
+<div class="headerMenu">
+<button class="exit" id="exitBtn">UMALIS</button>
+  <!-- <div class="headerMenu-1">Home</div>
+  <div class="headerMenu-2">Portfolio</div>
+  <div class="headerMenu-3">Contacts</div> -->
+</div>
+</div> <!-- endHeader -->
+<!-- con1 -->
+<div class="main">
+<div class="mainImage_con">
+<div class="box1">
+<div id="btn_Con02">
+<button  id="con1B1">a</button>
+<button  id="con1B2">e</button>
+<button  id="con1B3">i</button>
+<button  id="con1B4">o</button>
+<button  id="con1B5">u</button>
+</div><!-- endbtn_Con05 -->
+
+<div id="h_Con01e">
+<h1  id="hcon1B1">E + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+</div><!-- endbtn_Con05 -->
+</div><!-- endbox1 -->
+</div><!-- endmainImage_con -->
+</div><!-- endMain -->
+<div class="footer">
+ <button id="backBtn" >BUMALIK</button>
+<button id="nextBtn" >TUMULOY</button>
+</div> <!-- endFooter -->
+
+</div>
+<!--     
+<div class="container">
+  <div class="text">Hello Screen!</div>
+</div> -->
+
+<div id="size"></div>
+<div id="sizee"></div>
+</div><!-- endContent -->
+ `;
+ document.getElementById('nextBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_E4');
+ });
+ document.getElementById('backBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_E2');
+     // changeContent('cat');
+ });
+ document.getElementById('exitBtn').addEventListener('click', () => {
+     window.location.href = "flashcardChoices.html";
+     // changeContent('cat');
+ });
+   document.getElementById('con1B1').addEventListener('click', () => {
+    changeContent('pageOne');//btnTop_Be
+   });
+   document.getElementById('con1B2').addEventListener('click', () => {
+    changeContent('pageTwo');//btnTop_Be
+   });
+   document.getElementById('con1B3').addEventListener('click', () => {
+    changeContent('pageThree');//btnTop_Be
+   });
+   document.getElementById('con1B4').addEventListener('click', () => {
+    changeContent('pageFour');//btnTop_Be
+   });
+   document.getElementById('con1B5').addEventListener('click', () => {
+    changeContent('pageFive');//btnTop_Be
+   });
+}
+else if (pageId === 'nextBtnpage_E4') { //nextBtnpage_E4
+ content.innerHTML = ` 
+ <style>
+ #h_Con01e{
+  height: 300px;
+  width: 750px;
+  margin-top: 10px;
+  margin-left:25px;
+  border-radius: 20px;
+ }
+ #hcon1B1{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-top: 15px;
+ }
+
+ #hcon1B2{
+  
+  display: inline-block;
+  height: 80px;
+  width: 120px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+ #hcon1B3{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+</style>
+<div id="content">
+
+<div class="container">
+
+<div class="header">
+<div class="headerLogo"></div>
+<div class="headerMenu">
+<button class="exit" id="exitBtn">UMALIS</button>
+  <!-- <div class="headerMenu-1">Home</div>
+  <div class="headerMenu-2">Portfolio</div>
+  <div class="headerMenu-3">Contacts</div> -->
+</div>
+</div> <!-- endHeader -->
+<!-- con1 -->
+<div class="main">
+<div class="mainImage_con">
+<div class="box1">
+<div id="btn_Con02">
+<button  id="con1B1">a</button>
+<button  id="con1B2">e</button>
+<button  id="con1B3">i</button>
+<button  id="con1B4">o</button>
+<button  id="con1B5">u</button>
+</div><!-- endbtn_Con05 -->
+
+<div id="h_Con01e">
+<h1  id="hcon1B1">E + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+</div><!-- endbtn_Con05 -->
+</div><!-- endbox1 -->
+</div><!-- endmainImage_con -->
+</div><!-- endMain -->
+<div class="footer">
+ <button id="backBtn" >BUMALIK</button>
+<button id="nextBtn" >TUMULOY</button>
+</div> <!-- endFooter -->
+</div>
+<!--     
+<div class="container">
+  <div class="text">Hello Screen!</div>
+</div> -->
+
+<div id="size"></div>
+<div id="sizee"></div>
+</div><!-- endContent -->
+ `;
+ document.getElementById('nextBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_E5');
+ });
+ document.getElementById('backBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_E3');
+     // changeContent('cat');
+ });
+ document.getElementById('exitBtn').addEventListener('click', () => {
+     window.location.href = "flashcardChoices.html";
+     // changeContent('cat');
+ });
+   document.getElementById('con1B1').addEventListener('click', () => {
+    changeContent('pageOne');//btnTop_Be
+   });
+   document.getElementById('con1B2').addEventListener('click', () => {
+    changeContent('pageTwo');//btnTop_Be
+   });
+   document.getElementById('con1B3').addEventListener('click', () => {
+    changeContent('pageThree');//btnTop_Be
+   });
+   document.getElementById('con1B4').addEventListener('click', () => {
+    changeContent('pageFour');//btnTop_Be
+   });
+   document.getElementById('con1B5').addEventListener('click', () => {
+    changeContent('pageFive');//btnTop_Be
+   });
+}
+else if (pageId === 'nextBtnpage_E5') { //nextBtnpage_E5
+ content.innerHTML = ` 
+ <style>
+ #h_Con01e{
+  height: 300px;
+  width: 750px;
+  margin-top: 10px;
+  margin-left:25px;
+  border-radius: 20px;
+ }
+ #hcon1B1{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-top: 15px;
+ }
+
+ #hcon1B2{
+  
+  display: inline-block;
+  height: 80px;
+  width: 120px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+ #hcon1B3{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+</style>
+<div id="content">
+
+<div class="container">
+
+<div class="header">
+<div class="headerLogo"></div>
+<div class="headerMenu">
+<button class="exit" id="exitBtn">UMALIS</button>
+  <!-- <div class="headerMenu-1">Home</div>
+  <div class="headerMenu-2">Portfolio</div>
+  <div class="headerMenu-3">Contacts</div> -->
+</div>
+</div> <!-- endHeader -->
+<!-- con1 -->
+<div class="main">
+<div class="mainImage_con">
+<div class="box1">
+<div id="btn_Con02">
+<button  id="con1B1">a</button>
+<button  id="con1B2">e</button>
+<button  id="con1B3">i</button>
+<button  id="con1B4">o</button>
+<button  id="con1B5">u</button>
+</div><!-- endbtn_Con05 -->
+
+<div id="h_Con01e">
+<h1  id="hcon1B1">E + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+</div><!-- endbtn_Con05 -->
+</div><!-- endbox1 -->
+</div><!-- endmainImage_con -->
+</div><!-- endMain -->
+<div class="footer">
+ <button id="backBtn" >BUMALIK</button>
+<button id="nextBtn" >TUMULOY</button>
+</div> <!-- endFooter -->
+</div>
+<!--     
+<div class="container">
+  <div class="text">Hello Screen!</div>
+</div> -->
+
+<div id="size"></div>
+<div id="sizee"></div>
+</div><!-- endContent -->
+ `;
+ document.getElementById('nextBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_E6');
+ });
+ document.getElementById('backBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_E4');
+     // changeContent('cat');
+ });
+ document.getElementById('exitBtn').addEventListener('click', () => {
+     window.location.href = "flashcardChoices.html";
+     // changeContent('cat');
+ });
+   document.getElementById('con1B1').addEventListener('click', () => {
+    changeContent('pageOne');//btnTop_Be
+   });
+   document.getElementById('con1B2').addEventListener('click', () => {
+    changeContent('pageTwo');//btnTop_Be
+   });
+   document.getElementById('con1B3').addEventListener('click', () => {
+    changeContent('pageThree');//btnTop_Be
+   });
+   document.getElementById('con1B4').addEventListener('click', () => {
+    changeContent('pageFour');//btnTop_Be
+   });
+   document.getElementById('con1B5').addEventListener('click', () => {
+    changeContent('pageFive');//btnTop_Be
+   });
+}
+else if (pageId === 'nextBtnpage_E6') { //nextBtnpage_A6
+ content.innerHTML = ` 
+ <style>
+ #h_Con01e{
+  height: 300px;
+  width: 750px;
+  margin-top: 10px;
+  margin-left:25px;
+  border-radius: 20px;
+ }
+ #hcon1B1{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-top: 15px;
+ }
+
+ #hcon1B2{
+  
+  display: inline-block;
+  height: 80px;
+  width: 120px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+ #hcon1B3{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+</style>
+<div id="content">
+
+<div class="container">
+
+<div class="header">
+<div class="headerLogo"></div>
+<div class="headerMenu">
+<button class="exit" id="exitBtn">UMALIS</button>
+  <!-- <div class="headerMenu-1">Home</div>
+  <div class="headerMenu-2">Portfolio</div>
+  <div class="headerMenu-3">Contacts</div> -->
+</div>
+</div> <!-- endHeader -->
+<!-- con1 -->
+<div class="main">
+<div class="mainImage_con">
+<div class="box1">
+<div id="btn_Con02">
+<button  id="con1B1">a</button>
+<button  id="con1B2">e</button>
+<button  id="con1B3">i</button>
+<button  id="con1B4">o</button>
+<button  id="con1B5">u</button>
+</div><!-- endbtn_Con05 -->
+
+<div id="h_Con01e">
+<h1  id="hcon1B1">E + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+</div><!-- endbtn_Con05 -->
+</div><!-- endbox1 -->
+</div><!-- endmainImage_con -->
+</div><!-- endMain -->
+<div class="footer">
+ <button id="backBtn" >BUMALIK</button>
+<button id="nextBtn" >TUMULOY</button>
+</div> <!-- endFooter -->
+</div>
+<!--     
+<div class="container">
+  <div class="text">Hello Screen!</div>
+</div> -->
+
+<div id="size"></div>
+<div id="sizee"></div>
+</div><!-- endContent -->
+ `;
+ document.getElementById('nextBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_E7');
+ });
+ document.getElementById('backBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_E5');
+     // changeContent('cat');
+ });
+ document.getElementById('exitBtn').addEventListener('click', () => {
+     window.location.href = "flashcardChoices.html";
+     // changeContent('cat');
+ });
+   document.getElementById('con1B1').addEventListener('click', () => {
+    changeContent('pageOne');//btnTop_Be
+   });
+   document.getElementById('con1B2').addEventListener('click', () => {
+    changeContent('pageTwo');//btnTop_Be
+   });
+   document.getElementById('con1B3').addEventListener('click', () => {
+    changeContent('pageThree');//btnTop_Be
+   });
+   document.getElementById('con1B4').addEventListener('click', () => {
+    changeContent('pageFour');//btnTop_Be
+   });
+   document.getElementById('con1B5').addEventListener('click', () => {
+    changeContent('pageFive');//btnTop_Be
+   });
+}
+else if (pageId === 'nextBtnpage_E7') { //nextBtnpage_A7
+ content.innerHTML = ` 
+ <style>
+ #h_Con01e{
+  height: 300px;
+  width: 750px;
+  margin-top: 10px;
+  margin-left:25px;
+  border-radius: 20px;
+ }
+ #hcon1B1{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-top: 15px;
+ }
+
+ #hcon1B2{
+  
+  display: inline-block;
+  height: 80px;
+  width: 120px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+ #hcon1B3{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+</style>
+<div id="content">
+
+<div class="container">
+
+<div class="header">
+<div class="headerLogo"></div>
+<div class="headerMenu">
+<button class="exit" id="exitBtn">UMALIS</button>
+  <!-- <div class="headerMenu-1">Home</div>
+  <div class="headerMenu-2">Portfolio</div>
+  <div class="headerMenu-3">Contacts</div> -->
+</div>
+</div> <!-- endHeader -->
+<!-- con1 -->
+<div class="main">
+<div class="mainImage_con">
+<div class="box1">
+<div id="btn_Con02">
+<button  id="con1B1">a</button>
+<button  id="con1B2">e</button>
+<button  id="con1B3">i</button>
+<button  id="con1B4">o</button>
+<button  id="con1B5">u</button>
+</div><!-- endbtn_Con05 -->
+
+<div id="h_Con01e">
+<h1  id="hcon1B1">E + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+</div><!-- endbtn_Con05 -->
+</div><!-- endbox1 -->
+</div><!-- endmainImage_con -->
+</div><!-- endMain -->
+<div class="footer">
+ <button id="backBtn" >BUMALIK</button>
+<button id="nextBtn" >TUMULOY</button>
+</div> <!-- endFooter -->
+</div>
+<!--     
+<div class="container">
+  <div class="text">Hello Screen!</div>
+</div> -->
+
+<div id="size"></div>
+<div id="sizee"></div>
+</div><!-- endContent -->
+ `;
+ document.getElementById('nextBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_E8');
+ });
+ document.getElementById('backBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_E6');
+     // changeContent('cat');
+ });
+ document.getElementById('exitBtn').addEventListener('click', () => {
+     window.location.href = "flashcardChoices.html";
+     // changeContent('cat');
+ });
+   document.getElementById('con1B1').addEventListener('click', () => {
+    changeContent('pageOne');//btnTop_Be
+   });
+   document.getElementById('con1B2').addEventListener('click', () => {
+    changeContent('pageTwo');//btnTop_Be
+   });
+   document.getElementById('con1B3').addEventListener('click', () => {
+    changeContent('pageThree');//btnTop_Be
+   });
+   document.getElementById('con1B4').addEventListener('click', () => {
+    changeContent('pageFour');//btnTop_Be
+   });
+   document.getElementById('con1B5').addEventListener('click', () => {
+    changeContent('pageFive');//btnTop_Be
+   });
+}
+else if (pageId === 'nextBtnpage_E8') { //nextBtnpage_A8
+ content.innerHTML = ` 
+ <style>
+ #h_Con01e{
+  height: 300px;
+  width: 750px;
+  margin-top: 10px;
+  margin-left:25px;
+  border-radius: 20px;
+ }
+ #hcon1B1{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-top: 15px;
+ }
+
+ #hcon1B2{
+  
+  display: inline-block;
+  height: 80px;
+  width: 120px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+ #hcon1B3{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+</style>
+<div id="content">
+
+<div class="container">
+
+<div class="header">
+<div class="headerLogo"></div>
+<div class="headerMenu">
+<button class="exit" id="exitBtn">UMALIS</button>
+  <!-- <div class="headerMenu-1">Home</div>
+  <div class="headerMenu-2">Portfolio</div>
+  <div class="headerMenu-3">Contacts</div> -->
+</div>
+</div> <!-- endHeader -->
+<!-- con1 -->
+<div class="main">
+<div class="mainImage_con">
+<div class="box1">
+<div id="btn_Con02">
+<button  id="con1B1">a</button>
+<button  id="con1B2">e</button>
+<button  id="con1B3">i</button>
+<button  id="con1B4">o</button>
+<button  id="con1B5">u</button>
+</div><!-- endbtn_Con05 -->
+
+<div id="h_Con01e">
+<h1  id="hcon1B1">E + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+</div><!-- endbtn_Con05 -->
+</div><!-- endbox1 -->
+</div><!-- endmainImage_con -->
+</div><!-- endMain -->
+<div class="footer">
+ <button id="backBtn" >BUMALIK</button>
+<button id="nextBtn" >TUMULOY</button>
+</div> <!-- endFooter -->
+</div>
+<!--     
+<div class="container">
+  <div class="text">Hello Screen!</div>
+</div> -->
+
+<div id="size"></div>
+<div id="sizee"></div>
+</div><!-- endContent -->
+ `;
+ document.getElementById('nextBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_E9');
+ });
+ document.getElementById('backBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_E7');
+     // changeContent('cat');
+ });
+ document.getElementById('exitBtn').addEventListener('click', () => {
+     window.location.href = "flashcardChoices.html";
+     // changeContent('cat');
+ });
+   document.getElementById('con1B1').addEventListener('click', () => {
+    changeContent('pageOne');//btnTop_Be
+   });
+   document.getElementById('con1B2').addEventListener('click', () => {
+    changeContent('pageTwo');//btnTop_Be
+   });
+   document.getElementById('con1B3').addEventListener('click', () => {
+    changeContent('pageThree');//btnTop_Be
+   });
+   document.getElementById('con1B4').addEventListener('click', () => {
+    changeContent('pageFour');//btnTop_Be
+   });
+   document.getElementById('con1B5').addEventListener('click', () => {
+    changeContent('pageFive');//btnTop_Be
+   });
+}
+else if (pageId === 'nextBtnpage_E9') { //nextBtnpage_A9
+ content.innerHTML = ` 
+ <style>
+ #h_Con01e{
+  height: 300px;
+  width: 750px;
+  margin-top: 10px;
+  margin-left:25px;
+  border-radius: 20px;
+ }
+ #hcon1B1{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-top: 15px;
+ }
+
+ #hcon1B2{
+  
+  display: inline-block;
+  height: 80px;
+  width: 120px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+ #hcon1B3{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+</style>
+<div id="content">
+
+<div class="container">
+
+<div class="header">
+<div class="headerLogo"></div>
+<div class="headerMenu">
+<button class="exit" id="exitBtn">UMALIS</button>
+  <!-- <div class="headerMenu-1">Home</div>
+  <div class="headerMenu-2">Portfolio</div>
+  <div class="headerMenu-3">Contacts</div> -->
+</div>
+</div> <!-- endHeader -->
+<!-- con1 -->
+<div class="main">
+<div class="mainImage_con">
+<div class="box1">
+<div id="btn_Con02">
+<button  id="con1B1">a</button>
+<button  id="con1B2">e</button>
+<button  id="con1B3">i</button>
+<button  id="con1B4">o</button>
+<button  id="con1B5">u</button>
+</div><!-- endbtn_Con05 -->
+
+<div id="h_Con01e">
+<h1  id="hcon1B1">E + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+</div><!-- endbtn_Con05 -->
+</div><!-- endbox1 -->
+</div><!-- endmainImage_con -->
+</div><!-- endMain -->
+<div class="footer">
+ <button id="backBtn" >BUMALIK</button>
+<button id="nextBtn" >TUMULOY</button>
+</div> <!-- endFooter -->
+</div>
+<!--     
+<div class="container">
+  <div class="text">Hello Screen!</div>
+</div> -->
+
+<div id="size"></div>
+<div id="sizee"></div>
+</div><!-- endContent -->
+ `;
+ document.getElementById('nextBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_E10');
+ });
+ document.getElementById('backBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_E8');
+     // changeContent('cat');
+ });
+ document.getElementById('exitBtn').addEventListener('click', () => {
+     window.location.href = "flashcardChoices.html";
+     // changeContent('cat');
+ });
+   document.getElementById('con1B1').addEventListener('click', () => {
+    changeContent('pageOne');//btnTop_Be
+   });
+   document.getElementById('con1B2').addEventListener('click', () => {
+    changeContent('pageTwo');//btnTop_Be
+   });
+   document.getElementById('con1B3').addEventListener('click', () => {
+    changeContent('pageThree');//btnTop_Be
+   });
+   document.getElementById('con1B4').addEventListener('click', () => {
+    changeContent('pageFour');//btnTop_Be
+   });
+   document.getElementById('con1B5').addEventListener('click', () => {
+    changeContent('pageFive');//btnTop_Be
+   });
+}
+else if (pageId === 'nextBtnpage_E10') { //nextBtnpage_A10
+ content.innerHTML = ` 
+ <style>
+ #h_Con01e{
+  height: 300px;
+  width: 750px;
+  margin-top: 10px;
+  margin-left:25px;
+  border-radius: 20px;
+ }
+ #hcon1B1{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-top: 15px;
+ }
+
+ #hcon1B2{
+  
+  display: inline-block;
+  height: 80px;
+  width: 120px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+ #hcon1B3{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+</style>
+<div id="content">
+
+<div class="container">
+
+<div class="header">
+<div class="headerLogo"></div>
+<div class="headerMenu">
+<button class="exit" id="exitBtn">UMALIS</button>
+  <!-- <div class="headerMenu-1">Home</div>
+  <div class="headerMenu-2">Portfolio</div>
+  <div class="headerMenu-3">Contacts</div> -->
+</div>
+</div> <!-- endHeader -->
+<!-- con1 -->
+<div class="main">
+<div class="mainImage_con">
+<div class="box1">
+<div id="btn_Con02">
+<button  id="con1B1">a</button>
+<button  id="con1B2">e</button>
+<button  id="con1B3">i</button>
+<button  id="con1B4">o</button>
+<button  id="con1B5">u</button>
+</div><!-- endbtn_Con05 -->
+
+<div id="h_Con01e">
+<h1  id="hcon1B1">E + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+</div><!-- endbtn_Con05 -->
+</div><!-- endbox1 -->
+</div><!-- endmainImage_con -->
+</div><!-- endMain -->
+<div class="footer">
+ <button id="backBtn" >BUMALIK</button>
+<button id="nextBtn" >TUMULOY</button>
+</div> <!-- endFooter -->
+</div>
+<!--     
+<div class="container">
+  <div class="text">Hello Screen!</div>
+</div> -->
+
+<div id="size"></div>
+<div id="sizee"></div>
+</div><!-- endContent -->
+ `;
+ document.getElementById('nextBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_E11');
+ });
+ document.getElementById('backBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_E9');
+     // changeContent('cat');
+ });
+ document.getElementById('exitBtn').addEventListener('click', () => {
+     window.location.href = "flashcardChoices.html";
+     // changeContent('cat');
+ });
+   document.getElementById('con1B1').addEventListener('click', () => {
+    changeContent('pageOne');//btnTop_Be
+   });
+   document.getElementById('con1B2').addEventListener('click', () => {
+    changeContent('pageTwo');//btnTop_Be
+   });
+   document.getElementById('con1B3').addEventListener('click', () => {
+    changeContent('pageThree');//btnTop_Be
+   });
+   document.getElementById('con1B4').addEventListener('click', () => {
+    changeContent('pageFour');//btnTop_Be
+   });
+   document.getElementById('con1B5').addEventListener('click', () => {
+    changeContent('pageFive');//btnTop_Be
+   });
+}
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+if (pageId === 'pageThree') { //pageTwo,con1B3
+    content.innerHTML = ` 
+    <style>
+    #h_Con01i{
+
+     height: 300px;
+     width: 750px;
+     margin-top: 10px;
+     margin-left:25px;
+     border-radius: 20px;
+    }
+    
+    #hcon1B1{
+     
+     display: inline-block;
+     height: 80px;
+     width: 220px;
+     padding-top:10px;
+     margin-top: 15px;
+    }
+
+    #hcon1B2{
+     
+     display: inline-block;
+     height: 80px;
+     width: 120px;
+     padding-top:10px;
+     margin-left:10px;
+    }
+
+    #hcon1B3{
+     
+     display: inline-block;
+     height: 80px;
+     width: 220px;
+     padding-top:10px;
+     margin-left:10px;
+    }
+
+  </style>
+ <div id="content">
+
+ <div class="container">
+ 
+ <div class="header">
+ <div class="headerLogo"></div>
+ <div class="headerMenu">
+ <button class="exit" id="exitBtn">UMALIS</button>
+     <!-- <div class="headerMenu-1">Home</div>
+     <div class="headerMenu-2">Portfolio</div>
+     <div class="headerMenu-3">Contacts</div> -->
+ </div>
+ </div> <!-- endHeader -->
+ <!-- con1 -->
+ <div class="main">
+ <div class="mainImage_con">
+ <div class="box1">
+ <div id="btn_Con03">
+ <button  id="con1B1">nga</button>
+  <button  id="con1B2">nge</button>
+ <button  id="con1B3">ngi</button>
+ <button  id="con1B4">ngo</button>
+ <button  id="con1B5">ngu</button>
+</div><!-- endbtn_Con05 -->
+
+ <div id="h_Con01i">
+ <h1  id="hcon1B1">hi+ hi</h1>
+     <h1  id="hcon1B2">=</h1>
+     <h1  id="hcon1B3">hihi</h1>
+
+     <h1  id="hcon1B1"># + #</h1>
+     <h1  id="hcon1B2">=</h1>
+     <h1  id="hcon1B3">#</h1>
+
+     <h1  id="hcon1B1"># + #</h1>
+     <h1  id="hcon1B2">=</h1>
+     <h1  id="hcon1B3">#</h1>
+ </div><!-- endbtn_Con05 -->
+ </div><!-- endbox1 -->
+ </div><!-- endmainImage_con -->
+ </div><!-- endMain -->
+ <div class="footer">
+ <button id="backBtn" >BUMALIK</button>
+ <button id="nextBtn" >TUMULOY</button>
+
+ </div> <!-- endFooter -->
+ 
+ </div>
+ <!--     
+ <div class="container">
+     <div class="text">Hello Screen!</div>
+ </div> -->
+ 
+ <div id="size"></div>
+ <div id="sizee"></div>
+ </div><!-- endContent -->
+    `;
+    document.getElementById('nextBtn').addEventListener('click', () => {
+        changeContent('nextBtnpage_I2');
+    });
+    document.getElementById('backBtn').addEventListener('click', () => {
+        window.location.href = "abakada.html";
+        // changeContent('cat');
+    });
+    document.getElementById('exitBtn').addEventListener('click', () => {
+        window.location.href = "flashcardChoices.html";
+        // changeContent('cat');
+    });
+       document.getElementById('con1B1').addEventListener('click', () => {
+        changeContent('pageOne');//btnTop_Be
+       });
+       document.getElementById('con1B2').addEventListener('click', () => {
+        changeContent('pageTwo');//btnTop_Be
+       });
+       document.getElementById('con1B3').addEventListener('click', () => {
+        changeContent('pageThree');//btnTop_Be
+       });
+       document.getElementById('con1B4').addEventListener('click', () => {
+        changeContent('pageFour');//btnTop_Be
+       });
+       document.getElementById('con1B5').addEventListener('click', () => {
+        changeContent('pageFive');//btnTop_Be
+       });
+  
+}
+else if (pageId === 'nextBtnpage_I2') { //nextBtnpage_A2
+ content.innerHTML = ` 
+ <style>
+ #h_Con01i{
+
+  height: 300px;
+  width: 750px;
+  margin-top: 10px;
+  margin-left:25px;
+  border-radius: 20px;
+ }
+ 
+ #hcon1B1{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-top: 15px;
+ }
+
+ #hcon1B2{
+  
+  display: inline-block;
+  height: 80px;
+  width: 120px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+ #hcon1B3{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+</style>
+<div id="content">
+
+<div class="container">
+
+<div class="header">
+<div class="headerLogo"></div>
+<div class="headerMenu">
+<button class="exit" id="exitBtn">UMALIS</button>
+  <!-- <div class="headerMenu-1">Home</div>
+  <div class="headerMenu-2">Portfolio</div>
+  <div class="headerMenu-3">Contacts</div> -->
+</div>
+</div> <!-- endHeader -->
+<!-- con1 -->
+<div class="main">
+<div class="mainImage_con">
+<div class="box1">
+<div id="btn_Con03">
+<button  id="con1B1">a</button>
+<button  id="con1B2">e</button>
+<button  id="con1B3">i</button>
+<button  id="con1B4">o</button>
+<button  id="con1B5">u</button>
+</div><!-- endbtn_Con05 -->
+
+<div id="h_Con01i">
+<h1  id="hcon1B1">I + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+</div><!-- endbtn_Con05 -->
+</div><!-- endbox1 -->
+</div><!-- endmainImage_con -->
+</div><!-- endMain -->
+<div class="footer">
+ <button id="backBtn" >BUMALIK</button>
+<button id="nextBtn" >TUMULOY</button>
+</div> <!-- endFooter -->
+
+</div>
+<!--     
+<div class="container">
+  <div class="text">Hello Screen!</div>
+</div> -->
+
+<div id="size"></div>
+<div id="sizee"></div>
+</div><!-- endContent -->
+ `;
+ document.getElementById('nextBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_I3');
+ });
+ document.getElementById('backBtn').addEventListener('click', () => {
+     changeContent('pageTwo');
+     // changeContent('cat');
+ });
+ document.getElementById('exitBtn').addEventListener('click', () => {
+     window.location.href = "flashcardChoices.html";
+     // changeContent('cat');
+ });
+ document.getElementById('con1B1').addEventListener('click', () => {
+    changeContent('pageOne');//btnTop_Be
+   });
+   document.getElementById('con1B2').addEventListener('click', () => {
+    changeContent('pageTwo');//btnTop_Be
+   });
+   document.getElementById('con1B3').addEventListener('click', () => {
+    changeContent('pageThree');//btnTop_Be
+   });
+   document.getElementById('con1B4').addEventListener('click', () => {
+    changeContent('pageFour');//btnTop_Be
+   });
+   document.getElementById('con1B5').addEventListener('click', () => {
+    changeContent('pageFive');//btnTop_Be
+   });
+}
+else if (pageId === 'nextBtnpage_I3') { //nextBtnpage_E3
+ content.innerHTML = ` 
+ <style>
+ #h_Con01i{
+  height: 300px;
+  width: 750px;
+  margin-top: 10px;
+  margin-left:25px;
+  border-radius: 20px;
+ }
+ 
+ #hcon1B1{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-top: 15px;
+ }
+
+ #hcon1B2{
+  
+  display: inline-block;
+  height: 80px;
+  width: 120px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+ #hcon1B3{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+</style>
+<div id="content">
+
+<div class="container">
+
+<div class="header">
+<div class="headerLogo"></div>
+<div class="headerMenu">
+<button class="exit" id="exitBtn">UMALIS</button>
+  <!-- <div class="headerMenu-1">Home</div>
+  <div class="headerMenu-2">Portfolio</div>
+  <div class="headerMenu-3">Contacts</div> -->
+</div>
+</div> <!-- endHeader -->
+<!-- con1 -->
+<div class="main">
+<div class="mainImage_con">
+<div class="box1">
+<div id="btn_Con03">
+<button  id="con1B1">a</button>
+<button  id="con1B2">e</button>
+<button  id="con1B3">i</button>
+<button  id="con1B4">o</button>
+<button  id="con1B5">u</button>
+</div><!-- endbtn_Con05 -->
+
+<div id="h_Con01i">
+<h1  id="hcon1B1">I + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+</div><!-- endbtn_Con05 -->
+</div><!-- endbox1 -->
+</div><!-- endmainImage_con -->
+</div><!-- endMain -->
+<div class="footer">
+ <button id="backBtn" >BUMALIK</button>
+<button id="nextBtn" >TUMULOY</button>
+</div> <!-- endFooter -->
+
+</div>
+<!--     
+<div class="container">
+  <div class="text">Hello Screen!</div>
+</div> -->
+
+<div id="size"></div>
+<div id="sizee"></div>
+</div><!-- endContent -->
+ `;
+ document.getElementById('nextBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_I4');
+ });
+ document.getElementById('backBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_I2');
+     // changeContent('cat');
+ });
+ document.getElementById('exitBtn').addEventListener('click', () => {
+     window.location.href = "flashcardChoices.html";
+     // changeContent('cat');
+ });
+   document.getElementById('con1B1').addEventListener('click', () => {
+    changeContent('pageOne');//btnTop_Be
+   });
+   document.getElementById('con1B2').addEventListener('click', () => {
+    changeContent('pageTwo');//btnTop_Be
+   });
+   document.getElementById('con1B3').addEventListener('click', () => {
+    changeContent('pageThree');//btnTop_Be
+   });
+   document.getElementById('con1B4').addEventListener('click', () => {
+    changeContent('pageFour');//btnTop_Be
+   });
+   document.getElementById('con1B5').addEventListener('click', () => {
+    changeContent('pageFive');//btnTop_Be
+   });
+}
+else if (pageId === 'nextBtnpage_I4') { //nextBtnpage_E4
+ content.innerHTML = ` 
+ <style>
+ #h_Con01i{
+  height: 300px;
+  width: 750px;
+  margin-top: 10px;
+  margin-left:25px;
+  border-radius: 20px;
+ }
+ #hcon1B1{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-top: 15px;
+ }
+
+ #hcon1B2{
+  
+  display: inline-block;
+  height: 80px;
+  width: 120px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+ #hcon1B3{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+</style>
+<div id="content">
+
+<div class="container">
+
+<div class="header">
+<div class="headerLogo"></div>
+<div class="headerMenu">
+<button class="exit" id="exitBtn">UMALIS</button>
+  <!-- <div class="headerMenu-1">Home</div>
+  <div class="headerMenu-2">Portfolio</div>
+  <div class="headerMenu-3">Contacts</div> -->
+</div>
+</div> <!-- endHeader -->
+<!-- con1 -->
+<div class="main">
+<div class="mainImage_con">
+<div class="box1">
+<div id="btn_Con03">
+<button  id="con1B1">a</button>
+<button  id="con1B2">e</button>
+<button  id="con1B3">i</button>
+<button  id="con1B4">o</button>
+<button  id="con1B5">u</button>
+</div><!-- endbtn_Con05 -->
+
+<div id="h_Con01i">
+<h1  id="hcon1B1">I + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+</div><!-- endbtn_Con05 -->
+</div><!-- endbox1 -->
+</div><!-- endmainImage_con -->
+</div><!-- endMain -->
+<div class="footer">
+ <button id="backBtn" >BUMALIK</button>
+<button id="nextBtn" >TUMULOY</button>
+</div> <!-- endFooter -->
+</div>
+<!--     
+<div class="container">
+  <div class="text">Hello Screen!</div>
+</div> -->
+
+<div id="size"></div>
+<div id="sizee"></div>
+</div><!-- endContent -->
+ `;
+ document.getElementById('nextBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_I5');
+ });
+ document.getElementById('backBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_I3');
+     // changeContent('cat');
+ });
+ document.getElementById('exitBtn').addEventListener('click', () => {
+     window.location.href = "flashcardChoices.html";
+     // changeContent('cat');
+ });
+   document.getElementById('con1B1').addEventListener('click', () => {
+    changeContent('pageOne');//btnTop_Be
+   });
+   document.getElementById('con1B2').addEventListener('click', () => {
+    changeContent('pageTwo');//btnTop_Be
+   });
+   document.getElementById('con1B3').addEventListener('click', () => {
+    changeContent('pageThree');//btnTop_Be
+   });
+   document.getElementById('con1B4').addEventListener('click', () => {
+    changeContent('pageFour');//btnTop_Be
+   });
+   document.getElementById('con1B5').addEventListener('click', () => {
+    changeContent('pageFive');//btnTop_Be
+   });
+}
+else if (pageId === 'nextBtnpage_I5') { //nextBtnpage_E5
+ content.innerHTML = ` 
+ <style>
+ #h_Con01i{
+  height: 300px;
+  width: 750px;
+  margin-top: 10px;
+  margin-left:25px;
+  border-radius: 20px;
+ }
+ #hcon1B1{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-top: 15px;
+ }
+
+ #hcon1B2{
+  
+  display: inline-block;
+  height: 80px;
+  width: 120px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+ #hcon1B3{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+</style>
+<div id="content">
+
+<div class="container">
+
+<div class="header">
+<div class="headerLogo"></div>
+<div class="headerMenu">
+<button class="exit" id="exitBtn">UMALIS</button>
+  <!-- <div class="headerMenu-1">Home</div>
+  <div class="headerMenu-2">Portfolio</div>
+  <div class="headerMenu-3">Contacts</div> -->
+</div>
+</div> <!-- endHeader -->
+<!-- con1 -->
+<div class="main">
+<div class="mainImage_con">
+<div class="box1">
+<div id="btn_Con03">
+<button  id="con1B1">a</button>
+<button  id="con1B2">e</button>
+<button  id="con1B3">i</button>
+<button  id="con1B4">o</button>
+<button  id="con1B5">u</button>
+</div><!-- endbtn_Con05 -->
+
+<div id="h_Con01i">
+<h1  id="hcon1B1">I + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+</div><!-- endbtn_Con05 -->
+</div><!-- endbox1 -->
+</div><!-- endmainImage_con -->
+</div><!-- endMain -->
+<div class="footer">
+ <button id="backBtn" >BUMALIK</button>
+<button id="nextBtn" >TUMULOY</button>
+</div> <!-- endFooter -->
+</div>
+<!--     
+<div class="container">
+  <div class="text">Hello Screen!</div>
+</div> -->
+
+<div id="size"></div>
+<div id="sizee"></div>
+</div><!-- endContent -->
+ `;
+ document.getElementById('nextBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_I6');
+ });
+ document.getElementById('backBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_I4');
+     // changeContent('cat');
+ });
+ document.getElementById('exitBtn').addEventListener('click', () => {
+     window.location.href = "flashcardChoices.html";
+     // changeContent('cat');
+ });
+   document.getElementById('con1B1').addEventListener('click', () => {
+    changeContent('pageOne');//btnTop_Be
+   });
+   document.getElementById('con1B2').addEventListener('click', () => {
+    changeContent('pageTwo');//btnTop_Be
+   });
+   document.getElementById('con1B3').addEventListener('click', () => {
+    changeContent('pageThree');//btnTop_Be
+   });
+   document.getElementById('con1B4').addEventListener('click', () => {
+    changeContent('pageFour');//btnTop_Be
+   });
+   document.getElementById('con1B5').addEventListener('click', () => {
+    changeContent('pageFive');//btnTop_Be
+   });
+}
+else if (pageId === 'nextBtnpage_I6') { //nextBtnpage_A6
+ content.innerHTML = ` 
+ <style>
+ #h_Con01i{
+  height: 300px;
+  width: 750px;
+  margin-top: 10px;
+  margin-left:25px;
+  border-radius: 20px;
+ }
+ #hcon1B1{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-top: 15px;
+ }
+
+ #hcon1B2{
+  
+  display: inline-block;
+  height: 80px;
+  width: 120px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+ #hcon1B3{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+</style>
+<div id="content">
+
+<div class="container">
+
+<div class="header">
+<div class="headerLogo"></div>
+<div class="headerMenu">
+<button class="exit" id="exitBtn">UMALIS</button>
+  <!-- <div class="headerMenu-1">Home</div>
+  <div class="headerMenu-2">Portfolio</div>
+  <div class="headerMenu-3">Contacts</div> -->
+</div>
+</div> <!-- endHeader -->
+<!-- con1 -->
+<div class="main">
+<div class="mainImage_con">
+<div class="box1">
+<div id="btn_Con03">
+<button  id="con1B1">a</button>
+<button  id="con1B2">e</button>
+<button  id="con1B3">i</button>
+<button  id="con1B4">o</button>
+<button  id="con1B5">u</button>
+</div><!-- endbtn_Con05 -->
+
+<div id="h_Con01i">
+<h1  id="hcon1B1">I + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+</div><!-- endbtn_Con05 -->
+</div><!-- endbox1 -->
+</div><!-- endmainImage_con -->
+</div><!-- endMain -->
+<div class="footer">
+ <button id="backBtn" >BUMALIK</button>
+<button id="nextBtn" >TUMULOY</button>
+</div> <!-- endFooter -->
+</div>
+<!--     
+<div class="container">
+  <div class="text">Hello Screen!</div>
+</div> -->
+
+<div id="size"></div>
+<div id="sizee"></div>
+</div><!-- endContent -->
+ `;
+ document.getElementById('nextBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_I7');
+ });
+ document.getElementById('backBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_I5');
+     // changeContent('cat');
+ });
+ document.getElementById('exitBtn').addEventListener('click', () => {
+     window.location.href = "flashcardChoices.html";
+     // changeContent('cat');
+ });
+   document.getElementById('con1B1').addEventListener('click', () => {
+    changeContent('pageOne');//btnTop_Be
+   });
+   document.getElementById('con1B2').addEventListener('click', () => {
+    changeContent('pageTwo');//btnTop_Be
+   });
+   document.getElementById('con1B3').addEventListener('click', () => {
+    changeContent('pageThree');//btnTop_Be
+   });
+   document.getElementById('con1B4').addEventListener('click', () => {
+    changeContent('pageFour');//btnTop_Be
+   });
+   document.getElementById('con1B5').addEventListener('click', () => {
+    changeContent('pageFive');//btnTop_Be
+   });
+}
+else if (pageId === 'nextBtnpage_I7') { //nextBtnpage_A7
+ content.innerHTML = ` 
+ <style>
+ #h_Con01i{
+  height: 300px;
+  width: 750px;
+  margin-top: 10px;
+  margin-left:25px;
+  border-radius: 20px;
+ }
+ #hcon1B1{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-top: 15px;
+ }
+
+ #hcon1B2{
+  
+  display: inline-block;
+  height: 80px;
+  width: 120px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+ #hcon1B3{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+</style>
+<div id="content">
+
+<div class="container">
+
+<div class="header">
+<div class="headerLogo"></div>
+<div class="headerMenu">
+<button class="exit" id="exitBtn">UMALIS</button>
+  <!-- <div class="headerMenu-1">Home</div>
+  <div class="headerMenu-2">Portfolio</div>
+  <div class="headerMenu-3">Contacts</div> -->
+</div>
+</div> <!-- endHeader -->
+<!-- con1 -->
+<div class="main">
+<div class="mainImage_con">
+<div class="box1">
+<div id="btn_Con03">
+<button  id="con1B1">a</button>
+<button  id="con1B2">e</button>
+<button  id="con1B3">i</button>
+<button  id="con1B4">o</button>
+<button  id="con1B5">u</button>
+</div><!-- endbtn_Con05 -->
+
+<div id="h_Con01i">
+<h1  id="hcon1B1">I + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+</div><!-- endbtn_Con05 -->
+</div><!-- endbox1 -->
+</div><!-- endmainImage_con -->
+</div><!-- endMain -->
+<div class="footer">
+ <button id="backBtn" >BUMALIK</button>
+<button id="nextBtn" >TUMULOY</button>
+</div> <!-- endFooter -->
+</div>
+<!--     
+<div class="container">
+  <div class="text">Hello Screen!</div>
+</div> -->
+
+<div id="size"></div>
+<div id="sizee"></div>
+</div><!-- endContent -->
+ `;
+ document.getElementById('nextBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_I8');
+ });
+ document.getElementById('backBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_I6');
+     // changeContent('cat');
+ });
+ document.getElementById('exitBtn').addEventListener('click', () => {
+     window.location.href = "flashcardChoices.html";
+     // changeContent('cat');
+ });
+   document.getElementById('con1B1').addEventListener('click', () => {
+    changeContent('pageOne');//btnTop_Be
+   });
+   document.getElementById('con1B2').addEventListener('click', () => {
+    changeContent('pageTwo');//btnTop_Be
+   });
+   document.getElementById('con1B3').addEventListener('click', () => {
+    changeContent('pageThree');//btnTop_Be
+   });
+   document.getElementById('con1B4').addEventListener('click', () => {
+    changeContent('pageFour');//btnTop_Be
+   });
+   document.getElementById('con1B5').addEventListener('click', () => {
+    changeContent('pageFive');//btnTop_Be
+   });
+}
+else if (pageId === 'nextBtnpage_I8') { //nextBtnpage_A8
+ content.innerHTML = ` 
+ <style>
+ #h_Con01i{
+  height: 300px;
+  width: 750px;
+  margin-top: 10px;
+  margin-left:25px;
+  border-radius: 20px;
+ }
+ #hcon1B1{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-top: 15px;
+ }
+
+ #hcon1B2{
+  
+  display: inline-block;
+  height: 80px;
+  width: 120px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+ #hcon1B3{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+</style>
+<div id="content">
+
+<div class="container">
+
+<div class="header">
+<div class="headerLogo"></div>
+<div class="headerMenu">
+<button class="exit" id="exitBtn">UMALIS</button>
+  <!-- <div class="headerMenu-1">Home</div>
+  <div class="headerMenu-2">Portfolio</div>
+  <div class="headerMenu-3">Contacts</div> -->
+</div>
+</div> <!-- endHeader -->
+<!-- con1 -->
+<div class="main">
+<div class="mainImage_con">
+<div class="box1">
+<div id="btn_Con03">
+<button  id="con1B1">a</button>
+<button  id="con1B2">e</button>
+<button  id="con1B3">i</button>
+<button  id="con1B4">o</button>
+<button  id="con1B5">u</button>
+</div><!-- endbtn_Con05 -->
+
+<div id="h_Con01i">
+<h1  id="hcon1B1">I + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+</div><!-- endbtn_Con05 -->
+</div><!-- endbox1 -->
+</div><!-- endmainImage_con -->
+</div><!-- endMain -->
+<div class="footer">
+ <button id="backBtn" >BUMALIK</button>
+<button id="nextBtn" >TUMULOY</button>
+</div> <!-- endFooter -->
+</div>
+<!--     
+<div class="container">
+  <div class="text">Hello Screen!</div>
+</div> -->
+
+<div id="size"></div>
+<div id="sizee"></div>
+</div><!-- endContent -->
+ `;
+ document.getElementById('nextBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_I9');
+ });
+ document.getElementById('backBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_I7');
+     // changeContent('cat');
+ });
+ document.getElementById('exitBtn').addEventListener('click', () => {
+     window.location.href = "flashcardChoices.html";
+     // changeContent('cat');
+ });
+   document.getElementById('con1B1').addEventListener('click', () => {
+    changeContent('pageOne');//btnTop_Be
+   });
+   document.getElementById('con1B2').addEventListener('click', () => {
+    changeContent('pageTwo');//btnTop_Be
+   });
+   document.getElementById('con1B3').addEventListener('click', () => {
+    changeContent('pageThree');//btnTop_Be
+   });
+   document.getElementById('con1B4').addEventListener('click', () => {
+    changeContent('pageFour');//btnTop_Be
+   });
+   document.getElementById('con1B5').addEventListener('click', () => {
+    changeContent('pageFive');//btnTop_Be
+   });
+}
+else if (pageId === 'nextBtnpage_I9') { //nextBtnpage_A9
+ content.innerHTML = ` 
+ <style>
+ #h_Con01i{
+  height: 300px;
+  width: 750px;
+  margin-top: 10px;
+  margin-left:25px;
+  border-radius: 20px;
+ }
+ #hcon1B1{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-top: 15px;
+ }
+
+ #hcon1B2{
+  
+  display: inline-block;
+  height: 80px;
+  width: 120px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+ #hcon1B3{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+</style>
+<div id="content">
+
+<div class="container">
+
+<div class="header">
+<div class="headerLogo"></div>
+<div class="headerMenu">
+<button class="exit" id="exitBtn">UMALIS</button>
+  <!-- <div class="headerMenu-1">Home</div>
+  <div class="headerMenu-2">Portfolio</div>
+  <div class="headerMenu-3">Contacts</div> -->
+</div>
+</div> <!-- endHeader -->
+<!-- con1 -->
+<div class="main">
+<div class="mainImage_con">
+<div class="box1">
+<div id="btn_Con03">
+<button  id="con1B1">a</button>
+<button  id="con1B2">e</button>
+<button  id="con1B3">i</button>
+<button  id="con1B4">o</button>
+<button  id="con1B5">u</button>
+</div><!-- endbtn_Con05 -->
+
+<div id="h_Con01i">
+<h1  id="hcon1B1">I + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+</div><!-- endbtn_Con05 -->
+</div><!-- endbox1 -->
+</div><!-- endmainImage_con -->
+</div><!-- endMain -->
+<div class="footer">
+ <button id="backBtn" >BUMALIK</button>
+<button id="nextBtn" >TUMULOY</button>
+</div> <!-- endFooter -->
+</div>
+<!--     
+<div class="container">
+  <div class="text">Hello Screen!</div>
+</div> -->
+
+<div id="size"></div>
+<div id="sizee"></div>
+</div><!-- endContent -->
+ `;
+ document.getElementById('nextBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_I10');
+ });
+ document.getElementById('backBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_I8');
+     // changeContent('cat');
+ });
+ document.getElementById('exitBtn').addEventListener('click', () => {
+     window.location.href = "flashcardChoices.html";
+     // changeContent('cat');
+ });
+   document.getElementById('con1B1').addEventListener('click', () => {
+    changeContent('pageOne');//btnTop_Be
+   });
+   document.getElementById('con1B2').addEventListener('click', () => {
+    changeContent('pageTwo');//btnTop_Be
+   });
+   document.getElementById('con1B3').addEventListener('click', () => {
+    changeContent('pageThree');//btnTop_Be
+   });
+   document.getElementById('con1B4').addEventListener('click', () => {
+    changeContent('pageFour');//btnTop_Be
+   });
+   document.getElementById('con1B5').addEventListener('click', () => {
+    changeContent('pageFive');//btnTop_Be
+   });
+}
+else if (pageId === 'nextBtnpage_I10') { //nextBtnpage_A10
+ content.innerHTML = ` 
+ <style>
+ #h_Con01i{
+  height: 300px;
+  width: 750px;
+  margin-top: 10px;
+  margin-left:25px;
+  border-radius: 20px;
+ }
+ #hcon1B1{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-top: 15px;
+ }
+
+ #hcon1B2{
+  
+  display: inline-block;
+  height: 80px;
+  width: 120px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+ #hcon1B3{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+</style>
+<div id="content">
+
+<div class="container">
+
+<div class="header">
+<div class="headerLogo"></div>
+<div class="headerMenu">
+<button class="exit" id="exitBtn">UMALIS</button>
+  <!-- <div class="headerMenu-1">Home</div>
+  <div class="headerMenu-2">Portfolio</div>
+  <div class="headerMenu-3">Contacts</div> -->
+</div>
+</div> <!-- endHeader -->
+<!-- con1 -->
+<div class="main">
+<div class="mainImage_con">
+<div class="box1">
+<div id="btn_Con03">
+<button  id="con1B1">a</button>
+<button  id="con1B2">e</button>
+<button  id="con1B3">i</button>
+<button  id="con1B4">o</button>
+<button  id="con1B5">u</button>
+</div><!-- endbtn_Con05 -->
+
+<div id="h_Con01i">
+<h1  id="hcon1B1">I + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+</div><!-- endbtn_Con05 -->
+</div><!-- endbox1 -->
+</div><!-- endmainImage_con -->
+</div><!-- endMain -->
+<div class="footer">
+ <button id="backBtn" >BUMALIK</button>
+<button id="nextBtn" >TUMULOY</button>
+</div> <!-- endFooter -->
+</div>
+<!--     
+<div class="container">
+  <div class="text">Hello Screen!</div>
+</div> -->
+
+<div id="size"></div>
+<div id="sizee"></div>
+</div><!-- endContent -->
+ `;
+ document.getElementById('nextBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_I11');
+ });
+ document.getElementById('backBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_I9');
+     // changeContent('cat');
+ });
+ document.getElementById('exitBtn').addEventListener('click', () => {
+     window.location.href = "flashcardChoices.html";
+     // changeContent('cat');
+ });
+   document.getElementById('con1B1').addEventListener('click', () => {
+    changeContent('pageOne');//btnTop_Be
+   });
+   document.getElementById('con1B2').addEventListener('click', () => {
+    changeContent('pageTwo');//btnTop_Be
+   });
+   document.getElementById('con1B3').addEventListener('click', () => {
+    changeContent('pageThree');//btnTop_Be
+   });
+   document.getElementById('con1B4').addEventListener('click', () => {
+    changeContent('pageFour');//btnTop_Be
+   });
+   document.getElementById('con1B5').addEventListener('click', () => {
+    changeContent('pageFive');//btnTop_Be
+   });
+}
+///////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+if (pageId === 'pageFour') { //pageFour,con1B4
+    content.innerHTML = ` 
+    <style>
+    #h_Con01o{
+     height: 300px;
+     width: 750px;
+     margin-top: 10px;
+     margin-left:25px;
+     border-radius: 20px;
+    }
+    
+    #hcon1B1{
+     
+     display: inline-block;
+     height: 80px;
+     width: 220px;
+     padding-top:10px;
+     margin-top: 15px;
+    }
+
+    #hcon1B2{
+     
+     display: inline-block;
+     height: 80px;
+     width: 120px;
+     padding-top:10px;
+     margin-left:10px;
+    }
+
+    #hcon1B3{
+     
+     display: inline-block;
+     height: 80px;
+     width: 220px;
+     padding-top:10px;
+     margin-left:10px;
+    }
+
+  </style>
+ <div id="content">
+
+ <div class="container">
+ 
+ <div class="header">
+ <div class="headerLogo"></div>
+ <div class="headerMenu">
+ <button class="exit" id="exitBtn">UMALIS</button>
+     <!-- <div class="headerMenu-1">Home</div>
+     <div class="headerMenu-2">Portfolio</div>
+     <div class="headerMenu-3">Contacts</div> -->
+ </div>
+ </div> <!-- endHeader -->
+ <!-- con1 -->
+ <div class="main">
+ <div class="mainImage_con">
+ <div class="box1">
+ <div id="btn_Con04">
+ <button  id="con1B1">nga</button>
+  <button  id="con1B2">nge</button>
+ <button  id="con1B3">ngi</button>
+ <button  id="con1B4">ngo</button>
+ <button  id="con1B5">ngu</button>
+</div><!-- endbtn_Con04 -->
+
+ <div id="h_Con01o">
+ <h1  id="hcon1B1">ho + ho</h1>
+     <h1  id="hcon1B2">=</h1>
+     <h1  id="hcon1B3">hoho</h1>
+
+     <h1  id="hcon1B1"># + #</h1>
+     <h1  id="hcon1B2">=</h1>
+     <h1  id="hcon1B3">#</h1>
+
+     <h1  id="hcon1B1"># + #</h1>
+     <h1  id="hcon1B2">=</h1>
+     <h1  id="hcon1B3">#</h1>
+ </div><!-- endbtn_Con04 -->
+ </div><!-- endbox1 -->
+ </div><!-- endmainImage_con -->
+ </div><!-- endMain -->
+ <div class="footer">
+ <button id="backBtn" >BUMALIK</button>
+ <button id="nextBtn" >TUMULOY</button>
+
+ </div> <!-- endFooter -->
+ 
+ </div>
+ <!--     
+ <div class="container">
+     <div class="text">Hello Screen!</div>
+ </div> -->
+ 
+ <div id="size"></div>
+ <div id="sizee"></div>
+ </div><!-- endContent -->
+    `;
+    document.getElementById('nextBtn').addEventListener('click', () => {
+        changeContent('nextBtnpage_O2');
+    });
+    document.getElementById('backBtn').addEventListener('click', () => {
+        window.location.href = "abakada.html";
+        // changeContent('cat');
+    });
+    document.getElementById('exitBtn').addEventListener('click', () => {
+        window.location.href = "flashcardChoices.html";
+        // changeContent('cat');
+    });
+       document.getElementById('con1B1').addEventListener('click', () => {
+        changeContent('pageOne');//btnTop_Be
+       });
+       document.getElementById('con1B2').addEventListener('click', () => {
+        changeContent('pageTwo');//btnTop_Be
+       });
+       document.getElementById('con1B3').addEventListener('click', () => {
+        changeContent('pageThree');//btnTop_Be
+       });
+       document.getElementById('con1B4').addEventListener('click', () => {
+        changeContent('pageFour');//btnTop_Be
+       });
+       document.getElementById('con1B5').addEventListener('click', () => {
+        changeContent('pageFive');//btnTop_Be
+       });
+  
+}
+else if (pageId === 'nextBtnpage_O2') { //nextBtnpage_A2
+ content.innerHTML = ` 
+ <style>
+ #h_Con01o{
+  height: 300px;
+  width: 750px;
+  margin-top: 10px;
+  margin-left:25px;
+  border-radius: 20px;
+ }
+ 
+ #hcon1B1{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-top: 15px;
+ }
+
+ #hcon1B2{
+  
+  display: inline-block;
+  height: 80px;
+  width: 120px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+ #hcon1B3{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+</style>
+<div id="content">
+
+<div class="container">
+
+<div class="header">
+<div class="headerLogo"></div>
+<div class="headerMenu">
+<button class="exit" id="exitBtn">UMALIS</button>
+  <!-- <div class="headerMenu-1">Home</div>
+  <div class="headerMenu-2">Portfolio</div>
+  <div class="headerMenu-3">Contacts</div> -->
+</div>
+</div> <!-- endHeader -->
+<!-- con1 -->
+<div class="main">
+<div class="mainImage_con">
+<div class="box1">
+<div id="btn_Con04">
+<button  id="con1B1">a</button>
+<button  id="con1B2">e</button>
+<button  id="con1B3">i</button>
+<button  id="con1B4">o</button>
+<button  id="con1B5">u</button>
+</div><!-- endbtn_Con04 -->
+
+<div id="h_Con01o">
+<h1  id="hcon1B1">O + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+</div><!-- endbtn_Con04 -->
+</div><!-- endbox1 -->
+</div><!-- endmainImage_con -->
+</div><!-- endMain -->
+<div class="footer">
+ <button id="backBtn" >BUMALIK</button>
+<button id="nextBtn" >TUMULOY</button>
+</div> <!-- endFooter -->
+
+</div>
+<!--     
+<div class="container">
+  <div class="text">Hello Screen!</div>
+</div> -->
+
+<div id="size"></div>
+<div id="sizee"></div>
+</div><!-- endContent -->
+ `;
+ document.getElementById('nextBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_O3');
+ });
+ document.getElementById('backBtn').addEventListener('click', () => {
+     changeContent('pageTwo');
+     // changeContent('cat');
+ });
+ document.getElementById('exitBtn').addEventListener('click', () => {
+     window.location.href = "flashcardChoices.html";
+     // changeContent('cat');
+ });
+ document.getElementById('con1B1').addEventListener('click', () => {
+    changeContent('pageOne');//btnTop_Be
+   });
+   document.getElementById('con1B2').addEventListener('click', () => {
+    changeContent('pageTwo');//btnTop_Be
+   });
+   document.getElementById('con1B3').addEventListener('click', () => {
+    changeContent('pageThree');//btnTop_Be
+   });
+   document.getElementById('con1B4').addEventListener('click', () => {
+    changeContent('pageFour');//btnTop_Be
+   });
+   document.getElementById('con1B5').addEventListener('click', () => {
+    changeContent('pageFive');//btnTop_Be
+   });
+}
+else if (pageId === 'nextBtnpage_O3') { //nextBtnpage_E3
+ content.innerHTML = ` 
+ <style>
+ #h_Con01o{
+  height: 300px;
+  width: 750px;
+  margin-top: 10px;
+  margin-left:25px;
+  border-radius: 20px;
+ }
+ 
+ #hcon1B1{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-top: 15px;
+ }
+
+ #hcon1B2{
+  
+  display: inline-block;
+  height: 80px;
+  width: 120px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+ #hcon1B3{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+</style>
+<div id="content">
+
+<div class="container">
+
+<div class="header">
+<div class="headerLogo"></div>
+<div class="headerMenu">
+<button class="exit" id="exitBtn">UMALIS</button>
+  <!-- <div class="headerMenu-1">Home</div>
+  <div class="headerMenu-2">Portfolio</div>
+  <div class="headerMenu-3">Contacts</div> -->
+</div>
+</div> <!-- endHeader -->
+<!-- con1 -->
+<div class="main">
+<div class="mainImage_con">
+<div class="box1">
+<div id="btn_Con04">
+<button  id="con1B1">a</button>
+<button  id="con1B2">e</button>
+<button  id="con1B3">i</button>
+<button  id="con1B4">o</button>
+<button  id="con1B5">u</button>
+</div><!-- endbtn_Con04 -->
+
+<div id="h_Con01o">
+<h1  id="hcon1B1">O + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+</div><!-- endbtn_Con04 -->
+</div><!-- endbox1 -->
+</div><!-- endmainImage_con -->
+</div><!-- endMain -->
+<div class="footer">
+ <button id="backBtn" >BUMALIK</button>
+<button id="nextBtn" >TUMULOY</button>
+</div> <!-- endFooter -->
+
+</div>
+<!--     
+<div class="container">
+  <div class="text">Hello Screen!</div>
+</div> -->
+
+<div id="size"></div>
+<div id="sizee"></div>
+</div><!-- endContent -->
+ `;
+ document.getElementById('nextBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_O4');
+ });
+ document.getElementById('backBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_O2');
+     // changeContent('cat');
+ });
+ document.getElementById('exitBtn').addEventListener('click', () => {
+     window.location.href = "flashcardChoices.html";
+     // changeContent('cat');
+ });
+   document.getElementById('con1B1').addEventListener('click', () => {
+    changeContent('pageOne');//btnTop_Be
+   });
+   document.getElementById('con1B2').addEventListener('click', () => {
+    changeContent('pageTwo');//btnTop_Be
+   });
+   document.getElementById('con1B3').addEventListener('click', () => {
+    changeContent('pageThree');//btnTop_Be
+   });
+   document.getElementById('con1B4').addEventListener('click', () => {
+    changeContent('pageFour');//btnTop_Be
+   });
+   document.getElementById('con1B5').addEventListener('click', () => {
+    changeContent('pageFive');//btnTop_Be
+   });
+}
+else if (pageId === 'nextBtnpage_O4') { //nextBtnpage_E4
+ content.innerHTML = ` 
+ <style>
+ #h_Con01o{
+  height: 300px;
+  width: 750px;
+  margin-top: 10px;
+  margin-left:25px;
+  border-radius: 20px;
+ }
+ #hcon1B1{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-top: 15px;
+ }
+
+ #hcon1B2{
+  
+  display: inline-block;
+  height: 80px;
+  width: 120px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+ #hcon1B3{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+</style>
+<div id="content">
+
+<div class="container">
+
+<div class="header">
+<div class="headerLogo"></div>
+<div class="headerMenu">
+<button class="exit" id="exitBtn">UMALIS</button>
+  <!-- <div class="headerMenu-1">Home</div>
+  <div class="headerMenu-2">Portfolio</div>
+  <div class="headerMenu-3">Contacts</div> -->
+</div>
+</div> <!-- endHeader -->
+<!-- con1 -->
+<div class="main">
+<div class="mainImage_con">
+<div class="box1">
+<div id="btn_Con04">
+<button  id="con1B1">a</button>
+<button  id="con1B2">e</button>
+<button  id="con1B3">i</button>
+<button  id="con1B4">o</button>
+<button  id="con1B5">u</button>
+</div><!-- endbtn_Con04 -->
+
+<div id="h_Con01o">
+<h1  id="hcon1B1">O + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+</div><!-- endbtn_Con04 -->
+</div><!-- endbox1 -->
+</div><!-- endmainImage_con -->
+</div><!-- endMain -->
+<div class="footer">
+ <button id="backBtn" >BUMALIK</button>
+<button id="nextBtn" >TUMULOY</button>
+</div> <!-- endFooter -->
+</div>
+<!--     
+<div class="container">
+  <div class="text">Hello Screen!</div>
+</div> -->
+
+<div id="size"></div>
+<div id="sizee"></div>
+</div><!-- endContent -->
+ `;
+ document.getElementById('nextBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_O5');
+ });
+ document.getElementById('backBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_O3');
+     // changeContent('cat');
+ });
+ document.getElementById('exitBtn').addEventListener('click', () => {
+     window.location.href = "flashcardChoices.html";
+     // changeContent('cat');
+ });
+   document.getElementById('con1B1').addEventListener('click', () => {
+    changeContent('pageOne');//btnTop_Be
+   });
+   document.getElementById('con1B2').addEventListener('click', () => {
+    changeContent('pageTwo');//btnTop_Be
+   });
+   document.getElementById('con1B3').addEventListener('click', () => {
+    changeContent('pageThree');//btnTop_Be
+   });
+   document.getElementById('con1B4').addEventListener('click', () => {
+    changeContent('pageFour');//btnTop_Be
+   });
+   document.getElementById('con1B5').addEventListener('click', () => {
+    changeContent('pageFive');//btnTop_Be
+   });
+}
+else if (pageId === 'nextBtnpage_O5') { //nextBtnpage_E5
+ content.innerHTML = ` 
+ <style>
+ #h_Con01o{
+  height: 300px;
+  width: 750px;
+  margin-top: 10px;
+  margin-left:25px;
+  border-radius: 20px;
+ }
+ #hcon1B1{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-top: 15px;
+ }
+
+ #hcon1B2{
+  
+  display: inline-block;
+  height: 80px;
+  width: 120px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+ #hcon1B3{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+</style>
+<div id="content">
+
+<div class="container">
+
+<div class="header">
+<div class="headerLogo"></div>
+<div class="headerMenu">
+<button class="exit" id="exitBtn">UMALIS</button>
+  <!-- <div class="headerMenu-1">Home</div>
+  <div class="headerMenu-2">Portfolio</div>
+  <div class="headerMenu-3">Contacts</div> -->
+</div>
+</div> <!-- endHeader -->
+<!-- con1 -->
+<div class="main">
+<div class="mainImage_con">
+<div class="box1">
+<div id="btn_Con04">
+<button  id="con1B1">a</button>
+<button  id="con1B2">e</button>
+<button  id="con1B3">i</button>
+<button  id="con1B4">o</button>
+<button  id="con1B5">u</button>
+</div><!-- endbtn_Con04 -->
+
+<div id="h_Con01o">
+<h1  id="hcon1B1">O + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+</div><!-- endbtn_Con04 -->
+</div><!-- endbox1 -->
+</div><!-- endmainImage_con -->
+</div><!-- endMain -->
+<div class="footer">
+ <button id="backBtn" >BUMALIK</button>
+<button id="nextBtn" >TUMULOY</button>
+</div> <!-- endFooter -->
+</div>
+<!--     
+<div class="container">
+  <div class="text">Hello Screen!</div>
+</div> -->
+
+<div id="size"></div>
+<div id="sizee"></div>
+</div><!-- endContent -->
+ `;
+ document.getElementById('nextBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_O6');
+ });
+ document.getElementById('backBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_O4');
+     // changeContent('cat');
+ });
+ document.getElementById('exitBtn').addEventListener('click', () => {
+     window.location.href = "flashcardChoices.html";
+     // changeContent('cat');
+ });
+   document.getElementById('con1B1').addEventListener('click', () => {
+    changeContent('pageOne');//btnTop_Be
+   });
+   document.getElementById('con1B2').addEventListener('click', () => {
+    changeContent('pageTwo');//btnTop_Be
+   });
+   document.getElementById('con1B3').addEventListener('click', () => {
+    changeContent('pageThree');//btnTop_Be
+   });
+   document.getElementById('con1B4').addEventListener('click', () => {
+    changeContent('pageFour');//btnTop_Be
+   });
+   document.getElementById('con1B5').addEventListener('click', () => {
+    changeContent('pageFive');//btnTop_Be
+   });
+}
+else if (pageId === 'nextBtnpage_O6') { //nextBtnpage_A6
+ content.innerHTML = ` 
+ <style>
+ #h_Con01o{
+  height: 300px;
+  width: 750px;
+  margin-top: 10px;
+  margin-left:25px;
+  border-radius: 20px;
+ }
+ #hcon1B1{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-top: 15px;
+ }
+
+ #hcon1B2{
+  
+  display: inline-block;
+  height: 80px;
+  width: 120px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+ #hcon1B3{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+</style>
+<div id="content">
+
+<div class="container">
+
+<div class="header">
+<div class="headerLogo"></div>
+<div class="headerMenu">
+<button class="exit" id="exitBtn">UMALIS</button>
+  <!-- <div class="headerMenu-1">Home</div>
+  <div class="headerMenu-2">Portfolio</div>
+  <div class="headerMenu-3">Contacts</div> -->
+</div>
+</div> <!-- endHeader -->
+<!-- con1 -->
+<div class="main">
+<div class="mainImage_con">
+<div class="box1">
+<div id="btn_Con04">
+<button  id="con1B1">a</button>
+<button  id="con1B2">e</button>
+<button  id="con1B3">i</button>
+<button  id="con1B4">o</button>
+<button  id="con1B5">u</button>
+</div><!-- endbtn_Con04 -->
+
+<div id="h_Con01o">
+<h1  id="hcon1B1">O + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+</div><!-- endbtn_Con04 -->
+</div><!-- endbox1 -->
+</div><!-- endmainImage_con -->
+</div><!-- endMain -->
+<div class="footer">
+ <button id="backBtn" >BUMALIK</button>
+<button id="nextBtn" >TUMULOY</button>
+</div> <!-- endFooter -->
+</div>
+<!--     
+<div class="container">
+  <div class="text">Hello Screen!</div>
+</div> -->
+
+<div id="size"></div>
+<div id="sizee"></div>
+</div><!-- endContent -->
+ `;
+ document.getElementById('nextBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_O7');
+ });
+ document.getElementById('backBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_O5');
+     // changeContent('cat');
+ });
+ document.getElementById('exitBtn').addEventListener('click', () => {
+     window.location.href = "flashcardChoices.html";
+     // changeContent('cat');
+ });
+   document.getElementById('con1B1').addEventListener('click', () => {
+    changeContent('pageOne');//btnTop_Be
+   });
+   document.getElementById('con1B2').addEventListener('click', () => {
+    changeContent('pageTwo');//btnTop_Be
+   });
+   document.getElementById('con1B3').addEventListener('click', () => {
+    changeContent('pageThree');//btnTop_Be
+   });
+   document.getElementById('con1B4').addEventListener('click', () => {
+    changeContent('pageFour');//btnTop_Be
+   });
+   document.getElementById('con1B5').addEventListener('click', () => {
+    changeContent('pageFive');//btnTop_Be
+   });
+}
+else if (pageId === 'nextBtnpage_O7') { //nextBtnpage_A7
+ content.innerHTML = ` 
+ <style>
+ #h_Con01o{
+  height: 300px;
+  width: 750px;
+  margin-top: 10px;
+  margin-left:25px;
+  border-radius: 20px;
+ }
+ #hcon1B1{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-top: 15px;
+ }
+
+ #hcon1B2{
+  
+  display: inline-block;
+  height: 80px;
+  width: 120px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+ #hcon1B3{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+</style>
+<div id="content">
+
+<div class="container">
+
+<div class="header">
+<div class="headerLogo"></div>
+<div class="headerMenu">
+<button class="exit" id="exitBtn">UMALIS</button>
+  <!-- <div class="headerMenu-1">Home</div>
+  <div class="headerMenu-2">Portfolio</div>
+  <div class="headerMenu-3">Contacts</div> -->
+</div>
+</div> <!-- endHeader -->
+<!-- con1 -->
+<div class="main">
+<div class="mainImage_con">
+<div class="box1">
+<div id="btn_Con04">
+<button  id="con1B1">a</button>
+<button  id="con1B2">e</button>
+<button  id="con1B3">i</button>
+<button  id="con1B4">o</button>
+<button  id="con1B5">u</button>
+</div><!-- endbtn_Con04 -->
+
+<div id="h_Con01o">
+<h1  id="hcon1B1">O + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+</div><!-- endbtn_Con04 -->
+</div><!-- endbox1 -->
+</div><!-- endmainImage_con -->
+</div><!-- endMain -->
+<div class="footer">
+ <button id="backBtn" >BUMALIK</button>
+<button id="nextBtn" >TUMULOY</button>
+</div> <!-- endFooter -->
+</div>
+<!--     
+<div class="container">
+  <div class="text">Hello Screen!</div>
+</div> -->
+
+<div id="size"></div>
+<div id="sizee"></div>
+</div><!-- endContent -->
+ `;
+ document.getElementById('nextBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_O8');
+ });
+ document.getElementById('backBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_O6');
+     // changeContent('cat');
+ });
+ document.getElementById('exitBtn').addEventListener('click', () => {
+     window.location.href = "flashcardChoices.html";
+     // changeContent('cat');
+ });
+   document.getElementById('con1B1').addEventListener('click', () => {
+    changeContent('pageOne');//btnTop_Be
+   });
+   document.getElementById('con1B2').addEventListener('click', () => {
+    changeContent('pageTwo');//btnTop_Be
+   });
+   document.getElementById('con1B3').addEventListener('click', () => {
+    changeContent('pageThree');//btnTop_Be
+   });
+   document.getElementById('con1B4').addEventListener('click', () => {
+    changeContent('pageFour');//btnTop_Be
+   });
+   document.getElementById('con1B5').addEventListener('click', () => {
+    changeContent('pageFive');//btnTop_Be
+   });
+}
+else if (pageId === 'nextBtnpage_O8') { //nextBtnpage_A8
+ content.innerHTML = ` 
+ <style>
+ #h_Con01o{
+  height: 300px;
+  width: 750px;
+  margin-top: 10px;
+  margin-left:25px;
+  border-radius: 20px;
+ }
+ #hcon1B1{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-top: 15px;
+ }
+
+ #hcon1B2{
+  
+  display: inline-block;
+  height: 80px;
+  width: 120px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+ #hcon1B3{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+</style>
+<div id="content">
+
+<div class="container">
+
+<div class="header">
+<div class="headerLogo"></div>
+<div class="headerMenu">
+<button class="exit" id="exitBtn">UMALIS</button>
+  <!-- <div class="headerMenu-1">Home</div>
+  <div class="headerMenu-2">Portfolio</div>
+  <div class="headerMenu-3">Contacts</div> -->
+</div>
+</div> <!-- endHeader -->
+<!-- con1 -->
+<div class="main">
+<div class="mainImage_con">
+<div class="box1">
+<div id="btn_Con04">
+<button  id="con1B1">a</button>
+<button  id="con1B2">e</button>
+<button  id="con1B3">i</button>
+<button  id="con1B4">o</button>
+<button  id="con1B5">u</button>
+</div><!-- endbtn_Con04 -->
+
+<div id="h_Con01o">
+<h1  id="hcon1B1">O + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+</div><!-- endbtn_Con04 -->
+</div><!-- endbox1 -->
+</div><!-- endmainImage_con -->
+</div><!-- endMain -->
+<div class="footer">
+ <button id="backBtn" >BUMALIK</button>
+<button id="nextBtn" >TUMULOY</button>
+</div> <!-- endFooter -->
+</div>
+<!--     
+<div class="container">
+  <div class="text">Hello Screen!</div>
+</div> -->
+
+<div id="size"></div>
+<div id="sizee"></div>
+</div><!-- endContent -->
+ `;
+ document.getElementById('nextBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_O9');
+ });
+ document.getElementById('backBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_O7');
+     // changeContent('cat');
+ });
+ document.getElementById('exitBtn').addEventListener('click', () => {
+     window.location.href = "flashcardChoices.html";
+     // changeContent('cat');
+ });
+   document.getElementById('con1B1').addEventListener('click', () => {
+    changeContent('pageOne');//btnTop_Be
+   });
+   document.getElementById('con1B2').addEventListener('click', () => {
+    changeContent('pageTwo');//btnTop_Be
+   });
+   document.getElementById('con1B3').addEventListener('click', () => {
+    changeContent('pageThree');//btnTop_Be
+   });
+   document.getElementById('con1B4').addEventListener('click', () => {
+    changeContent('pageFour');//btnTop_Be
+   });
+   document.getElementById('con1B5').addEventListener('click', () => {
+    changeContent('pageFive');//btnTop_Be
+   });
+}
+else if (pageId === 'nextBtnpage_O9') { //nextBtnpage_A9
+ content.innerHTML = ` 
+ <style>
+ #h_Con01o{
+  height: 300px;
+  width: 750px;
+  margin-top: 10px;
+  margin-left:25px;
+  border-radius: 20px;
+ }
+ #hcon1B1{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-top: 15px;
+ }
+
+ #hcon1B2{
+  
+  display: inline-block;
+  height: 80px;
+  width: 120px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+ #hcon1B3{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+</style>
+<div id="content">
+
+<div class="container">
+
+<div class="header">
+<div class="headerLogo"></div>
+<div class="headerMenu">
+<button class="exit" id="exitBtn">UMALIS</button>
+  <!-- <div class="headerMenu-1">Home</div>
+  <div class="headerMenu-2">Portfolio</div>
+  <div class="headerMenu-3">Contacts</div> -->
+</div>
+</div> <!-- endHeader -->
+<!-- con1 -->
+<div class="main">
+<div class="mainImage_con">
+<div class="box1">
+<div id="btn_Con04">
+<button  id="con1B1">a</button>
+<button  id="con1B2">e</button>
+<button  id="con1B3">i</button>
+<button  id="con1B4">o</button>
+<button  id="con1B5">u</button>
+</div><!-- endbtn_Con04 -->
+
+<div id="h_Con01o">
+<h1  id="hcon1B1">O + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+</div><!-- endbtn_Con04 -->
+</div><!-- endbox1 -->
+</div><!-- endmainImage_con -->
+</div><!-- endMain -->
+<div class="footer">
+ <button id="backBtn" >BUMALIK</button>
+<button id="nextBtn" >TUMULOY</button>
+</div> <!-- endFooter -->
+</div>
+<!--     
+<div class="container">
+  <div class="text">Hello Screen!</div>
+</div> -->
+
+<div id="size"></div>
+<div id="sizee"></div>
+</div><!-- endContent -->
+ `;
+ document.getElementById('nextBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_O10');
+ });
+ document.getElementById('backBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_O8');
+     // changeContent('cat');
+ });
+ document.getElementById('exitBtn').addEventListener('click', () => {
+     window.location.href = "flashcardChoices.html";
+     // changeContent('cat');
+ });
+   document.getElementById('con1B1').addEventListener('click', () => {
+    changeContent('pageOne');//btnTop_Be
+   });
+   document.getElementById('con1B2').addEventListener('click', () => {
+    changeContent('pageTwo');//btnTop_Be
+   });
+   document.getElementById('con1B3').addEventListener('click', () => {
+    changeContent('pageThree');//btnTop_Be
+   });
+   document.getElementById('con1B4').addEventListener('click', () => {
+    changeContent('pageFour');//btnTop_Be
+   });
+   document.getElementById('con1B5').addEventListener('click', () => {
+    changeContent('pageFive');//btnTop_Be
+   });
+}
+else if (pageId === 'nextBtnpage_O10') { //nextBtnpage_A10
+ content.innerHTML = ` 
+ <style>
+ #h_Con01o{
+  height: 300px;
+  width: 750px;
+  margin-top: 10px;
+  margin-left:25px;
+  border-radius: 20px;
+ }
+ #hcon1B1{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-top: 15px;
+ }
+
+ #hcon1B2{
+  
+  display: inline-block;
+  height: 80px;
+  width: 120px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+ #hcon1B3{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+</style>
+<div id="content">
+
+<div class="container">
+
+<div class="header">
+<div class="headerLogo"></div>
+<div class="headerMenu">
+<button class="exit" id="exitBtn">UMALIS</button>
+  <!-- <div class="headerMenu-1">Home</div>
+  <div class="headerMenu-2">Portfolio</div>
+  <div class="headerMenu-3">Contacts</div> -->
+</div>
+</div> <!-- endHeader -->
+<!-- con1 -->
+<div class="main">
+<div class="mainImage_con">
+<div class="box1">
+<div id="btn_Con04">
+<button  id="con1B1">a</button>
+<button  id="con1B2">e</button>
+<button  id="con1B3">i</button>
+<button  id="con1B4">o</button>
+<button  id="con1B5">u</button>
+</div><!-- endbtn_Con04 -->
+
+<div id="h_Con01o">
+<h1  id="hcon1B1">O + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+</div><!-- endbtn_Con04 -->
+</div><!-- endbox1 -->
+</div><!-- endmainImage_con -->
+</div><!-- endMain -->
+<div class="footer">
+ <button id="backBtn" >BUMALIK</button>
+<button id="nextBtn" >TUMULOY</button>
+</div> <!-- endFooter -->
+</div>
+<!--     
+<div class="container">
+  <div class="text">Hello Screen!</div>
+</div> -->
+
+<div id="size"></div>
+<div id="sizee"></div>
+</div><!-- endContent -->
+ `;
+ document.getElementById('nextBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_O11');
+ });
+ document.getElementById('backBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_O9');
+     // changeContent('cat');
+ });
+ document.getElementById('exitBtn').addEventListener('click', () => {
+     window.location.href = "flashcardChoices.html";
+     // changeContent('cat');
+ });
+   document.getElementById('con1B1').addEventListener('click', () => {
+    changeContent('pageOne');//btnTop_Be
+   });
+   document.getElementById('con1B2').addEventListener('click', () => {
+    changeContent('pageTwo');//btnTop_Be
+   });
+   document.getElementById('con1B3').addEventListener('click', () => {
+    changeContent('pageThree');//btnTop_Be
+   });
+   document.getElementById('con1B4').addEventListener('click', () => {
+    changeContent('pageFour');//btnTop_Be
+   });
+   document.getElementById('con1B5').addEventListener('click', () => {
+    changeContent('pageFive');//btnTop_Be
+   });
+}
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+if (pageId === 'pageFive') { //pageFive,con1B5
+    content.innerHTML = ` 
+    <style>
+    #h_Con01u{
+     height: 300px;
+     width: 750px;
+     margin-top: 10px;
+     margin-left:25px;
+     border-radius: 20px;
+    }
+    
+    #hcon1B1{
+     
+     display: inline-block;
+     height: 80px;
+     width: 220px;
+     padding-top:10px;
+     margin-top: 15px;
+    }
+
+    #hcon1B2{
+     
+     display: inline-block;
+     height: 80px;
+     width: 120px;
+     padding-top:10px;
+     margin-left:10px;
+    }
+
+    #hcon1B3{
+     
+     display: inline-block;
+     height: 80px;
+     width: 220px;
+     padding-top:10px;
+     margin-left:10px;
+    }
+
+  </style>
+ <div id="content">
+
+ <div class="container">
+ 
+ <div class="header">
+ <div class="headerLogo"></div>
+ <div class="headerMenu">
+ <button class="exit" id="exitBtn">UMALIS</button>
+     <!-- <div class="headerMenu-1">Home</div>
+     <div class="headerMenu-2">Portfolio</div>
+     <div class="headerMenu-3">Contacts</div> -->
+ </div>
+ </div> <!-- endHeader -->
+ <!-- con1 -->
+ <div class="main">
+ <div class="mainImage_con">
+ <div class="box1">
+ <div id="btn_Con05">
+ <button  id="con1B1">nga</button>
+  <button  id="con1B2">nge</button>
+ <button  id="con1B3">ngi</button>
+ <button  id="con1B4">ngo</button>
+ <button  id="con1B5">ngu</button>
+</div><!-- endbtn_Con05 -->
+
+ <div id="h_Con01u">
+ <h1  id="hcon1B1">hu + hu</h1>
+     <h1  id="hcon1B2">=</h1>
+     <h1  id="hcon1B3">huhu</h1>
+
+     <h1  id="hcon1B1"># + #</h1>
+     <h1  id="hcon1B2">=</h1>
+     <h1  id="hcon1B3">#</h1>
+
+     <h1  id="hcon1B1"># + #</h1>
+     <h1  id="hcon1B2">=</h1>
+     <h1  id="hcon1B3">#</h1>
+ </div><!-- endbtn_Con05 -->
+ </div><!-- endbox1 -->
+ </div><!-- endmainImage_con -->
+ </div><!-- endMain -->
+ <div class="footer">
+ <button id="backBtn" >BUMALIK</button>
+ <button id="nextBtn" >TUMULOY</button>
+
+ </div> <!-- endFooter -->
+ 
+ </div>
+ <!--     
+ <div class="container">
+     <div class="text">Hello Screen!</div>
+ </div> -->
+ 
+ <div id="size"></div>
+ <div id="sizee"></div>
+ </div><!-- endContent -->
+    `;
+    document.getElementById('nextBtn').addEventListener('click', () => {
+        changeContent('nextBtnpage_U2');
+    });
+    document.getElementById('backBtn').addEventListener('click', () => {
+        window.location.href = "abakada.html";
+        // changeContent('cat');
+    });
+    document.getElementById('exitBtn').addEventListener('click', () => {
+        window.location.href = "flashcardChoices.html";
+        // changeContent('cat');
+    });
+       document.getElementById('con1B1').addEventListener('click', () => {
+        changeContent('pageOne');//btnTop_Be
+       });
+       document.getElementById('con1B2').addEventListener('click', () => {
+        changeContent('pageTwo');//btnTop_Be
+       });
+       document.getElementById('con1B3').addEventListener('click', () => {
+        changeContent('pageThree');//btnTop_Be
+       });
+       document.getElementById('con1B4').addEventListener('click', () => {
+        changeContent('pageFour');//btnTop_Be
+       });
+       document.getElementById('con1B5').addEventListener('click', () => {
+        changeContent('pageFive');//btnTop_Be
+       });
+  
+}
+else if (pageId === 'nextBtnpage_U2') { //nextBtnpage_A2
+ content.innerHTML = ` 
+ <style>
+ #h_Con01u{
+  height: 300px;
+  width: 750px;
+  margin-top: 10px;
+  margin-left:25px;
+  border-radius: 20px;
+ }
+ 
+ #hcon1B1{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-top: 15px;
+ }
+
+ #hcon1B2{
+  
+  display: inline-block;
+  height: 80px;
+  width: 120px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+ #hcon1B3{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+</style>
+<div id="content">
+
+<div class="container">
+
+<div class="header">
+<div class="headerLogo"></div>
+<div class="headerMenu">
+<button class="exit" id="exitBtn">UMALIS</button>
+  <!-- <div class="headerMenu-1">Home</div>
+  <div class="headerMenu-2">Portfolio</div>
+  <div class="headerMenu-3">Contacts</div> -->
+</div>
+</div> <!-- endHeader -->
+<!-- con1 -->
+<div class="main">
+<div class="mainImage_con">
+<div class="box1">
+<div id="btn_Con05">
+<button  id="con1B1">a</button>
+<button  id="con1B2">e</button>
+<button  id="con1B3">i</button>
+<button  id="con1B4">o</button>
+<button  id="con1B5">u</button>
+</div><!-- endbtn_Con05 -->
+
+<div id="h_Con01u">
+<h1  id="hcon1B1">U + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+</div><!-- endbtn_Con05 -->
+</div><!-- endbox1 -->
+</div><!-- endmainImage_con -->
+</div><!-- endMain -->
+<div class="footer">
+ <button id="backBtn" >BUMALIK</button>
+<button id="nextBtn" >TUMULOY</button>
+</div> <!-- endFooter -->
+
+</div>
+<!--     
+<div class="container">
+  <div class="text">Hello Screen!</div>
+</div> -->
+
+<div id="size"></div>
+<div id="sizee"></div>
+</div><!-- endContent -->
+ `;
+ document.getElementById('nextBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_U3');
+ });
+ document.getElementById('backBtn').addEventListener('click', () => {
+     changeContent('pageTwo');
+     // changeContent('cat');
+ });
+ document.getElementById('exitBtn').addEventListener('click', () => {
+     window.location.href = "flashcardChoices.html";
+     // changeContent('cat');
+ });
+ document.getElementById('con1B1').addEventListener('click', () => {
+    changeContent('pageOne');//btnTop_Be
+   });
+   document.getElementById('con1B2').addEventListener('click', () => {
+    changeContent('pageTwo');//btnTop_Be
+   });
+   document.getElementById('con1B3').addEventListener('click', () => {
+    changeContent('pageThree');//btnTop_Be
+   });
+   document.getElementById('con1B4').addEventListener('click', () => {
+    changeContent('pageFour');//btnTop_Be
+   });
+   document.getElementById('con1B5').addEventListener('click', () => {
+    changeContent('pageFive');//btnTop_Be
+   });
+}
+else if (pageId === 'nextBtnpage_U3') { //nextBtnpage_E3
+ content.innerHTML = ` 
+ <style>
+ #h_Con01u{
+  height: 300px;
+  width: 750px;
+  margin-top: 10px;
+  margin-left:25px;
+  border-radius: 20px;
+ }
+ 
+ #hcon1B1{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-top: 15px;
+ }
+
+ #hcon1B2{
+  
+  display: inline-block;
+  height: 80px;
+  width: 120px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+ #hcon1B3{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+</style>
+<div id="content">
+
+<div class="container">
+
+<div class="header">
+<div class="headerLogo"></div>
+<div class="headerMenu">
+<button class="exit" id="exitBtn">UMALIS</button>
+  <!-- <div class="headerMenu-1">Home</div>
+  <div class="headerMenu-2">Portfolio</div>
+  <div class="headerMenu-3">Contacts</div> -->
+</div>
+</div> <!-- endHeader -->
+<!-- con1 -->
+<div class="main">
+<div class="mainImage_con">
+<div class="box1">
+<div id="btn_Con05">
+<button  id="con1B1">a</button>
+<button  id="con1B2">e</button>
+<button  id="con1B3">i</button>
+<button  id="con1B4">o</button>
+<button  id="con1B5">u</button>
+</div><!-- endbtn_Con05 -->
+
+<div id="h_Con01u">
+<h1  id="hcon1B1">U + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+</div><!-- endbtn_Con05 -->
+</div><!-- endbox1 -->
+</div><!-- endmainImage_con -->
+</div><!-- endMain -->
+<div class="footer">
+ <button id="backBtn" >BUMALIK</button>
+<button id="nextBtn" >TUMULOY</button>
+</div> <!-- endFooter -->
+
+</div>
+<!--     
+<div class="container">
+  <div class="text">Hello Screen!</div>
+</div> -->
+
+<div id="size"></div>
+<div id="sizee"></div>
+</div><!-- endContent -->
+ `;
+ document.getElementById('nextBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_U4');
+ });
+ document.getElementById('backBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_U2');
+     // changeContent('cat');
+ });
+ document.getElementById('exitBtn').addEventListener('click', () => {
+     window.location.href = "flashcardChoices.html";
+     // changeContent('cat');
+ });
+   document.getElementById('con1B1').addEventListener('click', () => {
+    changeContent('pageOne');//btnTop_Be
+   });
+   document.getElementById('con1B2').addEventListener('click', () => {
+    changeContent('pageTwo');//btnTop_Be
+   });
+   document.getElementById('con1B3').addEventListener('click', () => {
+    changeContent('pageThree');//btnTop_Be
+   });
+   document.getElementById('con1B4').addEventListener('click', () => {
+    changeContent('pageFour');//btnTop_Be
+   });
+   document.getElementById('con1B5').addEventListener('click', () => {
+    changeContent('pageFive');//btnTop_Be
+   });
+}
+else if (pageId === 'nextBtnpage_U4') { //nextBtnpage_E4
+ content.innerHTML = ` 
+ <style>
+ #h_Con01u{
+  height: 300px;
+  width: 750px;
+  margin-top: 10px;
+  margin-left:25px;
+  border-radius: 20px;
+ }
+ #hcon1B1{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-top: 15px;
+ }
+
+ #hcon1B2{
+  
+  display: inline-block;
+  height: 80px;
+  width: 120px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+ #hcon1B3{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+</style>
+<div id="content">
+
+<div class="container">
+
+<div class="header">
+<div class="headerLogo"></div>
+<div class="headerMenu">
+<button class="exit" id="exitBtn">UMALIS</button>
+  <!-- <div class="headerMenu-1">Home</div>
+  <div class="headerMenu-2">Portfolio</div>
+  <div class="headerMenu-3">Contacts</div> -->
+</div>
+</div> <!-- endHeader -->
+<!-- con1 -->
+<div class="main">
+<div class="mainImage_con">
+<div class="box1">
+<div id="btn_Con05">
+<button  id="con1B1">a</button>
+<button  id="con1B2">e</button>
+<button  id="con1B3">i</button>
+<button  id="con1B4">o</button>
+<button  id="con1B5">u</button>
+</div><!-- endbtn_Con05 -->
+
+<div id="h_Con01u">
+<h1  id="hcon1B1">U + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+</div><!-- endbtn_Con05 -->
+</div><!-- endbox1 -->
+</div><!-- endmainImage_con -->
+</div><!-- endMain -->
+<div class="footer">
+ <button id="backBtn" >BUMALIK</button>
+<button id="nextBtn" >TUMULOY</button>
+</div> <!-- endFooter -->
+</div>
+<!--     
+<div class="container">
+  <div class="text">Hello Screen!</div>
+</div> -->
+
+<div id="size"></div>
+<div id="sizee"></div>
+</div><!-- endContent -->
+ `;
+ document.getElementById('nextBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_U5');
+ });
+ document.getElementById('backBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_U3');
+     // changeContent('cat');
+ });
+ document.getElementById('exitBtn').addEventListener('click', () => {
+     window.location.href = "flashcardChoices.html";
+     // changeContent('cat');
+ });
+   document.getElementById('con1B1').addEventListener('click', () => {
+    changeContent('pageOne');//btnTop_Be
+   });
+   document.getElementById('con1B2').addEventListener('click', () => {
+    changeContent('pageTwo');//btnTop_Be
+   });
+   document.getElementById('con1B3').addEventListener('click', () => {
+    changeContent('pageThree');//btnTop_Be
+   });
+   document.getElementById('con1B4').addEventListener('click', () => {
+    changeContent('pageFour');//btnTop_Be
+   });
+   document.getElementById('con1B5').addEventListener('click', () => {
+    changeContent('pageFive');//btnTop_Be
+   });
+}
+else if (pageId === 'nextBtnpage_U5') { //nextBtnpage_E5
+ content.innerHTML = ` 
+ <style>
+ #h_Con01u{
+  height: 300px;
+  width: 750px;
+  margin-top: 10px;
+  margin-left:25px;
+  border-radius: 20px;
+ }
+ #hcon1B1{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-top: 15px;
+ }
+
+ #hcon1B2{
+  
+  display: inline-block;
+  height: 80px;
+  width: 120px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+ #hcon1B3{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+</style>
+<div id="content">
+
+<div class="container">
+
+<div class="header">
+<div class="headerLogo"></div>
+<div class="headerMenu">
+<button class="exit" id="exitBtn">UMALIS</button>
+  <!-- <div class="headerMenu-1">Home</div>
+  <div class="headerMenu-2">Portfolio</div>
+  <div class="headerMenu-3">Contacts</div> -->
+</div>
+</div> <!-- endHeader -->
+<!-- con1 -->
+<div class="main">
+<div class="mainImage_con">
+<div class="box1">
+<div id="btn_Con05">
+<button  id="con1B1">a</button>
+<button  id="con1B2">e</button>
+<button  id="con1B3">i</button>
+<button  id="con1B4">o</button>
+<button  id="con1B5">u</button>
+</div><!-- endbtn_Con05 -->
+
+<div id="h_Con01u">
+<h1  id="hcon1B1">U + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+</div><!-- endbtn_Con05 -->
+</div><!-- endbox1 -->
+</div><!-- endmainImage_con -->
+</div><!-- endMain -->
+<div class="footer">
+ <button id="backBtn" >BUMALIK</button>
+<button id="nextBtn" >TUMULOY</button>
+</div> <!-- endFooter -->
+</div>
+<!--     
+<div class="container">
+  <div class="text">Hello Screen!</div>
+</div> -->
+
+<div id="size"></div>
+<div id="sizee"></div>
+</div><!-- endContent -->
+ `;
+ document.getElementById('nextBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_U6');
+ });
+ document.getElementById('backBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_U4');
+     // changeContent('cat');
+ });
+ document.getElementById('exitBtn').addEventListener('click', () => {
+     window.location.href = "flashcardChoices.html";
+     // changeContent('cat');
+ });
+   document.getElementById('con1B1').addEventListener('click', () => {
+    changeContent('pageOne');//btnTop_Be
+   });
+   document.getElementById('con1B2').addEventListener('click', () => {
+    changeContent('pageTwo');//btnTop_Be
+   });
+   document.getElementById('con1B3').addEventListener('click', () => {
+    changeContent('pageThree');//btnTop_Be
+   });
+   document.getElementById('con1B4').addEventListener('click', () => {
+    changeContent('pageFour');//btnTop_Be
+   });
+   document.getElementById('con1B5').addEventListener('click', () => {
+    changeContent('pageFive');//btnTop_Be
+   });
+}
+else if (pageId === 'nextBtnpage_U6') { //nextBtnpage_A6
+ content.innerHTML = ` 
+ <style>
+ #h_Con01u{
+  height: 300px;
+  width: 750px;
+  margin-top: 10px;
+  margin-left:25px;
+  border-radius: 20px;
+ }
+ #hcon1B1{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-top: 15px;
+ }
+
+ #hcon1B2{
+  
+  display: inline-block;
+  height: 80px;
+  width: 120px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+ #hcon1B3{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+</style>
+<div id="content">
+
+<div class="container">
+
+<div class="header">
+<div class="headerLogo"></div>
+<div class="headerMenu">
+<button class="exit" id="exitBtn">UMALIS</button>
+  <!-- <div class="headerMenu-1">Home</div>
+  <div class="headerMenu-2">Portfolio</div>
+  <div class="headerMenu-3">Contacts</div> -->
+</div>
+</div> <!-- endHeader -->
+<!-- con1 -->
+<div class="main">
+<div class="mainImage_con">
+<div class="box1">
+<div id="btn_Con05">
+<button  id="con1B1">a</button>
+<button  id="con1B2">e</button>
+<button  id="con1B3">i</button>
+<button  id="con1B4">o</button>
+<button  id="con1B5">u</button>
+</div><!-- endbtn_Con05 -->
+
+<div id="h_Con01u">
+<h1  id="hcon1B1">U + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+</div><!-- endbtn_Con05 -->
+</div><!-- endbox1 -->
+</div><!-- endmainImage_con -->
+</div><!-- endMain -->
+<div class="footer">
+ <button id="backBtn" >BUMALIK</button>
+<button id="nextBtn" >TUMULOY</button>
+</div> <!-- endFooter -->
+</div>
+<!--     
+<div class="container">
+  <div class="text">Hello Screen!</div>
+</div> -->
+
+<div id="size"></div>
+<div id="sizee"></div>
+</div><!-- endContent -->
+ `;
+ document.getElementById('nextBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_U7');
+ });
+ document.getElementById('backBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_U5');
+     // changeContent('cat');
+ });
+ document.getElementById('exitBtn').addEventListener('click', () => {
+     window.location.href = "flashcardChoices.html";
+     // changeContent('cat');
+ });
+   document.getElementById('con1B1').addEventListener('click', () => {
+    changeContent('pageOne');//btnTop_Be
+   });
+   document.getElementById('con1B2').addEventListener('click', () => {
+    changeContent('pageTwo');//btnTop_Be
+   });
+   document.getElementById('con1B3').addEventListener('click', () => {
+    changeContent('pageThree');//btnTop_Be
+   });
+   document.getElementById('con1B4').addEventListener('click', () => {
+    changeContent('pageFour');//btnTop_Be
+   });
+   document.getElementById('con1B5').addEventListener('click', () => {
+    changeContent('pageFive');//btnTop_Be
+   });
+}
+else if (pageId === 'nextBtnpage_U7') { //nextBtnpage_A7
+ content.innerHTML = ` 
+ <style>
+ #h_Con01u{
+  height: 300px;
+  width: 750px;
+  margin-top: 10px;
+  margin-left:25px;
+  border-radius: 20px;
+ }
+ #hcon1B1{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-top: 15px;
+ }
+
+ #hcon1B2{
+  
+  display: inline-block;
+  height: 80px;
+  width: 120px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+ #hcon1B3{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+</style>
+<div id="content">
+
+<div class="container">
+
+<div class="header">
+<div class="headerLogo"></div>
+<div class="headerMenu">
+<button class="exit" id="exitBtn">UMALIS</button>
+  <!-- <div class="headerMenu-1">Home</div>
+  <div class="headerMenu-2">Portfolio</div>
+  <div class="headerMenu-3">Contacts</div> -->
+</div>
+</div> <!-- endHeader -->
+<!-- con1 -->
+<div class="main">
+<div class="mainImage_con">
+<div class="box1">
+<div id="btn_Con05">
+<button  id="con1B1">a</button>
+<button  id="con1B2">e</button>
+<button  id="con1B3">i</button>
+<button  id="con1B4">o</button>
+<button  id="con1B5">u</button>
+</div><!-- endbtn_Con05 -->
+
+<div id="h_Con01u">
+<h1  id="hcon1B1">U + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+</div><!-- endbtn_Con05 -->
+</div><!-- endbox1 -->
+</div><!-- endmainImage_con -->
+</div><!-- endMain -->
+<div class="footer">
+ <button id="backBtn" >BUMALIK</button>
+<button id="nextBtn" >TUMULOY</button>
+</div> <!-- endFooter -->
+</div>
+<!--     
+<div class="container">
+  <div class="text">Hello Screen!</div>
+</div> -->
+
+<div id="size"></div>
+<div id="sizee"></div>
+</div><!-- endContent -->
+ `;
+ document.getElementById('nextBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_U8');
+ });
+ document.getElementById('backBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_U6');
+     // changeContent('cat');
+ });
+ document.getElementById('exitBtn').addEventListener('click', () => {
+     window.location.href = "flashcardChoices.html";
+     // changeContent('cat');
+ });
+   document.getElementById('con1B1').addEventListener('click', () => {
+    changeContent('pageOne');//btnTop_Be
+   });
+   document.getElementById('con1B2').addEventListener('click', () => {
+    changeContent('pageTwo');//btnTop_Be
+   });
+   document.getElementById('con1B3').addEventListener('click', () => {
+    changeContent('pageThree');//btnTop_Be
+   });
+   document.getElementById('con1B4').addEventListener('click', () => {
+    changeContent('pageFour');//btnTop_Be
+   });
+   document.getElementById('con1B5').addEventListener('click', () => {
+    changeContent('pageFive');//btnTop_Be
+   });
+}
+else if (pageId === 'nextBtnpage_U8') { //nextBtnpage_A8
+ content.innerHTML = ` 
+ <style>
+ #h_Con01u{
+  height: 300px;
+  width: 750px;
+  margin-top: 10px;
+  margin-left:25px;
+  border-radius: 20px;
+ }
+ #hcon1B1{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-top: 15px;
+ }
+
+ #hcon1B2{
+  
+  display: inline-block;
+  height: 80px;
+  width: 120px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+ #hcon1B3{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+</style>
+<div id="content">
+
+<div class="container">
+
+<div class="header">
+<div class="headerLogo"></div>
+<div class="headerMenu">
+<button class="exit" id="exitBtn">UMALIS</button>
+  <!-- <div class="headerMenu-1">Home</div>
+  <div class="headerMenu-2">Portfolio</div>
+  <div class="headerMenu-3">Contacts</div> -->
+</div>
+</div> <!-- endHeader -->
+<!-- con1 -->
+<div class="main">
+<div class="mainImage_con">
+<div class="box1">
+<div id="btn_Con05">
+<button  id="con1B1">a</button>
+<button  id="con1B2">e</button>
+<button  id="con1B3">i</button>
+<button  id="con1B4">o</button>
+<button  id="con1B5">u</button>
+</div><!-- endbtn_Con05 -->
+
+<div id="h_Con01u">
+<h1  id="hcon1B1">U + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+</div><!-- endbtn_Con05 -->
+</div><!-- endbox1 -->
+</div><!-- endmainImage_con -->
+</div><!-- endMain -->
+<div class="footer">
+ <button id="backBtn" >BUMALIK</button>
+<button id="nextBtn" >TUMULOY</button>
+</div> <!-- endFooter -->
+</div>
+<!--     
+<div class="container">
+  <div class="text">Hello Screen!</div>
+</div> -->
+
+<div id="size"></div>
+<div id="sizee"></div>
+</div><!-- endContent -->
+ `;
+ document.getElementById('nextBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_U9');
+ });
+ document.getElementById('backBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_U7');
+     // changeContent('cat');
+ });
+ document.getElementById('exitBtn').addEventListener('click', () => {
+     window.location.href = "flashcardChoices.html";
+     // changeContent('cat');
+ });
+   document.getElementById('con1B1').addEventListener('click', () => {
+    changeContent('pageOne');//btnTop_Be
+   });
+   document.getElementById('con1B2').addEventListener('click', () => {
+    changeContent('pageTwo');//btnTop_Be
+   });
+   document.getElementById('con1B3').addEventListener('click', () => {
+    changeContent('pageThree');//btnTop_Be
+   });
+   document.getElementById('con1B4').addEventListener('click', () => {
+    changeContent('pageFour');//btnTop_Be
+   });
+   document.getElementById('con1B5').addEventListener('click', () => {
+    changeContent('pageFive');//btnTop_Be
+   });
+}
+else if (pageId === 'nextBtnpage_U9') { //nextBtnpage_A9
+ content.innerHTML = ` 
+ <style>
+ #h_Con01u{
+  height: 300px;
+  width: 750px;
+  margin-top: 10px;
+  margin-left:25px;
+  border-radius: 20px;
+ }
+ #hcon1B1{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-top: 15px;
+ }
+
+ #hcon1B2{
+  
+  display: inline-block;
+  height: 80px;
+  width: 120px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+ #hcon1B3{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+</style>
+<div id="content">
+
+<div class="container">
+
+<div class="header">
+<div class="headerLogo"></div>
+<div class="headerMenu">
+<button class="exit" id="exitBtn">UMALIS</button>
+  <!-- <div class="headerMenu-1">Home</div>
+  <div class="headerMenu-2">Portfolio</div>
+  <div class="headerMenu-3">Contacts</div> -->
+</div>
+</div> <!-- endHeader -->
+<!-- con1 -->
+<div class="main">
+<div class="mainImage_con">
+<div class="box1">
+<div id="btn_Con05">
+<button  id="con1B1">a</button>
+<button  id="con1B2">e</button>
+<button  id="con1B3">i</button>
+<button  id="con1B4">o</button>
+<button  id="con1B5">u</button>
+</div><!-- endbtn_Con05 -->
+
+<div id="h_Con01u">
+<h1  id="hcon1B1">U + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+</div><!-- endbtn_Con05 -->
+</div><!-- endbox1 -->
+</div><!-- endmainImage_con -->
+</div><!-- endMain -->
+<div class="footer">
+ <button id="backBtn" >BUMALIK</button>
+<button id="nextBtn" >TUMULOY</button>
+</div> <!-- endFooter -->
+</div>
+<!--     
+<div class="container">
+  <div class="text">Hello Screen!</div>
+</div> -->
+
+<div id="size"></div>
+<div id="sizee"></div>
+</div><!-- endContent -->
+ `;
+ document.getElementById('nextBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_U10');
+ });
+ document.getElementById('backBtn').addEventListener('click', () => {
+     changeContent('nextBtnpageU8');
+     // changeContent('cat');
+ });
+ document.getElementById('exitBtn').addEventListener('click', () => {
+     window.location.href = "flashcardChoices.html";
+     // changeContent('cat');
+ });
+   document.getElementById('con1B1').addEventListener('click', () => {
+    changeContent('pageOne');//btnTop_Be
+   });
+   document.getElementById('con1B2').addEventListener('click', () => {
+    changeContent('pageTwo');//btnTop_Be
+   });
+   document.getElementById('con1B3').addEventListener('click', () => {
+    changeContent('pageThree');//btnTop_Be
+   });
+   document.getElementById('con1B4').addEventListener('click', () => {
+    changeContent('pageFour');//btnTop_Be
+   });
+   document.getElementById('con1B5').addEventListener('click', () => {
+    changeContent('pageFive');//btnTop_Be
+   });
+}
+else if (pageId === 'nextBtnpage_U10') { //nextBtnpage_A10
+ content.innerHTML = ` 
+ <style>
+ #h_Con01u{
+  height: 300px;
+  width: 750px;
+  margin-top: 10px;
+  margin-left:25px;
+  border-radius: 20px;
+ }
+ #hcon1B1{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-top: 15px;
+ }
+
+ #hcon1B2{
+  
+  display: inline-block;
+  height: 80px;
+  width: 120px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+ #hcon1B3{
+  
+  display: inline-block;
+  height: 80px;
+  width: 220px;
+  padding-top:10px;
+  margin-left:10px;
+ }
+
+</style>
+<div id="content">
+
+<div class="container">
+
+<div class="header">
+<div class="headerLogo"></div>
+<div class="headerMenu">
+<button class="exit" id="exitBtn">UMALIS</button>
+  <!-- <div class="headerMenu-1">Home</div>
+  <div class="headerMenu-2">Portfolio</div>
+  <div class="headerMenu-3">Contacts</div> -->
+</div>
+</div> <!-- endHeader -->
+<!-- con1 -->
+<div class="main">
+<div class="mainImage_con">
+<div class="box1">
+<div id="btn_Con05">
+<button  id="con1B1">a</button>
+<button  id="con1B2">e</button>
+<button  id="con1B3">i</button>
+<button  id="con1B4">o</button>
+<button  id="con1B5">u</button>
+</div><!-- endbtn_Con05 -->
+
+<div id="h_Con01u">
+<h1  id="hcon1B1">U + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+
+  <h1  id="hcon1B1"># + #</h1>
+  <h1  id="hcon1B2">=</h1>
+  <h1  id="hcon1B3">#</h1>
+</div><!-- endbtn_Con05 -->
+</div><!-- endbox1 -->
+</div><!-- endmainImage_con -->
+</div><!-- endMain -->
+<div class="footer">
+ <button id="backBtn" >BUMALIK</button>
+<button id="nextBtn" >TUMULOY</button>
+</div> <!-- endFooter -->
+</div>
+<!--     
+<div class="container">
+  <div class="text">Hello Screen!</div>
+</div> -->
+
+<div id="size"></div>
+<div id="sizee"></div>
+</div><!-- endContent -->
+ `;
+ document.getElementById('nextBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_U11');
+ });
+ document.getElementById('backBtn').addEventListener('click', () => {
+     changeContent('nextBtnpage_U9');
+     // changeContent('cat');
+ });
+ document.getElementById('exitBtn').addEventListener('click', () => {
+     window.location.href = "flashcardChoices.html";
+     // changeContent('cat');
+ });
+   document.getElementById('con1B1').addEventListener('click', () => {
+    changeContent('pageOne');//btnTop_Be
+   });
+   document.getElementById('con1B2').addEventListener('click', () => {
+    changeContent('pageTwo');//btnTop_Be
+   });
+   document.getElementById('con1B3').addEventListener('click', () => {
+    changeContent('pageThree');//btnTop_Be
+   });
+   document.getElementById('con1B4').addEventListener('click', () => {
+    changeContent('pageFour');//btnTop_Be
+   });
+   document.getElementById('con1B5').addEventListener('click', () => {
+    changeContent('pageFive');//btnTop_Be
+   });
+   }
+   }
+changeContent('pageOne');
+

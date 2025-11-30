@@ -1,0 +1,206 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+  }
+  * body {
+    font-family: sans-serif;
+    font-size: 35px;
+  }
+
+
+
+
+  body{
+    /* background-image: url("./pictures/Aa Aklat.png"); */
+    /* background-image: url("./pictures/abcdBackground.png"); */
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    object-fit: cover
+  }
+  
+  #size {
+    color: gray;
+    position: absolute;
+    top: 45%;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 35px;
+  }
+  
+  #sizee {
+    color: red;
+    position: absolute;
+    top: 80%;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 35px;
+  }
+  
+  .container {
+    height: 100vh;
+  
+    
+  }
+  
+  .header {
+    height: 10%;
+    /* border: 4px solid red; */
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    /* background-color: aqua; */
+  }
+  .headerLogo {
+    font-size: 4vw;
+  }
+  .headerMenu {
+    display: flex;
+    flex-direction: row;
+    font-size: 2.5vw;
+    gap: 15px;
+  }
+  
+  .main {
+    height: 80%;
+    /* width: 100%; */
+    /* border: 2px solid blue; */
+    display: flex;
+    flex-direction: row;
+    /* background-image: url("./pictures/Aa Aklat.png"); */
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    object-fit: cover;
+  }
+  .mainImage {
+    /* background-image: url("./pictures/Aa Aklat.png"); */
+    width: 50%;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: left center;
+    /* border: 2px solid blue; */
+    /* background-size: cover; */
+  }
+  .mainText {
+    width: 50%;
+    /* border: 2px solid red; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+  }
+  
+  .footer {
+ 
+    margin-left: 15px;
+    height: 5%;
+    /* border: 2px solid orangered; */
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .footerBtn {
+    font-size: 50px;
+    height: 60px;
+    width: 300px;
+    border-radius: 10px;
+    border: none;
+    background-color: blue;
+    color: white;
+
+  }/*# sourceMappingURL=index.css.map */
+  .footerBtn1{
+    font-size: 45px;
+    height: 55px;
+    font-family: cursive;
+    width: 300px;
+    border-radius: 10px;
+    border: none;
+  background-color: white;
+    color: white;
+    margin-top: 2px;
+    font-weight: bolder;
+    padding-bottom: 65px;
+    color: black;
+  }/*# sourceMappingURL=index.css.map */
+  .footerBtn1:hover {
+    background-color:red;   
+    color: white;  
+  } 
+  .footerBtn2 {
+    font-size: 45px;
+    height: 55px;
+    font-family: cursive;
+    width: 300px;
+    border-radius: 10px;
+    border: none;
+    background-color: white;
+    color: white;
+    margin-top: 2px;
+    font-weight: bolder;
+    padding-bottom: 65px;
+    color: black;
+  }/*# sourceMappingURL=index.css.map */
+  .footerBtn2:hover {
+    background-color:green;   
+    color: white;  
+  } 
+  .footerBtn3{
+    font-size: 45px;
+    height: 55px;
+    font-family: cursive;
+    width: 300px;
+    border-radius: 10px;
+    border: none;
+    background-color: white;
+    color: white;
+    margin-top: 2px;
+    font-weight: bolder;
+    padding-bottom: 65px;
+    color: black;
+  }/*# sourceMappingURL=index.css.map */
+  .footerBtn3:hover {
+    background-color:blue;   
+    color: white;  
+  } 
+
+.exit{
+    margin-right: 1190px;
+    height: 40px;
+    width: 150px;
+    background-color: white;
+    color: black;
+    font-weight: bolder;
+    font-size: 30px;
+    border: none;
+    border-radius: 10px;
+    font-family:cursive ;
+}
+.exit:hover {
+  background-color:red;   
+  color: white;  
+} 
+  
+  @media screen and (max-width: 500px) {
+    .container {
+      height: 100vh;
+      background-color: aquamarine;
+  }
+  .header {
+    height: 10%;
+    border: 4px solid red;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    background-color: aqua;
+  }
+  }

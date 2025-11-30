@@ -1,0 +1,358 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+  }
+  * body {
+    font-family: sans-serif;
+    font-size: 35px;
+    overflow: hidden;
+  }
+  
+  #size {
+    color: white;
+    height: 45px;
+    width: 250px;
+    background-color: green;
+    position: absolute;
+    top: 45%;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 35px;
+  }
+  
+  #sizee {
+    color: white;
+    height: 45px;
+    width: 250px;
+    background-color: green;
+    position: absolute;
+    top: 80%;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 35px;
+  }
+  
+  .container {
+    height: 100vh;
+    
+  }
+  
+  .header {
+    height: 10%;
+    border: 4px solid red;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    /* background-color: aqua; */
+  }
+  .headerLogo {
+    font-size: 4vw;
+  }
+  .headerMenu {
+    display: flex;
+    flex-direction: row;
+    font-size: 2.5vw;
+    gap: 15px;
+  }
+  
+  .main {
+    height: 90%;
+    /* width: 100%; */
+    /* border: 2px solid yellow; */
+    display: flex;
+    flex-direction: row;
+    /* background-image: url("dog.png"); */
+    
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    object-fit: cover;
+  }
+  .mainBox1{
+    /* background-image: url("itachi.jpg"); */
+    width: 25%;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: left center;
+    /* border: 2px solid red; */
+    /* background-size: cover; */
+  }
+  .table1{
+    height: 550px;
+    width: 320px;
+    position: absolute;
+    left:8px;
+    top: 10px;
+    border-radius: 10px;
+   
+  }
+  .t1{
+    /* border: 2px solid blue; */
+    position: absolute;
+    left: 60px;
+    width: 500px;
+  }
+
+  
+  .mainBox2{
+    /* background-image: url("itachi.jpg"); */
+    width: 25%;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: left center;
+    /* border: 2px solid blue; */
+    /* background-size: cover; */
+  }
+  .mainBox3{
+    /* background-image: url("itachi.jpg"); */
+   width: 25%;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: left center;
+    /* border: 2px solid red; */
+    /* background-size: cover; */
+  }
+  .mainBox4{
+    /* background-image: url("itachi.jpg"); */
+   width: 25%;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: left center;
+    /* border: 2px solid blue; */
+    /* background-size: cover; */
+  }
+  
+  /* .mainText {
+    width: 50%;
+    border: 2px solid red;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+  } */
+  
+  .footer {
+    height: 10%;
+    /* border: 2px solid orangered; */
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .footerBtn {
+    font-size: 50px;
+    height: 60px;
+    width: 300px;
+    border-radius: 10px;
+    border: none;
+    background-color: gray;
+  }/*# sourceMappingURL=index.css.map */
+  .footerBtn1{
+    font-size: 45px;
+    height: 55px;
+    font-family: cursive;
+    width: 300px;
+    border-radius: 10px;
+    border: none;
+  background-color: white;
+    color: white;
+    margin-top: 2px;
+    font-weight: bolder;
+    padding-bottom: 65px;
+    color: #c04187;
+  }/*# sourceMappingURL=index.css.map */
+  .footerBtn1:hover {
+    background-color:red;   
+    color: white;  
+  } 
+  .footerBtn2 {
+    font-size: 45px;
+    height: 55px;
+    font-family: cursive;
+    width: 300px;
+    border-radius: 10px;
+    border: none;
+    background-color: white;
+    color: white;
+    margin-top: 2px;
+    font-weight: bolder;
+    padding-bottom: 65px;
+    color: #c04187;
+  }/*# sourceMappingURL=index.css.map */
+  .footerBtn2:hover {
+    background-color:green;   
+    color: white;  
+  } 
+  .footerBtn3{
+    font-size: 45px;
+    height: 55px;
+    font-family: cursive;
+    width: 300px;
+    border-radius: 10px;
+    border: none;
+    background-color: white;
+    color: white;
+    margin-top: 2px;
+    font-weight: bolder;
+    padding-bottom: 65px;
+    color: #c04187;
+  }/*# sourceMappingURL=index.css.map */
+  .footerBtn3:hover {
+    background-color:blue;   
+    color: white;  
+  } 
+  
+  /* smallest to biggest resolution */
+  /* from biggest to smallest ( px )  in order to work */
+  @media screen and (max-width: 1900px) {
+    .container {
+      height: 100vh;
+      
+        background-image: url("./pictures/background2.png");
+        background-size: contain;
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center; 
+        object-fit: cover;
+      
+      /* background-color: aquamarine; */
+  }
+  .header {
+    height: 10%;
+    border: 4px solid red;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    background-color: blueviolet;
+  }
+  .number1{
+    position: relative;
+    left:35px;
+    top: 20px;
+    display: inline-block;
+    padding-left: 70px;
+    padding-bottom: 55px;
+    border-radius: 15px;
+    width: 250px;
+    height: 50px;
+    background-color:black;
+    color: white;
+    font-weight: bolder;
+    font-size: 50px;
+  }
+  .number2{
+    position: relative;
+    left:35px;
+    top: 20px;
+    display: inline-block;
+    padding-left: 70px;
+    padding-bottom: 55px;
+    border-radius: 15px;
+    width: 250px;
+    height: 50px;
+    background-color:black;
+    color: white;
+    font-weight: bolder;
+    font-size: 50px;
+  }
+  .number3{
+    position: relative;
+    left:35px;
+    top: 20px;
+    display: inline-block;
+    padding-left: 40px;
+    padding-bottom: 55px;
+    border-radius: 15px;
+    width: 250px;
+    height: 50px;
+    background-color:black;
+    color: white;
+    font-weight: bolder;
+    font-size: 50px;
+  }
+  .number4{
+    position: relative;
+    left: 35px;
+    top: 20px;
+    display: inline-block;
+    padding-left: 60px;
+    padding-bottom: 55px;
+    border-radius: 15px;
+    width: 250px;
+    height: 50px;
+    background-color:black;
+    color: white;
+    font-weight: bolder;
+    font-size: 50px;
+  }
+  .con1{
+    font-size: 17px;
+    position: relative;
+    top: 30px;
+    left: 90px;
+    color: white;
+  }
+  .table1{
+   background-color: #c04187;
+   position: relative;
+   left: 8px;
+  }
+  }
+
+
+
+  @media screen and (max-width: 1000px) {
+    .container {
+      height: 100vh;
+      background-color: blue;
+  }
+  .con1{
+    font-size: 20px;
+    position: relative;
+    left: 25px;
+  }
+  .table1{
+    height: 540px;
+    width: 230px;
+    position: relative;
+    left: 8px;
+    top: 8px;
+    border-radius: 10px;
+    background-color: orangered;
+  }
+  .footerBtn {
+    font-size: 50px;
+    height: 50px;
+    width: 200px;
+    border-radius: 10px;
+    border: none;
+    background-color: orangered;
+  }/*# sourceMappingURL=index.css.map */
+
+
+
+
+  
+  }
+  @media screen and (max-width: 500px) {
+    .container {
+      height: 100vh;
+      background-color: green;
+  }
+  .header {
+    height: 10%;
+    border: 4px solid red;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    background-color: red;
+  }
+  }
+ 
